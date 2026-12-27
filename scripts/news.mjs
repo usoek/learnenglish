@@ -86,7 +86,7 @@ async function loadFeeds(category) {
   const since = Date.now() - 48 * 3600 * 1000
   const lists = await Promise.all(FEEDS[category].map(async ([source, url]) => {
     try {
-      const response = await fetch(url, { headers: { 'user-agent': 'Mozilla/5.0 (EchoNewsEnglish; +https://github.com/keosu/learnenglish)' }, signal: AbortSignal.timeout(20000) })
+      const response = await fetch(url, { headers: { 'user-agent': 'Mozilla/5.0 (EchoNewsEnglish; +https://github.com/usoek/learnenglish)' }, signal: AbortSignal.timeout(20000) })
       if (!response.ok) throw new Error(String(response.status))
       const items = parseFeed(await response.text(), source)
       const fresh = items.filter((item) => item.publishedAt ? Date.parse(item.publishedAt) >= since : false)

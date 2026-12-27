@@ -2,7 +2,7 @@
 
 每天用 AI 前沿与国际时政新闻练英语听力的 PWA。每条新闻被改写成 8–10 句适合朗读的英文播报，配中文、重点短语、句子解析（结构与听读提示）和听后小测；支持逐句朗读、慢速、跟读停顿、盲听、单句循环和收藏。
 
-在线地址：<https://keosu.github.io/learnenglish/>
+在线地址：<https://usoek.github.io/learnenglish/>
 
 ## 每日内容
 
