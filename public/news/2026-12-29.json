@@ -1,0 +1,1258 @@
+{
+ "date": "2026-12-29",
+ "generatedAt": "2026-12-29T04:35:28.136Z",
+ "models": [
+  "Pollinations · openai"
+ ],
+ "articles": [
+  {
+   "id": "vqd0dm",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "publishedAt": "2026-12-28T20:33:01.000Z",
+   "title": "AI founders learn 5 lessons from OpenAI expansion",
+   "titleZh": "AI创业者从OpenAI扩张中学到5课",
+   "summaryZh": "OpenAI和Anthropic进军新市场，风险投资和两位科技高管分享5条AI创业课，助创业者在2027年保持竞争力。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "OpenAI and Anthropic are expanding into new markets to grow their AI services.",
+     "zh": "OpenAI和Anthropic正进入新市场，扩展其AI服务。",
+     "focus": [
+      {
+       "text": "expanding into new markets",
+       "meaning": "进入新市场",
+       "note": "常用于公司业务扩张"
+      }
+     ]
+    },
+    {
+     "en": "A venture capitalist and two tech executives share five lessons for AI startup founders.",
+     "zh": "一位风险投资人和两位科技高管分享给AI创业者五条经验。",
+     "focus": [
+      {
+       "text": "venture capitalist",
+       "meaning": "风险投资人",
+       "note": "VC常缩写，指投资初创公司的专业人士"
+      }
+     ]
+    },
+    {
+     "en": "The lessons help AI founders stay competitive in the rapidly changing industry.",
+     "zh": "这些课程帮助AI创业者在快速变化的行业中保持竞争力。",
+     "focus": [
+      {
+       "text": "stay competitive",
+       "meaning": "保持竞争力",
+       "note": "形容企业在市场中生存发展的状态"
+      }
+     ]
+    },
+    {
+     "en": "Founders must adapt quickly to new technologies and shifting customer needs.",
+     "zh": "创业者必须快速适应新技术和变化的客户需求。",
+     "focus": [
+      {
+       "text": "shifting customer needs",
+       "meaning": "变化的客户需求",
+       "note": "描述市场需求的动态转移"
+      }
+     ]
+    },
+    {
+     "en": "The speakers emphasize the importance of building sustainable business models.",
+     "zh": "演讲者强调构建可持续商业模式的重要性。",
+     "focus": [
+      {
+       "text": "sustainable business models",
+       "meaning": "可持续商业模式",
+       "note": "指能长期盈利且不耗尽资源的模式"
+      }
+     ]
+    },
+    {
+     "en": "AI startups should focus on solving real-world problems rather than hype.",
+     "zh": "AI创业者应聚焦解决实际问题而非过度炒作。",
+     "focus": [
+      {
+       "text": "real-world problems",
+       "meaning": "实际问题",
+       "note": "指具有实际应用价值的问题，非虚概念"
+      }
+     ]
+    },
+    {
+     "en": "Networking and partnerships are key strategies for growth in 2027.",
+     "zh": "2027年，人脉拓展和合作伙伴关系是增长的关键策略。",
+     "focus": [
+      {
+       "text": "partnerships are key",
+       "meaning": "合作伙伴关系至关重要",
+       "note": "指互利的业务合作关系"
+      }
+     ]
+    },
+    {
+     "en": "Founders should watch how OpenAI and Anthropic evolve their strategies.",
+     "zh": "创业者应关注OpenAI和Anthropic如何演变其策略。",
+     "focus": [
+      {
+       "text": "evolve their strategies",
+       "meaning": "演变其策略",
+       "note": "指策略随时间适应和发展的过程"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What are OpenAI and Anthropic doing according to the briefing?",
+     "options": [
+      "Launching new products",
+      "Expanding into new markets",
+      "Acquiring startups",
+      "Reducing staff"
+     ],
+     "answer": 1,
+     "explainZh": "两家公司正进入新市场以扩展AI服务。"
+    }
+   ]
+  },
+  {
+   "id": "cdkh7n",
+   "category": "ai",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "publishedAt": "2026-12-28T13:00:38.000Z",
+   "title": "2026 AI changed security forever",
+   "titleZh": "2026年 AI 彻底改变了安全",
+   "summaryZh": "AI在安全领域的利弊与炒作。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "AI became a core part of cybersecurity defense in 2026.",
+     "zh": "2026年 AI 成为网络安全防御的核心。",
+     "tip": "核心部分；被动语态。",
+     "focus": [
+      {
+       "text": "core part",
+       "meaning": "核心部分",
+       "note": "常用于重要组成部分"
+      }
+     ]
+    },
+    {
+     "en": "Security teams used AI to detect threats faster than before.",
+     "zh": "安全团队利用 AI 比以往更快发现威胁。",
+     "tip": "检测威胁；比较级。",
+     "focus": [
+      {
+       "text": "detect threats",
+       "meaning": "发现威胁",
+       "note": "安全领域常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "Attackers also used AI to create more convincing phishing emails.",
+     "zh": "攻击者也利用 AI 创造更逼真的钓鱼邮件。",
+     "tip": "创造更真实的邮件。",
+     "focus": [
+      {
+       "text": "convincing phishing",
+       "meaning": "令人信服的钓鱼",
+       "note": "形容邮件逼真的短语"
+      }
+     ]
+    },
+    {
+     "en": "Experts warned that AI could be used for automated hacking attacks.",
+     "zh": "专家警告 AI 可能被用于自动化黑客攻击。",
+     "tip": "警告可能被用于；自动化攻击。",
+     "focus": [
+      {
+       "text": "automated hacking",
+       "meaning": "自动化黑客",
+       "note": "指自动进行的攻击"
+      }
+     ]
+    },
+    {
+     "en": "The hype around AI security often exceeded actual practical results.",
+     "zh": "关于 AI 安全的炒作常常超过了实际的实际成果。",
+     "tip": "炒作超过实际结果。",
+     "focus": []
+    },
+    {
+     "en": "Regulators began new rules to manage AI risks in critical infrastructure.",
+     "zh": "监管机构开始新规则来管理关键基础设施的 AI 风险。",
+     "tip": "管理关键基础设施的风险。",
+     "focus": [
+      {
+       "text": "critical infrastructure",
+       "meaning": "关键基础设施",
+       "note": "指重要的公共设施"
+      }
+     ]
+    },
+    {
+     "en": "Companies invested heavily in AI security tools to protect data.",
+     "zh": "公司大量投资 AI 安全工具以保护数据。",
+     "tip": "大量投资；保护数据。",
+     "focus": [
+      {
+       "text": "heavily in AI security",
+       "meaning": "大量投资于 AI 安全",
+       "note": "表示在安全领域的强力投入"
+      }
+     ]
+    },
+    {
+     "en": "Users should remain vigilant as AI threats continue to evolve.",
+     "zh": "用户应保持警惕，因为 AI 威胁继续演变。",
+     "tip": "保持警惕；威胁演变。",
+     "focus": [
+      {
+       "text": "remain vigilant",
+       "meaning": "保持警惕",
+       "note": "常用于安全提醒"
+      }
+     ]
+    },
+    {
+     "en": "Watch for future updates on AI security standards and policies.",
+     "zh": "关注 AI 安全标准和政策的未来更新。",
+     "tip": "关注标准和政策更新。",
+     "focus": [
+      {
+       "text": "AI security standards",
+       "meaning": "AI 安全标准",
+       "note": "指关于 AI 安全的规范"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What role did AI play in cybersecurity in 2026?",
+     "options": [
+      "AI was banned from security systems",
+      "AI became a core part of defense",
+      "AI only helped create phishing emails",
+      "AI replaced all human security staff"
+     ],
+     "answer": 1,
+     "explainZh": "AI 成为网络安全防御的核心部分。"
+    }
+   ]
+  },
+  {
+   "id": "dm9vn0",
+   "category": "ai",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "publishedAt": "2026-12-28T13:00:00.000Z",
+   "title": "AI takes over email inbox",
+   "titleZh": "AI 接管邮箱",
+   "summaryZh": "两句中文：AI 接管邮箱，用户不再需手动处理垃圾邮件和订阅。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "I am ready to hand my inbox over to AI control",
+     "zh": "我准备把邮箱交给 AI 控制",
+     "tip": "把……交给……；hand over 控制权",
+     "focus": []
+    },
+    {
+     "en": "I never want to look directly into my email inbox again",
+     "zh": "我再也不想直接看我的邮箱了",
+     "tip": "never want to + 动词；直接 看",
+     "focus": [
+      {
+       "text": "look directly into",
+       "meaning": "直接看向",
+       "note": "介词 into 表示进入视线"
+      }
+     ]
+    },
+    {
+     "en": "I delete the emails and then they come right back the next day",
+     "zh": "我删除邮件，然后它们第二天就又回来了",
+     "tip": "come right back 立即回来；come back 返回",
+     "focus": [
+      {
+       "text": "come right back",
+       "meaning": "立即返回",
+       "note": "right 表示立即，强调动作的快速性"
+      }
+     ]
+    },
+    {
+     "en": "I unsubscribe from a list and then somehow I'm signed right back up",
+     "zh": "我取消订阅，然后不知怎么的我又重新订阅了",
+     "tip": "unsubscribe from 取消订阅；signed right back up 自动重新注册",
+     "focus": [
+      {
+       "text": "unsubscribe from a list",
+       "meaning": "取消订阅一个列表",
+       "note": "list 可指邮件订阅列表"
+      }
+     ]
+    },
+    {
+     "en": "Managing an inbox is a chore that's rarely worth the effort",
+     "zh": "管理邮箱是一项很少值得付出劲的琐事",
+     "tip": "a chore 琐事；worth the effort 值得付出劲",
+     "focus": [
+      {
+       "text": "worth the effort",
+       "meaning": "值得付出劲",
+       "note": "worth 后接动名词"
+      }
+     ]
+    },
+    {
+     "en": "But I think the time is near when AI can handle this automatically",
+     "zh": "但我认为 AI 能自动处理的时间快到了",
+     "tip": "the time is near 快到了；can handle 能处理",
+     "focus": [
+      {
+       "text": "handle this automatically",
+       "meaning": "自动处理这项任务",
+       "note": "handle 处理；automatically 自动"
+      }
+     ]
+    },
+    {
+     "en": "AI promises to delete unwanted messages and keep important ones",
+     "zh": "AI 承诺删除不想要的消息并保留重要的",
+     "tip": "promise to + 动词；keep important ones 保留重要的",
+     "focus": [
+      {
+       "text": "keep important ones",
+       "meaning": "保留重要的项目",
+       "note": ""
+      }
+     ]
+    }
+   ],
+   "quiz": []
+  },
+  {
+   "id": "1o48wpp",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "publishedAt": "2026-12-27T22:15:00.000Z",
+   "title": "Trump warns Republicans chip bill risks Taiwan conflict",
+   "titleZh": "特朗普警告共和党人 芯片法案冲击台湾",
+   "summaryZh": "特朗普助手警告共和党人，新的芯片出口管控可能导致第三次世界大战。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "President Trump warns Republicans that chip export bill could make Taiwan conflict inevitable.",
+     "zh": "特朗普总统警告共和党人，芯片出口法案可能导致台湾冲突不可避免。",
+     "tip": "主干：Trump warns Republicans that...; 听：注意that从句的语速放缓",
+     "focus": [
+      {
+       "text": "chip export bill",
+       "meaning": "芯片出口法案",
+       "note": "常用搭配：export controls（出口管控）"
+      }
+     ]
+    },
+    {
+     "en": "Message sent on behalf of Trump reportedly warns of World War Three risk from new controls.",
+     "zh": "据称代表特朗普发送的信息警告称，新的管控可能导致第三次世界大战的风险。",
+     "tip": "主干：Message... warns of... risk; 听：notice报告式语气的语调变化",
+     "focus": [
+      {
+       "text": "World War Three",
+       "meaning": "第三次世界大战",
+       "note": "常用搭配：risk of...（...的风险）"
+      }
+     ]
+    },
+    {
+     "en": "Republicans are cautioned that the legislation could end up literally in global war.",
+     "zh": "共和党人被劝告称，该立法可能 literally 导致全球战争。",
+     "tip": "主干：Republicans are cautioned that...; 听：cautioned是过去式，语速稍慢",
+     "focus": [
+      {
+       "text": "literally in global war",
+       "meaning": "字面上导致全球战争",
+       "note": "常用搭配：make... inevitable（导致...不可避免）"
+      }
+     ]
+    },
+    {
+     "en": "The warning highlights growing tension between tech policy and national security.",
+     "zh": "这一警告凸显了科技政策与国家安全之间日益加剧的紧张关系。",
+     "tip": "主干：The warning highlights...; 听：highlights后接名词短语，重音在highlights",
+     "focus": [
+      {
+       "text": "growing tension",
+       "meaning": "日益加剧的紧张关系",
+       "note": "常用搭配：between A and B（A与B之间）"
+      }
+     ]
+    },
+    {
+     "en": "Tech export rules are now linked to broader geopolitical stability concerns.",
+     "zh": "科技出口规则现在与更广泛的地缘政治稳定性问题联系在一起。",
+     "tip": "主干：Tech export rules are now linked to...; 听：linked to是固定搭配，注意/d/的连读",
+     "focus": [
+      {
+       "text": "geopolitical stability",
+       "meaning": "地缘政治稳定性",
+       "note": "常用搭配：concerns about...（...的担忧）"
+      }
+     ]
+    },
+    {
+     "en": "Observers say the chip bill debate reflects wider US-China tech rivalry.",
+     "zh": "观察人士称，芯片法案的辩论反映了更广泛的美中科技竞争。",
+     "tip": "主干：Observers say that...; 听：say that从句中that可省略，注意观点导入词",
+     "focus": [
+      {
+       "text": "US-China tech rivalry",
+       "meaning": "美中科技竞争",
+       "note": "常用搭配：rivalry over...（...之间的竞争）"
+      }
+     ]
+    },
+    {
+     "en": "Congress must balance chip export goals with avoiding catastrophic global consequences.",
+     "zh": "国会必须在芯片出口目标与避免灾难性的全球后果之间取得平衡。",
+     "tip": "主干：Congress must balance... with...; 听：balance...with...结构，注意must的情态动词语调",
+     "focus": [
+      {
+       "text": "catastrophic global consequences",
+       "meaning": "灾难性的全球后果",
+       "note": "常用搭配：avoid...ing（避免做...）"
+      }
+     ]
+    },
+    {
+     "en": "All eyes on how Republicans respond to the presidential warning soon.",
+     "zh": "所有人都在关注共和党人 soon 对总统警告的回应。",
+     "tip": "主干：All eyes on...; 听：eyes on是固定搭配，注意soon的位置和语速",
+     "focus": [
+      {
+       "text": "presidential warning",
+       "meaning": "总统警告",
+       "note": "常用搭配：respond to...（对...做出回应）"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did the message reportedly warn congressional Republicans about?",
+     "options": [
+      "New chip export controls could lead to World War III",
+      "Taiwan's chip industry would collapse",
+      "President Trump would resign",
+      "Global tech markets would stabilize"
+     ],
+     "answer": 0,
+     "explainZh": "选项0正确：消息警告称新的芯片出口管控可能导致第三次世界大战。"
+    }
+   ]
+  },
+  {
+   "id": "ui8iuk",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "publishedAt": "2026-12-28T22:30:28.000Z",
+   "title": "AI's gift to workers in 2027 could be more security holes to patch",
+   "titleZh": "AI给2027年工人的礼物或是更多需要补丁的安全漏洞",
+   "summaryZh": "AI尚未带来职位荒，但正挤压初级程序员，同时创造建筑工作，并可能增加对网络威胁防御人员的需求。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "AI has not caused a job apocalypse yet, but it is squeezing junior programmers.",
+     "zh": "AI尚未导致职位荒，但正挤压初级程序员。",
+     "tip": "主干：AI尚未导致职位荒；听：注意 squeezing 的连读",
+     "focus": [
+      {
+       "text": "squeezing junior programmers",
+       "meaning": "挤压初级程序员",
+       "note": "表示压迫或榨取的动作"
+      }
+     ]
+    },
+    {
+     "en": "The technology is creating new construction work and increasing demand for cyber defense roles.",
+     "zh": "这项技术正在创造新的建筑工作，并增加网络防御岗位的需求。",
+     "tip": "主干：技术正在创造新工作；听：注意 create 和 increasing 的语速",
+     "focus": [
+      {
+       "text": "construction work",
+       "meaning": "建筑工作",
+       "note": "指新兴的就业领域"
+      }
+     ]
+    },
+    {
+     "en": "More security holes may appear, requiring workers to patch and fix software vulnerabilities.",
+     "zh": "可能出现更多安全漏洞，要求工人进行补丁修复和修复软件漏洞。",
+     "tip": "主干：可能出现更多漏洞；听：注意 may appear 的弱形式",
+     "focus": [
+      {
+       "text": "security holes",
+       "meaning": "安全漏洞",
+       "note": "网络安全中的常见问题"
+      }
+     ]
+    },
+    {
+     "en": "Companies need more people to defend against growing cyber threats from AI systems.",
+     "zh": "公司需要更多的人来防御AI系统带来的日益增长的网络威胁。",
+     "tip": "主干：公司需要更多防御者；听：注意 growing 的重音",
+     "focus": []
+    },
+    {
+     "en": "This trend shows AI changing the job market rather than simply eliminating positions.",
+     "zh": "这一趋势表明AI正在改变就业市场，而非简单地消除职位。",
+     "tip": "主干：显示AI在改变就业市场；听：注意 changing 的连读",
+     "focus": [
+      {
+       "text": "job market",
+       "meaning": "就业市场",
+       "note": "经济和职业的核心概念"
+      }
+     ]
+    },
+    {
+     "en": "Workers should focus on learning skills to protect systems and manage AI tools effectively.",
+     "zh": "工人应专注于学习保护系统和有效管理AI工具的技能。",
+     "tip": "主干：工人应专注于学习技能；听：注意 should focus on 的语调",
+     "focus": [
+      {
+       "text": "manage AI tools",
+       "meaning": "管理AI工具",
+       "note": "实用的职业技能搭配"
+      }
+     ]
+    },
+    {
+     "en": "Education and training programs are adapting to prepare people for these new technology roles.",
+     "zh": "教育和培训项目正在适应，以准备人们从事这些新的技术岗位。",
+     "tip": "主干：项目正在适应准备人们；听：注意 adapting 的重音",
+     "focus": [
+      {
+       "text": "technology roles",
+       "meaning": "技术岗位",
+       "note": "未来的职业发展方向"
+      }
+     ]
+    },
+    {
+     "en": "Industry experts predict continued evolution of AI's impact on different professions.",
+     "zh": "行业专家预测AI对不同职业的影响将持续演变。",
+     "tip": "主干：专家预测持续演变；听：注意 predict 的语速",
+     "focus": [
+      {
+       "text": "continued evolution",
+       "meaning": "持续演变",
+       "note": "描述变化过程的常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "Listeners should watch for further changes in how AI affects employment and security needs.",
+     "zh": "听众应关注AI如何影响就业和安全需求的进一步变化。",
+     "tip": "主干：应关注进一步变化；听：注意 watch for 的连读",
+     "focus": [
+      {
+       "text": "employment and security",
+       "meaning": "就业和安全",
+       "note": "本故事的两个核心主题"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "According to the briefing, what is AI doing to junior programmers?",
+     "options": [
+      "Creating more jobs for them",
+      "Squeezing them out of the market",
+      "Training them in new skills",
+      "Protecting them from cyber threats"
+     ],
+     "answer": 1,
+     "explainZh": "AI正在挤压初级程序员，而不是创造更多职位或保护他们。"
+    }
+   ]
+  },
+  {
+   "id": "u2wfmv",
+   "category": "ai",
+   "source": "Google",
+   "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "publishedAt": "2026-12-28T16:00:00.000Z",
+   "title": "Google tools help keep 2027 resolutions",
+   "titleZh": "Google工具助你守住2027年决心",
+   "summaryZh": "两句中文：Google发布新功能帮助实现新年目标。AI模式、搜索实时等工具提供支持。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Google announced new AI features to support 2027 resolutions",
+     "zh": "Google发布新AI功能支持2027年决心",
+     "tip": "核心词：announced new AI features；听：注意new后的元音连读",
+     "focus": [
+      {
+       "text": "AI features",
+       "meaning": "AI功能",
+       "note": "常用搭配：AI tools, AI mode"
+      }
+     ]
+    },
+    {
+     "en": "AI Mode helps users track goals with smart suggestions",
+     "zh": "AI模式通过智能建议帮助用户跟踪目标",
+     "tip": "核心词：smart suggestions；听：suggestions中的s是轻读",
+     "focus": [
+      {
+       "text": "smart suggestions",
+       "meaning": "智能建议",
+       "note": "常用搭配：get suggestions, follow suggestions"
+      }
+     ]
+    },
+    {
+     "en": "Search Live lets users practice new habits through video",
+     "zh": "搜索实时让用户通过视频练习新习惯",
+     "tip": "核心词：practice new habits；听：practice中的c发轻音",
+     "focus": [
+      {
+       "text": "Search Live",
+       "meaning": "搜索实时",
+       "note": "常用搭配：use Search Live, go live"
+      }
+     ]
+    },
+    {
+     "en": "Personal Intelligence offers personalized progress reports",
+     "zh": "个人智能提供个性化进度报告",
+     "tip": "核心词：personalized progress；听：personalized中的ed是轻读",
+     "focus": [
+      {
+       "text": "Personal Intelligence",
+       "meaning": "个人智能",
+       "note": "常用搭配：Google's Personal Intelligence"
+      }
+     ]
+    },
+    {
+     "en": "Google Flights helps track travel-related resolution goals",
+     "zh": "Google航班有助于追踪与旅行相关的决心目标",
+     "tip": "核心词：track travel goals；听：track的k是轻读",
+     "focus": []
+    },
+    {
+     "en": "These tools aim to increase user success rate in 2027",
+     "zh": "这些工具旨在提高2027年用户成功率",
+     "tip": "核心词：increase success rate；听：increase中的x是轻读",
+     "focus": [
+      {
+       "text": "success rate",
+       "meaning": "成功率",
+       "note": "常用搭配：improve success rate, track rate"
+      }
+     ]
+    },
+    {
+     "en": "Users can access these features through Google Search app",
+     "zh": "用户可以通过Google搜索应用访问这些功能",
+     "tip": "核心词：access these features；听：access中的x是轻读",
+     "focus": [
+      {
+       "text": "Google Search app",
+       "meaning": "Google搜索应用",
+       "note": "常用搭配：download app, open app"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which Google feature helps users track goals with smart suggestions?",
+     "options": [
+      "AI Mode",
+      "Search Live",
+      "Personal Intelligence",
+      "Google Flights"
+     ],
+     "answer": 0,
+     "explainZh": "AI Mode通过智能建议帮助用户跟踪目标。"
+    },
+    {
+     "q": "What can Search Live help users practice through video?",
+     "options": [
+      "new habits",
+      "old routines",
+      "search history",
+      "flight schedules"
+     ],
+     "answer": 0,
+     "explainZh": "Search Live让用户通过视频练习新习惯。"
+    }
+   ]
+  },
+  {
+   "id": "1gzs2bi",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-27T23:05:52.000Z",
+   "title": "Ukraine hails first use of home-made missiles",
+   "titleZh": "乌克兰称首次使用国产导弹",
+   "summaryZh": "两句中文：乌克兰领导人宣布国产导弹正式投入使用。这标志着乌克兰在本土武器装备方面取得重大突破。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Ukraine's President Zelensky announced that home-made ballistic missiles have been used operationally for the first time before year-end.",
+     "zh": "乌克兰泽连斯基总统宣布，国产弹道导弹首次投入作战使用，且在年内完成。",
+     "tip": "主干：总统宣布……首次投入作战；听：注意 announce 后的 that 从句语序，及 used 的过去分词形式。",
+     "focus": [
+      {
+       "text": "home-made ballistic missiles",
+       "meaning": "国产弹道导弹",
+       "note": "搭配表示‘自产’的常用形容词"
+      }
+     ]
+    },
+    {
+     "en": "The strike used only Ukrainian-made cruise and ballistic missiles, marking a shift from reliance on foreign supplies.",
+     "zh": "此次打击仅使用了国产巡航导弹和弹道导弹，标志着从依赖外国武器的转变。",
+     "tip": "主干：打击仅使用了……；转折：marking a shift from reliance on foreign supplies。听：shift from 的连读和 from 的弱形式。",
+     "focus": [
+      {
+       "text": "reliance on foreign supplies",
+       "meaning": "对外国武器的依赖",
+       "note": "reliance on 表示‘依赖’，常搭配 on"
+      }
+     ]
+    },
+    {
+     "en": "This achievement demonstrates Ukraine's growing domestic defense industry capability and self-reliance.",
+     "zh": "这一成就展示了乌克兰国防工业能力的增强和自给自足的趋势。",
+     "tip": "主干：This achievement demonstrates … capability；听：demonstrates 的重音在第一音节，en 为弱形式。",
+     "focus": [
+      {
+       "text": "domestic defense industry",
+       "meaning": "国内国防工业",
+       "note": "defense industry 表示‘国防工业’，domestic 修饰其范围"
+      }
+     ]
+    },
+    {
+     "en": "Western allies have closely watched Ukraine's efforts to develop independent missile production capacity.",
+     "zh": "西方盟友密切关注乌克兰发展独立导弹生产能力的努力。",
+     "tip": "主干：allies have closely watched … efforts；听：closely 为副词修饰 watched，注意词序和介词 on 的省略。",
+     "focus": [
+      {
+       "text": "independent missile production",
+       "meaning": "独立导弹生产",
+       "note": "independent 表示‘独立的’，production 为名词"
+      }
+     ]
+    },
+    {
+     "en": "The successful use of these missiles strengthens Ukraine's strategic position in ongoing conflict negotiations.",
+     "zh": "这些导弹的成功使用加强了乌克兰在持续冲突谈判中的战略位置。",
+     "tip": "主干：The use strengthens … position；听：successful 重在第一音节，use 的形式变化，strengthens 为第三人称单数。",
+     "focus": [
+      {
+       "text": "strategic position",
+       "meaning": "战略位置",
+       "note": "position 在谈判或冲突语境中常指‘筹码’或‘地位’"
+      }
+     ]
+    },
+    {
+     "en": "Observers note this milestone could influence future arms control discussions and regional security dynamics.",
+     "zh": "观察家指出，这一里程碑可能影响未来的军备管控谈判和地区安全格局。",
+     "tip": "主干：Observers note … could influence …；听：note 为动词，重在音节，could influence 表示‘可能影响’，注意 could 的弱形式。",
+     "focus": [
+      {
+       "text": "milestone",
+       "meaning": "里程碑",
+       "note": "milestone 表示‘重要事件或阶段’，常用于成就描述"
+      }
+     ]
+    },
+    {
+     "en": "Ukraine plans to expand production of these missiles to sustain long-term military operations.",
+     "zh": "乌克兰计划扩大这些导弹的生产，以维持长期军事行动。",
+     "tip": "主干：Ukraine plans to expand … to sustain …；听：plan to 的连读，sustain 的重在第一音节。",
+     "focus": [
+      {
+       "text": "long-term military operations",
+       "meaning": "长期军事行动",
+       "note": "long-term 作定语时需连字符"
+      }
+     ]
+    },
+    {
+     "en": "The coming weeks will show if production rates can meet the demands of active front-line usage.",
+     "zh": "未来几周将检验生产速率是否能满足前线实际使用的需求。",
+     "tip": "主干：The coming weeks will show …；听：coming weeks 的连读，can meet 的语速要快，注意 meet 的元音变化。",
+     "focus": [
+      {
+       "text": "production rates",
+       "meaning": "生产速率",
+       "note": "rates 复数形式，表示‘产量或速度’"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did President Zelensky announce about Ukrainian missiles?",
+     "options": [
+      "He announced the successful test of a new foreign-made missile system.",
+      "He announced the first operational use of home-made ballistic missiles before the end of the year.",
+      "He announced a deal to buy more missiles from Western allies.",
+      "He announced the retirement of old missile models."
+     ],
+     "answer": 1,
+     "explainZh": "泽连斯基宣布国产导弹首次投入作战使用，且在年内完成。"
+    },
+    {
+     "q": "What type of missiles were used in the strike mentioned in the briefing?",
+     "options": [
+      "Only Russian-made missiles captured by Ukraine.",
+      "Only Ukrainian-made cruise and ballistic missiles.",
+      "A mix of Ukrainian and Iranian-made missiles.",
+      "Only long-range missiles supplied by the US."
+     ],
+     "answer": 1,
+     "explainZh": "打击仅使用了国产巡航导弹和弹道导弹。"
+    }
+   ]
+  },
+  {
+   "id": "1ef6v0y",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-28T03:10:33.000Z",
+   "title": "Serbia students win presidential election",
+   "titleZh": "塞尔维亚学生胜选总统",
+   "summaryZh": "两句中文：学生运动候选人获83.7%得票，宣布胜选。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Serbia's student-led movement declared victory after the presidential election last week.",
+     "zh": "塞尔维亚学生领导的运动在上周大选后宣布胜选。",
+     "tip": "主语+动词+介词；听：declaration 重音在第2音节。",
+     "focus": [
+      {
+       "text": "student-led movement",
+       "meaning": "学生领导的运动",
+       "note": "常用于形容年轻人发起的社会变革"
+      }
+     ]
+    },
+    {
+     "en": "Radomir Saičić, the Student List candidate, won about 84 percent of the vote.",
+     "zh": "拉多米尔·萨伊奇，学生名单候选人，获得约84%的选票。",
+     "tip": "数字读法；听：percent 读作 /pəˈsent/，重音在后半部分。",
+     "focus": [
+      {
+       "text": "Student List candidate",
+       "meaning": "学生名单候选人",
+       "note": "指特定学生组织提名的参选人"
+      }
+     ]
+    },
+    {
+     "en": "Preliminary data from pollster CRTA showed his lead over other candidates was very large.",
+     "zh": "民调机构CRTA的初步数据显示他对其他候选人的领先优势非常大。",
+     "tip": "被动语态；听：data 是复数，谓语动词用 are 或 showed。",
+     "focus": [
+      {
+       "text": "pollster CRTA",
+       "meaning": "民调机构CRTA",
+       "note": "民意调查机构的简称"
+      }
+     ]
+    },
+    {
+     "en": "The result marks a major shift in Serbia's political landscape.",
+     "zh": "这一结果标志着塞尔维亚政治格局的重大转变。",
+     "tip": "动词 marks；听：landscape 重音在第一个音节 /ˈleɪskəp/。",
+     "focus": [
+      {
+       "text": "political landscape",
+       "meaning": "政治格局",
+       "note": "比喻国家的政治状况或格局"
+      }
+     ]
+    },
+    {
+     "en": "Observers say the high turnout shows strong public demand for change.",
+     "zh": "观察家们说，高投票率显示公众对变革有强烈需求。",
+     "tip": "高频词 strong demand；听：turnout 重音在第一音节 /ˈtɜːnaʊt/。",
+     "focus": [
+      {
+       "text": "high turnout",
+       "meaning": "高投票率",
+       "note": "选民参与度的重要指标"
+      }
+     ]
+    },
+    {
+     "en": "The victory follows weeks of student protests demanding political reform.",
+     "zh": "此次胜选是在数周学生抗议要求政治改革后发生的。",
+     "tip": "表示时间顺序的从句；听：weeks of 读作 /wiːks əv/，弱读 /ə/。",
+     "focus": [
+      {
+       "text": "political reform",
+       "meaning": "政治改革",
+       "note": "指政体或政策的系统性改变"
+      }
+     ]
+    },
+    {
+     "en": "International analysts will watch how the new administration handles economic and foreign policy challenges.",
+     "zh": "国际分析人士将关注新政府如何处理经济和外交政策挑战。",
+     "tip": "watch how引导的状语从句；听：analysts 重音在第二音节 /ˈænəlɪsts/。",
+     "focus": [
+      {
+       "text": "foreign policy",
+       "meaning": "外交政策",
+       "note": "国家对外的政策方向"
+      }
+     ]
+    },
+    {
+     "en": "Watch for further developments as the government prepares for the transition period.",
+     "zh": "关注政府过渡期准备的进一步发展。",
+     "tip": "transition period 词组；听：prepare 重音在第2音节 /prɪˈpeə/。",
+     "focus": [
+      {
+       "text": "transition period",
+       "meaning": "过渡期",
+       "note": "权力交接的时间段"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did Radomir Saičić secure according to preliminary data?",
+     "options": [
+      "A) 73.7% of the vote",
+      "B) 83.7% of the vote",
+      "C) 93.7% of the vote",
+      "D) 63.7% of the vote"
+     ],
+     "answer": 1,
+     "explainZh": "萨伊奇获得了约83.7%的选票。"
+    },
+    {
+     "q": "What does the high voter turnout indicate according to observers?",
+     "options": [
+      "A) Low public interest",
+      "B) Strong demand for change",
+      "C) Election fraud",
+      "D) Voter apathy"
+     ],
+     "answer": 1,
+     "explainZh": "观察家认为高投票率显示公众对变革有强烈需求。"
+    }
+   ]
+  },
+  {
+   "id": "1yr3ygi",
+   "category": "world",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6093261/sudan-accuses-ethiopia-of-civil-war-involvement-threatening-regional-stability",
+   "publishedAt": "2026-12-28T09:46:18.000Z",
+   "title": "Sudan accuses Ethiopia of civil war involvement",
+   "titleZh": "苏丹指责埃塞俄比亚卷入内战",
+   "summaryZh": "苏丹指责邻国埃塞俄比亚卷入其内战，引发对非洲之角地区冲突升级的担忧。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Sudan accuses Ethiopia of supporting rebel groups in its civil war.",
+     "zh": "苏丹指责埃塞俄比亚支持其内战中的叛军。",
+     "tip": "指责……卷入；支持叛军",
+     "focus": [
+      {
+       "text": "supporting rebel groups",
+       "meaning": "支持叛军",
+       "note": "常用于冲突报道"
+      }
+     ]
+    },
+    {
+     "en": "This accusation raises fears of a new regional conflict in the Horn of Africa.",
+     "zh": "此指责引发了对非洲之角地区新冲突的担忧。",
+     "tip": "raise fears of；regional conflict",
+     "focus": [
+      {
+       "text": "regional conflict",
+       "meaning": "地区冲突",
+       "note": "指多国涉及的战争"
+      }
+     ]
+    },
+    {
+     "en": "Ethiopia denies the allegations and calls them unfounded.",
+     "zh": "埃塞俄比亚否认这些指责，并称其无根据。",
+     "tip": "deny allegations；call unfounded",
+     "focus": []
+    },
+    {
+     "en": "The tension threatens to destabilize the already fragile Horn of Africa region.",
+     "zh": "这种紧张局势威胁使本已脆弱的非洲之角地区不稳定。",
+     "tip": "destabilize the region；fragile region",
+     "focus": []
+    },
+    {
+     "en": "Both countries have a history of border disputes and military clashes.",
+     "zh": "两国都有边境争端和军事冲突的历史。",
+     "tip": "border disputes；military clashes",
+     "focus": [
+      {
+       "text": "border disputes",
+       "meaning": "边境争端",
+       "note": "历史遗留问题"
+      }
+     ]
+    },
+    {
+     "en": "International observers warn that escalation could draw in neighboring states.",
+     "zh": "国际观察员警告升级可能波及邻国。",
+     "tip": "draw in neighboring states；escalation",
+     "focus": [
+      {
+       "text": "draw in",
+       "meaning": "卷入、拉拢",
+       "note": "常用于冲突扩大"
+      }
+     ]
+    },
+    {
+     "en": "The civil war in Sudan has caused massive displacement and humanitarian crisis.",
+     "zh": "苏丹内战导致大规模流离失所和人道主义危机。",
+     "tip": "cause displacement；humanitarian crisis",
+     "focus": [
+      {
+       "text": "humanitarian crisis",
+       "meaning": "人道主义危机",
+       "note": "常见于战争报道"
+      }
+     ]
+    },
+    {
+     "en": "Diplomatic efforts are underway to prevent further spread of violence.",
+     "zh": "外交努力进行中，以防止暴力进一步扩散。",
+     "tip": "prevent further spread；diplomatic efforts",
+     "focus": [
+      {
+       "text": "diplomatic efforts",
+       "meaning": "外交努力",
+       "note": "旨在化解危机"
+      }
+     ]
+    },
+    {
+     "en": "Watch for potential border skirmishes as tensions rise between the two nations.",
+     "zh": "关注两国紧张局势上升可能导致的边境小规模冲突。",
+     "tip": "border skirmishes；tensions rise",
+     "focus": [
+      {
+       "text": "tensions rise",
+       "meaning": "紧张局势上升",
+       "note": "常用于描述冲突升级"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is Sudan accusing Ethiopia of?",
+     "options": [
+      "Supporting rebel groups in its civil war",
+      "Invading Sudanese territory",
+      "Cutting off trade routes",
+      "Recognizing a new government"
+     ],
+     "answer": 0,
+     "explainZh": "苏丹指责埃塞俄比亚支持其内战中的叛军。"
+    },
+    {
+     "q": "What region is feared to be at risk of conflict escalation?",
+     "options": [
+      "The Sahel",
+      "The Horn of Africa",
+      "North Africa",
+      "West Africa"
+     ],
+     "answer": 1,
+     "explainZh": "非洲之角地区担心冲突升级。"
+    }
+   ]
+  },
+  {
+   "id": "weicd4",
+   "category": "world",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
+   "publishedAt": "2026-12-29T03:55:55.000Z",
+   "title": "Melbourne jetski crash kills two swimmers",
+   "titleZh": "墨尔本滑水摩托撞泳客致两死",
+   "summaryZh": "两名游泳者在阿尔托纳海滩被滑水摩托撞死，一名66岁男子和一名16岁少女身亡。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Witnesses described the jetski crash at Altona beach as feeling like a war zone.",
+     "zh": "目击者将阿尔托纳海滩的滑水摩托事故描述为像战区一样。",
+     "tip": "war zone像战区；described as...像……一样。",
+     "focus": [
+      {
+       "text": "war zone",
+       "meaning": "战区",
+       "note": "常用于比喻极其混乱的场景"
+      }
+     ]
+    },
+    {
+     "en": "A 66-year-old man and a 16-year-old girl were killed after being struck by the jetski.",
+     "zh": "一名66岁男子和一名16岁少女在被滑水摩托撞击后身亡。",
+     "tip": "struck by...被……撞击；被杀身亡。",
+     "focus": [
+      {
+       "text": "struck by",
+       "meaning": "被……撞击",
+       "note": "交通事故常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "The victims were identified as Walid Akoumi from Dallas and a girl from Melton West.",
+     "zh": "死者被确认是来自达拉斯的Walid Akoumi和一名来自Melton West的少女。",
+     "tip": "identified as...被确认为……；Melton West是一个郊区。",
+     "focus": [
+      {
+       "text": "Melton West",
+       "meaning": "Melton West（墨尔本西部一个郊区）",
+       "note": "地名，常与“girl”搭配"
+      }
+     ]
+    },
+    {
+     "en": "The jetski was out of control and ploughed into swimmers in the shallow water.",
+     "zh": "这艘滑水摩托失控，撞上了浅水区的游泳者。",
+     "tip": "ploughed into猛撞进；shallow water浅水区。",
+     "focus": [
+      {
+       "text": "ploughed into",
+       "meaning": "猛撞进",
+       "note": "形容车辆或船只猛烈冲入"
+      }
+     ]
+    },
+    {
+     "en": "Police are investigating the cause of the jetski accident at the popular Melbourne beach.",
+     "zh": "警方正在调查这起在热门墨尔本海滩发生的滑水摩托事故原因。",
+     "tip": "investigating the cause调查原因；popular beach热门海滩。",
+     "focus": [
+      {
+       "text": "investigating the cause",
+       "meaning": "调查原因",
+       "note": "警察常用短语"
+      }
+     ]
+    },
+    {
+     "en": "The incident has shocked the local community and raised water safety concerns.",
+     "zh": "这一事件震惊了当地社区，并引发了水上安全担忧。",
+     "tip": "raised concerns引发担忧；water safety水上安全。",
+     "focus": [
+      {
+       "text": "water safety",
+       "meaning": "水上安全",
+       "note": "重要公共话题"
+      }
+     ]
+    },
+    {
+     "en": "Witnesses said the scene was chaotic and resembled a war zone.",
+     "zh": "目击者称现场混乱，像战区一样。",
+     "tip": "resembled...像……一样；chaotic混乱的。",
+     "focus": [
+      {
+       "text": "resembled a war zone",
+       "meaning": "像战区一样",
+       "note": "比喻表达"
+      }
+     ]
+    },
+    {
+     "en": "Authorities are urging beachgoers to follow safety rules and watch out for others.",
+     "zh": "当局敦促海滩游客遵守安全规则，照看他人。",
+     "tip": "urging...敦促；follow safety rules遵守安全规则。",
+     "focus": [
+      {
+       "text": "follow safety rules",
+       "meaning": "遵守安全规则",
+       "note": "建议或命令常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "The families of the victims are mourning the sudden loss of their loved ones.",
+     "zh": "死者家属正在哀悼亲人的突然离世。",
+     "tip": "mourning the loss哀悼损失；sudden loss突然的损失。",
+     "focus": []
+    },
+    {
+     "en": "We will continue to follow this developing story and report any new updates.",
+     "zh": "我们将继续关注这起发展中的故事，并报道任何新更新。",
+     "tip": "continuing story发展中的故事；new updates新更新。",
+     "focus": [
+      {
+       "text": "developing story",
+       "meaning": "发展中的故事",
+       "note": "新闻专用短语"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did witnesses compare the scene of the jetski crash to?",
+     "options": [
+      "A quiet park",
+      "A war zone",
+      "A shopping mall",
+      "A sports game"
+     ],
+     "answer": 1,
+     "explainZh": "目击者将现场描述为‘战区一样’，选项1正确。"
+    },
+    {
+     "q": "Which two people were killed in the Altona beach jetski accident?",
+     "options": [
+      "A 66-year-old man and a 16-year-old girl",
+      "Two 66-year-old men",
+      "A 16-year-old boy and a 66-year-old woman",
+      "Two teenage girls"
+     ],
+     "answer": 0,
+     "explainZh": "摘要明确提到66岁男子Walid Akoumi和16岁Melton West少女身亡，选项0正确。"
+    }
+   ]
+  }
+ ]
+}

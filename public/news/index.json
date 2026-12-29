@@ -1,7 +1,15 @@
 {
- "latest": "2026-12-28",
- "updatedAt": "2026-12-28T02:21:27.944Z",
+ "latest": "2026-12-29",
+ "updatedAt": "2026-12-29T04:35:28.137Z",
  "days": [
+  {
+   "date": "2026-12-29",
+   "count": 10,
+   "ai": 6,
+   "world": 4,
+   "sentences": 83,
+   "headline": "AI创业者从OpenAI扩张中学到5课"
+  },
   {
    "date": "2026-12-28",
    "count": 8,
