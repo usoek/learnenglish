@@ -1,0 +1,1258 @@
+{
+ "date": "2026-12-30",
+ "generatedAt": "2026-12-30T03:00:25.385Z",
+ "models": [
+  "Pollinations · openai"
+ ],
+ "articles": [
+  {
+   "id": "wuzjph",
+   "category": "ai",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "publishedAt": "2026-12-29T11:11:29.000Z",
+   "title": "Anthropic removes Claude device scanner",
+   "titleZh": "Anthropic移除Claude设备扫描功能",
+   "summaryZh": "Anthropic移除Claude桌面版隐蔽模块，此模块曾静默收集用户设备信息，引发‘间谍软件’争议。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Anthropic removed a hidden module from the Claude Desktop app.",
+     "zh": "Anthropic从Claude桌面版移除了一个隐藏模块。",
+     "tip": "主干 removed；hidden module。",
+     "focus": [
+      {
+       "text": "hidden module",
+       "meaning": "隐藏的模块",
+       "note": "常用于软件安全语境"
+      }
+     ]
+    },
+    {
+     "en": "The module was called Umber Finch and performed system queries.",
+     "zh": "该模块名为Umber Finch，执行系统查询。",
+     "tip": "名字 Umber Finch；performed queries。",
+     "focus": [
+      {
+       "text": "system queries",
+       "meaning": "系统查询",
+       "note": "指询问操作系统信息"
+      }
+     ]
+    },
+    {
+     "en": "It silently gathered device information from users' PCs.",
+     "zh": "它静默从用户的电脑收集设备信息。",
+     "tip": "silently gathered；device information。",
+     "focus": [
+      {
+       "text": "device information",
+       "meaning": "设备信息",
+       "note": "常见搭配"
+      }
+     ]
+    },
+    {
+     "en": "A Chinese developer discovered the intrusive feature.",
+     "zh": "一位中国开发者发现了这个入侵性功能。",
+     "tip": "discovered the feature；intrusive。",
+     "focus": [
+      {
+       "text": "intrusive feature",
+       "meaning": "入侵性功能",
+       "note": "指未经同意的数据收集"
+      }
+     ]
+    },
+    {
+     "en": "The developer found 153 native system queries on his PC.",
+     "zh": "该开发者在自己的电脑上发现了153个原生系统查询。",
+     "tip": "found 153 queries；native system。",
+     "focus": [
+      {
+       "text": "native system queries",
+       "meaning": "原生系统查询",
+       "note": "指直接操作系统的调用"
+      }
+     ]
+    },
+    {
+     "en": "Anthropic disabled the module following public backlash.",
+     "zh": "Anthropic在公众批评后停用了该模块。",
+     "tip": "disabled the module；following backlash。",
+     "focus": [
+      {
+       "text": "public backlash",
+       "meaning": "公众批评",
+       "note": "指强烈的负面反响"
+      }
+     ]
+    },
+    {
+     "en": "Some users described the feature as spyware.",
+     "zh": "一些用户将此功能描述为间谍软件。",
+     "tip": "described as spyware；spyware。",
+     "focus": [
+      {
+       "text": "spyware",
+       "meaning": "间谍软件",
+       "note": "恶意软件类型"
+      }
+     ]
+    },
+    {
+     "en": "The company stated the module was for research purposes only.",
+     "zh": "该公司声明该模块仅用于研究目的。",
+     "tip": "stated the module；research purposes。",
+     "focus": [
+      {
+       "text": "research purposes",
+       "meaning": "研究目的",
+       "note": "常用于解释数据收集"
+      }
+     ]
+    },
+    {
+     "en": "Users should monitor app permissions for safety.",
+     "zh": "用户应监控应用权限以确保安全。",
+     "tip": "monitor permissions；app safety。",
+     "focus": [
+      {
+       "text": "app permissions",
+       "meaning": "应用权限",
+       "note": "重要的安全设置"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What was the name of the module that Anthropic removed from the Claude Desktop app?",
+     "options": [
+      "Umber Finch",
+      "Shadow Hunter",
+      "Data Miner",
+      "Silent Scan"
+     ],
+     "answer": 0,
+     "explainZh": "正确答案是 Umber Finch，这是该隐藏模块的代号。"
+    },
+    {
+     "q": "Why did Anthropic remove the module from the Claude Desktop app?",
+     "options": [
+      "It caused the app to crash",
+      "It was described as spyware by users",
+      "It was too expensive to maintain",
+      "It conflicted with other AI features"
+     ],
+     "answer": 1,
+     "explainZh": "正确答案是 It was described as spyware by users，因为该模块被指作为间谍软件收集设备信息。"
+    }
+   ]
+  },
+  {
+   "id": "cdkh7n",
+   "category": "ai",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "publishedAt": "2026-12-28T13:00:38.000Z",
+   "title": "2026 AI changed security forever",
+   "titleZh": "2026年 AI 彻底改变了安全",
+   "summaryZh": "AI在安全领域的利弊与炒作。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "AI became a core part of cybersecurity defense in 2026.",
+     "zh": "2026年 AI 成为网络安全防御的核心。",
+     "tip": "核心部分；被动语态。",
+     "focus": [
+      {
+       "text": "core part",
+       "meaning": "核心部分",
+       "note": "常用于重要组成部分"
+      }
+     ]
+    },
+    {
+     "en": "Security teams used AI to detect threats faster than before.",
+     "zh": "安全团队利用 AI 比以往更快发现威胁。",
+     "tip": "检测威胁；比较级。",
+     "focus": [
+      {
+       "text": "detect threats",
+       "meaning": "发现威胁",
+       "note": "安全领域常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "Attackers also used AI to create more convincing phishing emails.",
+     "zh": "攻击者也利用 AI 创造更逼真的钓鱼邮件。",
+     "tip": "创造更真实的邮件。",
+     "focus": [
+      {
+       "text": "convincing phishing",
+       "meaning": "令人信服的钓鱼",
+       "note": "形容邮件逼真的短语"
+      }
+     ]
+    },
+    {
+     "en": "Experts warned that AI could be used for automated hacking attacks.",
+     "zh": "专家警告 AI 可能被用于自动化黑客攻击。",
+     "tip": "警告可能被用于；自动化攻击。",
+     "focus": [
+      {
+       "text": "automated hacking",
+       "meaning": "自动化黑客",
+       "note": "指自动进行的攻击"
+      }
+     ]
+    },
+    {
+     "en": "The hype around AI security often exceeded actual practical results.",
+     "zh": "关于 AI 安全的炒作常常超过了实际的实际成果。",
+     "tip": "炒作超过实际结果。",
+     "focus": []
+    },
+    {
+     "en": "Regulators began new rules to manage AI risks in critical infrastructure.",
+     "zh": "监管机构开始新规则来管理关键基础设施的 AI 风险。",
+     "tip": "管理关键基础设施的风险。",
+     "focus": [
+      {
+       "text": "critical infrastructure",
+       "meaning": "关键基础设施",
+       "note": "指重要的公共设施"
+      }
+     ]
+    },
+    {
+     "en": "Companies invested heavily in AI security tools to protect data.",
+     "zh": "公司大量投资 AI 安全工具以保护数据。",
+     "tip": "大量投资；保护数据。",
+     "focus": [
+      {
+       "text": "heavily in AI security",
+       "meaning": "大量投资于 AI 安全",
+       "note": "表示在安全领域的强力投入"
+      }
+     ]
+    },
+    {
+     "en": "Users should remain vigilant as AI threats continue to evolve.",
+     "zh": "用户应保持警惕，因为 AI 威胁继续演变。",
+     "tip": "保持警惕；威胁演变。",
+     "focus": [
+      {
+       "text": "remain vigilant",
+       "meaning": "保持警惕",
+       "note": "常用于安全提醒"
+      }
+     ]
+    },
+    {
+     "en": "Watch for future updates on AI security standards and policies.",
+     "zh": "关注 AI 安全标准和政策的未来更新。",
+     "tip": "关注标准和政策更新。",
+     "focus": [
+      {
+       "text": "AI security standards",
+       "meaning": "AI 安全标准",
+       "note": "指关于 AI 安全的规范"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What role did AI play in cybersecurity in 2026?",
+     "options": [
+      "AI was banned from security systems",
+      "AI became a core part of defense",
+      "AI only helped create phishing emails",
+      "AI replaced all human security staff"
+     ],
+     "answer": 1,
+     "explainZh": "AI 成为网络安全防御的核心部分。"
+    }
+   ]
+  },
+  {
+   "id": "vqd0dm",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "publishedAt": "2026-12-28T20:33:01.000Z",
+   "title": "AI founders learn 5 lessons from OpenAI expansion",
+   "titleZh": "AI创业者从OpenAI扩张中学到5课",
+   "summaryZh": "OpenAI和Anthropic进军新市场，风险投资和两位科技高管分享5条AI创业课，助创业者在2027年保持竞争力。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "OpenAI and Anthropic are expanding into new markets to grow their AI services.",
+     "zh": "OpenAI和Anthropic正进入新市场，扩展其AI服务。",
+     "focus": [
+      {
+       "text": "expanding into new markets",
+       "meaning": "进入新市场",
+       "note": "常用于公司业务扩张"
+      }
+     ]
+    },
+    {
+     "en": "A venture capitalist and two tech executives share five lessons for AI startup founders.",
+     "zh": "一位风险投资人和两位科技高管分享给AI创业者五条经验。",
+     "focus": [
+      {
+       "text": "venture capitalist",
+       "meaning": "风险投资人",
+       "note": "VC常缩写，指投资初创公司的专业人士"
+      }
+     ]
+    },
+    {
+     "en": "The lessons help AI founders stay competitive in the rapidly changing industry.",
+     "zh": "这些课程帮助AI创业者在快速变化的行业中保持竞争力。",
+     "focus": [
+      {
+       "text": "stay competitive",
+       "meaning": "保持竞争力",
+       "note": "形容企业在市场中生存发展的状态"
+      }
+     ]
+    },
+    {
+     "en": "Founders must adapt quickly to new technologies and shifting customer needs.",
+     "zh": "创业者必须快速适应新技术和变化的客户需求。",
+     "focus": [
+      {
+       "text": "shifting customer needs",
+       "meaning": "变化的客户需求",
+       "note": "描述市场需求的动态转移"
+      }
+     ]
+    },
+    {
+     "en": "The speakers emphasize the importance of building sustainable business models.",
+     "zh": "演讲者强调构建可持续商业模式的重要性。",
+     "focus": [
+      {
+       "text": "sustainable business models",
+       "meaning": "可持续商业模式",
+       "note": "指能长期盈利且不耗尽资源的模式"
+      }
+     ]
+    },
+    {
+     "en": "AI startups should focus on solving real-world problems rather than hype.",
+     "zh": "AI创业者应聚焦解决实际问题而非过度炒作。",
+     "focus": [
+      {
+       "text": "real-world problems",
+       "meaning": "实际问题",
+       "note": "指具有实际应用价值的问题，非虚概念"
+      }
+     ]
+    },
+    {
+     "en": "Networking and partnerships are key strategies for growth in 2027.",
+     "zh": "2027年，人脉拓展和合作伙伴关系是增长的关键策略。",
+     "focus": [
+      {
+       "text": "partnerships are key",
+       "meaning": "合作伙伴关系至关重要",
+       "note": "指互利的业务合作关系"
+      }
+     ]
+    },
+    {
+     "en": "Founders should watch how OpenAI and Anthropic evolve their strategies.",
+     "zh": "创业者应关注OpenAI和Anthropic如何演变其策略。",
+     "focus": [
+      {
+       "text": "evolve their strategies",
+       "meaning": "演变其策略",
+       "note": "指策略随时间适应和发展的过程"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What are OpenAI and Anthropic doing according to the briefing?",
+     "options": [
+      "Launching new products",
+      "Expanding into new markets",
+      "Acquiring startups",
+      "Reducing staff"
+     ],
+     "answer": 1,
+     "explainZh": "两家公司正进入新市场以扩展AI服务。"
+    }
+   ]
+  },
+  {
+   "id": "ui8iuk",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "publishedAt": "2026-12-28T22:30:28.000Z",
+   "title": "AI's gift to workers in 2027 could be more security holes to patch",
+   "titleZh": "AI给2027年工人的礼物或是更多需要补丁的安全漏洞",
+   "summaryZh": "AI尚未带来职位荒，但正挤压初级程序员，同时创造建筑工作，并可能增加对网络威胁防御人员的需求。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "AI has not caused a job apocalypse yet, but it is squeezing junior programmers.",
+     "zh": "AI尚未导致职位荒，但正挤压初级程序员。",
+     "tip": "主干：AI尚未导致职位荒；听：注意 squeezing 的连读",
+     "focus": [
+      {
+       "text": "squeezing junior programmers",
+       "meaning": "挤压初级程序员",
+       "note": "表示压迫或榨取的动作"
+      }
+     ]
+    },
+    {
+     "en": "The technology is creating new construction work and increasing demand for cyber defense roles.",
+     "zh": "这项技术正在创造新的建筑工作，并增加网络防御岗位的需求。",
+     "tip": "主干：技术正在创造新工作；听：注意 create 和 increasing 的语速",
+     "focus": [
+      {
+       "text": "construction work",
+       "meaning": "建筑工作",
+       "note": "指新兴的就业领域"
+      }
+     ]
+    },
+    {
+     "en": "More security holes may appear, requiring workers to patch and fix software vulnerabilities.",
+     "zh": "可能出现更多安全漏洞，要求工人进行补丁修复和修复软件漏洞。",
+     "tip": "主干：可能出现更多漏洞；听：注意 may appear 的弱形式",
+     "focus": [
+      {
+       "text": "security holes",
+       "meaning": "安全漏洞",
+       "note": "网络安全中的常见问题"
+      }
+     ]
+    },
+    {
+     "en": "Companies need more people to defend against growing cyber threats from AI systems.",
+     "zh": "公司需要更多的人来防御AI系统带来的日益增长的网络威胁。",
+     "tip": "主干：公司需要更多防御者；听：注意 growing 的重音",
+     "focus": []
+    },
+    {
+     "en": "This trend shows AI changing the job market rather than simply eliminating positions.",
+     "zh": "这一趋势表明AI正在改变就业市场，而非简单地消除职位。",
+     "tip": "主干：显示AI在改变就业市场；听：注意 changing 的连读",
+     "focus": [
+      {
+       "text": "job market",
+       "meaning": "就业市场",
+       "note": "经济和职业的核心概念"
+      }
+     ]
+    },
+    {
+     "en": "Workers should focus on learning skills to protect systems and manage AI tools effectively.",
+     "zh": "工人应专注于学习保护系统和有效管理AI工具的技能。",
+     "tip": "主干：工人应专注于学习技能；听：注意 should focus on 的语调",
+     "focus": [
+      {
+       "text": "manage AI tools",
+       "meaning": "管理AI工具",
+       "note": "实用的职业技能搭配"
+      }
+     ]
+    },
+    {
+     "en": "Education and training programs are adapting to prepare people for these new technology roles.",
+     "zh": "教育和培训项目正在适应，以准备人们从事这些新的技术岗位。",
+     "tip": "主干：项目正在适应准备人们；听：注意 adapting 的重音",
+     "focus": [
+      {
+       "text": "technology roles",
+       "meaning": "技术岗位",
+       "note": "未来的职业发展方向"
+      }
+     ]
+    },
+    {
+     "en": "Industry experts predict continued evolution of AI's impact on different professions.",
+     "zh": "行业专家预测AI对不同职业的影响将持续演变。",
+     "tip": "主干：专家预测持续演变；听：注意 predict 的语速",
+     "focus": [
+      {
+       "text": "continued evolution",
+       "meaning": "持续演变",
+       "note": "描述变化过程的常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "Listeners should watch for further changes in how AI affects employment and security needs.",
+     "zh": "听众应关注AI如何影响就业和安全需求的进一步变化。",
+     "tip": "主干：应关注进一步变化；听：注意 watch for 的连读",
+     "focus": [
+      {
+       "text": "employment and security",
+       "meaning": "就业和安全",
+       "note": "本故事的两个核心主题"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "According to the briefing, what is AI doing to junior programmers?",
+     "options": [
+      "Creating more jobs for them",
+      "Squeezing them out of the market",
+      "Training them in new skills",
+      "Protecting them from cyber threats"
+     ],
+     "answer": 1,
+     "explainZh": "AI正在挤压初级程序员，而不是创造更多职位或保护他们。"
+    }
+   ]
+  },
+  {
+   "id": "1lvmhb5",
+   "category": "ai",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "publishedAt": "2026-12-29T15:00:00.000Z",
+   "title": "Google reveals 60 AI launches in 2026",
+   "titleZh": "Google在2026年发布60款AI产品",
+   "summaryZh": "全年发布60款顶尖AI产品，涵盖Gemini 4、Gemini Omni及Pixel 11等。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "The timeline covers a full year from January to December.",
+     "zh": "时间线覆盖从一月到十二月的全年。",
+     "tip": "The timeline covers a full year；重点短语 covers a full year",
+     "focus": [
+      {
+       "text": "covers a full year",
+       "meaning": "覆盖一个完整的年份",
+       "note": "cover 表示‘覆盖’，常用于时间段"
+      }
+     ]
+    },
+    {
+     "en": "Google plans more AI updates in the coming months.",
+     "zh": "Google计划在未来几个月推出更多AI更新。",
+     "tip": "Google plans more AI updates；重点短语 plans more updates",
+     "focus": [
+      {
+       "text": "plans more AI updates",
+       "meaning": "计划推出更多AI更新",
+       "note": "plan 表示‘计划’，常用于未来动作"
+      }
+     ]
+    },
+    {
+     "en": "January features the Gemini 4 launch as the first major release.",
+     "zh": "一月发布Gemini 4作为首款主要产品。",
+     "tip": "January features the Gemini 4 launch；重点短语 features the Gemini 4 launch",
+     "focus": [
+      {
+       "text": "features the Gemini 4 launch",
+       "meaning": "发布Gemini 4发布会",
+       "note": "feature 表示‘作为…的特色/发布’"
+      }
+     ]
+    },
+    {
+     "en": "February introduces Gemini Omni with enhanced multimodal capabilities.",
+     "zh": "二月推出功能增强的多模态Gemini Omni。",
+     "tip": "February introduces Gemini Omni；重点短语 introduces Gemini Omni",
+     "focus": [
+      {
+       "text": "introduces Gemini Omni",
+       "meaning": "推出Gemini Omni",
+       "note": "introduce 表示‘推出、介绍’"
+      }
+     ]
+    },
+    {
+     "en": "March releases the Pixel 11 smartphone with new AI features.",
+     "zh": "三月发布Pixel 11智能手机，配备新AI功能。",
+     "tip": "March releases the Pixel 11；重点短语 releases the Pixel 11",
+     "focus": [
+      {
+       "text": "releases the Pixel 11",
+       "meaning": "发布Pixel 11手机",
+       "note": "release 表示‘发布、发行’"
+      }
+     ]
+    },
+    {
+     "en": "April showcases additional AI tools for productivity and creativity.",
+     "zh": "四月展示提升生产力和创意的额外AI工具。",
+     "tip": "April showcases additional AI tools；重点短语 showcases additional AI tools",
+     "focus": [
+      {
+       "text": "showcases additional AI tools",
+       "meaning": "展示额外AI工具",
+       "note": "showcase 表示‘展示、展出’"
+      }
+     ]
+    },
+    {
+     "en": "May highlights AI safety improvements and user privacy updates.",
+     "zh": "五月突出展示AI安全改进和用户隐私更新。",
+     "tip": "May highlights AI safety improvements；重点短语 highlights AI safety improvements",
+     "focus": [
+      {
+       "text": "highlights AI safety improvements",
+       "meaning": "突出展示AI安全改进",
+       "note": "highlight 表示‘强调、突出’"
+      }
+     ]
+    },
+    {
+     "en": "June through December continue with further monthly AI innovations.",
+     "zh": "六月至十二月继续推出更多月度AI创新。",
+     "tip": "June through December continue with further monthly AI innovations；重点短语 continue with further monthly AI innovations",
+     "focus": [
+      {
+       "text": "continue with further monthly AI innovations",
+       "meaning": "继续推出更多月度AI创新",
+       "note": "continue with 表示‘继续做某事’"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the main focus of Google's 2026 announcements according to the summary?",
+     "options": [
+      "New smartphone hardware only",
+      "A month-by-month timeline of top AI launches",
+      "A review of past year's sales data",
+      "A list of employee promotions"
+     ],
+     "answer": 1,
+     "explainZh": "Summary says 'A month-by-month timeline of 60 of our top Google AI launches in 2026'."
+    },
+    {
+     "q": "Which of the following AI products is mentioned in the summary as one of the 2026 launches?",
+     "options": [
+      "Gemini 3",
+      "Gemini 4",
+      "Gemini 2",
+      "Gemini 1"
+     ],
+     "answer": 1,
+     "explainZh": "The summary explicitly lists Gemini 4 as one of the top launches in 2026."
+    }
+   ]
+  },
+  {
+   "id": "xa8zbe",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "publishedAt": "2026-12-30T00:02:26.000Z",
+   "title": "Meta AI chief admits private data use",
+   "titleZh": "Meta AI负责人承认私下使用数据",
+   "summaryZh": "Meta高管在公开宣传AI时言行不一，私下承认使用用户数据。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Meta has been selling a sunny story about AI to the public while privately admitting different practices.",
+     "zh": "Meta向公众推销关于AI的阳光故事，私下却承认不同的做法。",
+     "tip": "selling a story ; 宣传故事；private admitting ; 私下承认。",
+     "focus": []
+    },
+    {
+     "en": "The chief AI officer painted a different picture in internal meetings about data use.",
+     "zh": "首席AI官在内部会议中关于数据使用 painted 了不同的画面。",
+     "tip": "painted a picture ; 描绘画面；internal meetings ; 内部会议。",
+     "focus": [
+      {
+       "text": "painted a different picture",
+       "meaning": "描绘了不同的画面/说法",
+       "note": "比喻表示言行不一"
+      }
+     ]
+    },
+    {
+     "en": "This contrast shows a gap between Meta's public image and private reality.",
+     "zh": "这种反差展示了Meta公开形象与私下现实之间的差距。",
+     "tip": "contrast shows a gap ; 凸显差距；public image ; 公开形象。",
+     "focus": [
+      {
+       "text": "public image",
+       "meaning": "公开形象",
+       "note": "常用于评估公司或个人声誉"
+      }
+     ]
+    },
+    {
+     "en": "If you think anything is private, ask how Alexandr Wang's day is going.",
+     "zh": "如果你认为任何事是私密的，就问问 Alexandr Wang 的一天过得如何。",
+     "tip": "think anything is private ; 认为任何事是私密的。",
+     "focus": [
+      {
+       "text": "anything is private",
+       "meaning": "任何事是私密的",
+       "note": "注意 anything 在口语中常缩短为 'anything' 的弱读形式"
+      }
+     ]
+    },
+    {
+     "en": "Wang leads a company that provides data for training large AI models.",
+     "zh": "王领导一家提供训练大型AI模型数据的公司。",
+     "tip": "leads a company ; 领导一家公司；training large AI models ; 训练大型AI模型。",
+     "focus": [
+      {
+       "text": "large AI models",
+       "meaning": "大型AI模型",
+       "note": "科技行业常用词汇"
+      }
+     ]
+    },
+    {
+     "en": "This reveals the tension between AI hype and actual data practices.",
+     "zh": "这揭示了AI炒作与实际数据做法之间的紧张关系。",
+     "tip": "reveals the tension ; 揭示紧张关系；AI hype ; AI 炒作。",
+     "focus": [
+      {
+       "text": "AI hype",
+       "meaning": "AI 炒作/泡沫",
+       "note": "指对AI的过度宣传"
+      }
+     ]
+    },
+    {
+     "en": "Meta faces criticism for misleading the public about privacy and AI safety.",
+     "zh": "Meta因误导公众关于隐私和AI 安全而受到批评。",
+     "tip": "faces criticism ; 受到批评；misleading the public ; 误导公众。",
+     "focus": [
+      {
+       "text": "misleading the public",
+       "meaning": "误导公众",
+       "note": "常用于指责组织提供虚假信息"
+      }
+     ]
+    },
+    {
+     "en": "Industry analysts watch closely how this affects future AI regulations.",
+     "zh": "行业分析师密切关注这将如何影响未来的AI法规。",
+     "tip": "analysts watch closely ; 分析师密切关注；future AI regulations ; 未来的AI法规。",
+     "focus": [
+      {
+       "text": "future AI regulations",
+       "meaning": "未来的AI法规",
+       "note": "政策制定的重要话题"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is Meta doing regarding AI publicly?",
+     "options": [
+      "Selling a sunny story",
+      "Developing secret software",
+      "Hiring new engineers",
+      "Building hardware"
+     ],
+     "answer": 0,
+     "explainZh": "Meta在公开宣传AI，形容为'sunny story'。"
+    },
+    {
+     "q": "Who painted a different picture internally?",
+     "options": [
+      "The CEO",
+      "The chief AI officer",
+      "A marketing director",
+      "A user"
+     ],
+     "answer": 1,
+     "explainZh": "首席AI官在内部会议中表述不同。"
+    }
+   ]
+  },
+  {
+   "id": "1rdhw7j",
+   "category": "world",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+   "publishedAt": "2026-12-29T11:20:54.000Z",
+   "title": "U.S. defends Cuba strikes at U.N.",
+   "titleZh": "美方辩护在古巴的袭击",
+   "summaryZh": "美方称是为了保护本土；盟友表示怀疑。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "President Trump ordered strikes on Cuba to stop a growing military threat.",
+     "zh": "特朗普总统下令对古巴发动袭击，以阻止日益增长的军事威胁。",
+     "tip": "核心结构：ordered strikes on...；听：strikes读作/straɪkz/，注意s与z的区别。",
+     "focus": [
+      {
+       "text": "ordered strikes",
+       "meaning": "下令发动袭击",
+       "note": "常用于军事或外交语境"
+      }
+     ]
+    },
+    {
+     "en": "The U.S. ambassador to the U.N., Mike Waltz, defended the action at an emergency meeting.",
+     "zh": "美国联合国大使迈克·沃尔茨在紧急会议上为这次行动辩护。",
+     "tip": "核心结构：defended the action at...；听：defended /dɪˈfend/，注意/d/和/f/的清晰发音。",
+     "focus": [
+      {
+       "text": "defended the action",
+       "meaning": "为行动辩护",
+       "note": "常用于对抗批评的情况"
+      }
+     ]
+    },
+    {
+     "en": "Major U.S. allies expressed skepticism about the military response.",
+     "zh": "主要美国盟友对军事回应表示怀疑。",
+     "tip": "核心结构：expressed skepticism about...；听：skepticism /skepˈtɪsɪzəm/，重音在第二个音节-tis-。",
+     "focus": [
+      {
+       "text": "expressed skepticism",
+       "meaning": "表示怀疑",
+       "note": "常用于对政策或行为的批评"
+      }
+     ]
+    },
+    {
+     "en": "The U.N. Security Council held an emergency session to discuss the strikes.",
+     "zh": "联合国安理会举行紧急会议，讨论这次袭击。",
+     "tip": "核心结构：held an emergency session to discuss...；听：session /ˈsɛʃn/，en和ce连读，发音更流畅。",
+     "focus": [
+      {
+       "text": "emergency session",
+       "meaning": "紧急会议",
+       "note": "常用于联合国或危机应对场合"
+      }
+     ]
+    },
+    {
+     "en": "U.S. officials say the strikes protect the American homeland from offensive threats.",
+     "zh": "美国官员称这次袭击保护美国本土免受进攻性威胁。",
+     "tip": "核心结构：say the strikes protect...；听：protect /ˈprəʊtɛkt/，重音在第一个音节-pro-，t后连读到e。",
+     "focus": [
+      {
+       "text": "protect the American homeland",
+       "meaning": "保护美国本土",
+       "note": "地缘政治常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "Critics argue the action may escalate tensions in the region.",
+     "zh": "批评者认为这次行动可能加剧地区紧张局势。",
+     "tip": "核心结构：argue the action may escalate...；听：escalate /ˈɛskəleɪt/，注意首元音/e/的长度和/t/的清晰发音。",
+     "focus": [
+      {
+       "text": "escalate tensions",
+       "meaning": "加剧紧张局势",
+       "note": "常用于国际关系或冲突描述"
+      }
+     ]
+    },
+    {
+     "en": "The situation highlights ongoing disputes between the U.S. and Cuba.",
+     "zh": "这一情况凸显了美古之间持续的争端。",
+     "tip": "核心结构：highlights ongoing disputes between...；听：highlights /ˈhaɪlaɪts/，重音在第一个音节-hi-，ts连读为/ts/音。",
+     "focus": [
+      {
+       "text": "ongoing disputes",
+       "meaning": "持续的争端",
+       "note": "描述长期冲突的常用表达"
+      }
+     ]
+    },
+    {
+     "en": "Observers will watch for further diplomatic responses from key U.N. members.",
+     "zh": "观察人士将关注关键联合国成员的进一步外交回应。",
+     "tip": "核心结构：watch for further... from...；听：watch for /wɒtʃ fɔː/，for后常弱读，注意/h/的发音。",
+     "focus": [
+      {
+       "text": "diplomatic responses",
+       "meaning": "外交回应",
+       "note": "国际事务中的常用词组"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did President Trump order regarding Cuba?",
+     "options": [
+      "Diplomatic talks",
+      "Economic sanctions",
+      "Strikes to stop a military threat",
+      "Humanitarian aid"
+     ],
+     "answer": 2,
+     "explainZh": "特朗普下令对古巴发动袭击，以阻止日益增长的军事威胁。"
+    },
+    {
+     "q": "Who defended the U.S. action at the U.N. Security Council meeting?",
+     "options": [
+      "The U.N. Secretary-General",
+      "Mike Waltz",
+      "Cuban officials",
+      "Russian delegates"
+     ],
+     "answer": 1,
+     "explainZh": "美国联合国大使迈克·沃尔茨在紧急会议上为这次行动辩护。"
+    },
+    {
+     "q": "How did major U.S. allies react to the military response?",
+     "options": [
+      "Strong support",
+      "Skepticism",
+      "Immediate condemnation",
+      "Complete silence"
+     ],
+     "answer": 1,
+     "explainZh": "主要美国盟友对军事回应表示怀疑。"
+    }
+   ]
+  },
+  {
+   "id": "1dnz11d",
+   "category": "world",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism",
+   "publishedAt": "2026-12-29T09:44:45.000Z",
+   "title": "US strike on Cuba draws global criticism",
+   "titleZh": "美国对古巴的袭击引发全球批评",
+   "summaryZh": "美国对古巴的袭击引发广泛国际批评和克制呼吁",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "The United States launched a military strike against Cuba early this morning.",
+     "zh": "美国早些时候对古巴发动了军事打击。",
+     "tip": "主语是美国；launch了军事打击；early this morning表示时间。",
+     "focus": [
+      {
+       "text": "launched a military strike",
+       "meaning": "发动军事打击",
+       "note": "常用于描述国家发动攻击的动作"
+      }
+     ]
+    },
+    {
+     "en": "The attack has drawn immediate and strong criticism from many world leaders.",
+     "zh": "这次袭击立即引来了许多世界领导人的强烈批评。",
+     "tip": "draw criticism表示“引来批评”；many world leaders表示“许多世界领导人”。",
+     "focus": []
+    },
+    {
+     "en": "International allies have called for restraint and diplomatic solutions to the crisis.",
+     "zh": "国际盟友呼吁克制并寻求危机的外交解决方案。",
+     "tip": "call for restraint表示“呼吁克制”；diplomatic solutions表示“外交解决方案”。",
+     "focus": [
+      {
+       "text": "called for restraint",
+       "meaning": "呼吁克制",
+       "note": "call for后接名词短语，表示请求或要求"
+      }
+     ]
+    },
+    {
+     "en": "The Cuban government has condemned the strike as a violation of national sovereignty.",
+     "zh": "古巴政府谴责这次袭击违反了国家主权。",
+     "tip": "condemn the strike表示“谴责袭击”；violation of national sovereignty表示“违反国家主权”。",
+     "focus": []
+    },
+    {
+     "en": "Human rights organizations have expressed concern over the potential impact on civilians.",
+     "zh": "人权组织对袭击对平民的潜在影响表示担忧。",
+     "tip": "expressed concern over表示“对……表示担忧”；potential impact表示“潜在影响”。",
+     "focus": [
+      {
+       "text": "expressed concern over",
+       "meaning": "对……表示担忧",
+       "note": "express后常接concern over, worry about等结构"
+      }
+     ]
+    },
+    {
+     "en": "The United Nations has called for an urgent emergency meeting to discuss the situation.",
+     "zh": "联合国呼吁举行紧急会议讨论局势。",
+     "tip": "called for an urgent emergency meeting表示“呼吁举行紧急会议”；discuss the situation表示“讨论局势”。",
+     "focus": [
+      {
+       "text": "urgent emergency meeting",
+       "meaning": "紧急会议",
+       "note": "urgent和emergency都表示“紧急的”，用法重叠"
+      }
+     ]
+    },
+    {
+     "en": "Regional powers worry that the strike could escalate tensions in the Caribbean region.",
+     "zh": "地区强国担心这次袭击可能加剧加勒比地区的紧张局势。",
+     "tip": "worry that...表示“担心……”；escalate tensions表示“加剧紧张局势”。",
+     "focus": [
+      {
+       "text": "escalate tensions",
+       "meaning": "加剧紧张局势",
+       "note": "escalate常用于形容局势恶化、冲突升级的情况"
+      }
+     ]
+    },
+    {
+     "en": "Observers say the action may affect ongoing US Cuba relations and regional stability.",
+     "zh": "观察人士表示这次行动可能影响美古关系和地区稳定。",
+     "tip": "affect ongoing relations表示“影响持续的关系”；regional stability表示“地区稳定”。",
+     "focus": []
+    },
+    {
+     "en": "The international community watches closely for any further developments.",
+     "zh": "国际社会密切关注后续发展。",
+     "tip": "watches closely for表示“密切关注……”；any further developments表示“任何后续发展”。",
+     "focus": [
+      {
+       "text": "watches closely for",
+       "meaning": "密切关注……",
+       "note": "watch后可接for引导的动名词短语，表示“密切关注……”}"
+      }
+     ]
+    }
+   ],
+   "quiz": []
+  },
+  {
+   "id": "117m74a",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-29T11:19:52.000Z",
+   "title": "Pope welcomes Vatican puppy Max",
+   "titleZh": "教皇接待梵宫小狗Max",
+   "summaryZh": "教皇接待六个月大的柯基幼犬Max，作为礼物赠予。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Pope Leo welcomed a six-month-old Chow Chow puppy named Max to the Vatican.",
+     "zh": "教皇莱奥欢迎一只六个月大的柯基幼犬Max来到梵蒂冈。",
+     "tip": "主语教皇；宾语幼犬Max；欢迎来到",
+     "focus": [
+      {
+       "text": "Chow Chow puppy",
+       "meaning": "柯基幼犬",
+       "note": "犬种名称"
+      }
+     ]
+    },
+    {
+     "en": "The puppy was given as a gift and has been spotted travelling with the Pope.",
+     "zh": "这只幼犬作为礼物赠予，并被发现和教皇一起旅行。",
+     "tip": "被动语态was given；was spotted travelling",
+     "focus": [
+      {
+       "text": "given as a gift",
+       "meaning": "作为礼物赠予",
+       "note": "礼物表达"
+      },
+      {
+       "text": "travelling with",
+       "meaning": "和……一起旅行",
+       "note": "常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "Max, a gift from a supporter, joins other animals already living at the Vatican.",
+     "zh": "Max是一位支持者的礼物，加入了其他已在梵蒂冈居住的动物。",
+     "tip": "joins other animals；gift from",
+     "focus": [
+      {
+       "text": "gift from a supporter",
+       "meaning": "来自支持者的礼物",
+       "note": "赠送来源"
+      },
+      {
+       "text": "joins other animals",
+       "meaning": "加入其他动物",
+       "note": "动词joins用法"
+      }
+     ]
+    },
+    {
+     "en": "The six-month-old dog has become a new companion for the Pope's daily activities.",
+     "zh": "六个月大的狗已成为教皇日常活动的新陪伴。",
+     "tip": "become a companion；daily activities",
+     "focus": [
+      {
+       "text": "new companion",
+       "meaning": "新陪伴",
+       "note": "companion词义"
+      },
+      {
+       "text": "daily activities",
+       "meaning": "日常活动",
+       "note": "时间状语"
+      }
+     ]
+    },
+    {
+     "en": "Pope Leo, the first American pope, continues his public duties with the puppy by his side.",
+     "zh": "教皇莱奥，第一位美国教皇，随着幼犬陪伴继续公务。",
+     "tip": "first American pope；continues his public duties",
+     "focus": []
+    },
+    {
+     "en": "The puppy's presence highlights the Pope's love for animals and his informal style.",
+     "zh": "幼犬的出现突显了教皇对动物的爱以及他非正式的风格。",
+     "tip": "highlights the Pope's love；informal style",
+     "focus": []
+    },
+    {
+     "en": "Fans and tourists have reacted positively to the new Vatican resident.",
+     "zh": "粉丝和游客对这位新的梵蒂冈居民反应积极。",
+     "tip": "reacted positively；new resident",
+     "focus": []
+    },
+    {
+     "en": "Watch for more updates on the puppy's integration into Vatican life.",
+     "zh": "关注幼犬融入梵蒂冈生活的更多更新。",
+     "tip": "watch for updates；integration",
+     "focus": []
+    }
+   ],
+   "quiz": []
+  },
+  {
+   "id": "1r7dpnx",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-30T02:28:36.000Z",
+   "title": "Four dead after storms in US northeast",
+   "titleZh": "美国东北部风暴已致4死",
+   "summaryZh": "美国东部此次风暴已造成4人死亡，当地正面临停电和洪水。西海岸正为严重天气做准备。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Four people have died after severe storms hit the US northeast.",
+     "zh": "美国东北部遭遇严重风暴，已造成4人死亡。",
+     "focus": [
+      {
+       "text": "severe storms",
+       "meaning": "严重风暴",
+       "note": "常用搭配：severe weather（严重天气）"
+      }
+     ]
+    },
+    {
+     "en": "Power outages and flooded roads are reported across affected areas.",
+     "zh": "受影响地区出现停电和洪水道路。",
+     "focus": [
+      {
+       "text": "power outages",
+       "meaning": "停电",
+       "note": "常用搭配：power cut（断电）"
+      }
+     ]
+    },
+    {
+     "en": "Heavy rain and strong winds have caused widespread damage to homes and infrastructure.",
+     "zh": "大雨和强风已对房屋和基础设施造成广泛损害。",
+     "focus": [
+      {
+       "text": "widespread damage",
+       "meaning": "广泛损害",
+       "note": "常用搭配：cause damage（造成损害）"
+      }
+     ]
+    },
+    {
+     "en": "Emergency services are working to restore electricity and clear blocked roads.",
+     "zh": "紧急服务正努力恢复电力并清理被阻塞的道路。",
+     "focus": [
+      {
+       "text": "restore electricity",
+       "meaning": "恢复电力",
+       "note": "常用搭配：restore power（恢复电源）"
+      }
+     ]
+    },
+    {
+     "en": "Thousands of residents have been forced to leave their homes temporarily.",
+     "zh": "数千居民被迫暂时离开家园。",
+     "focus": [
+      {
+       "text": "been forced to leave",
+       "meaning": "被迫离开",
+       "note": "常用搭配：be forced to do sth.（被迫做某事）"
+      }
+     ]
+    },
+    {
+     "en": "The storm system is moving towards the West Coast, where severe weather is expected.",
+     "zh": "风暴系统正向西海岸移动，那里预计将出现严重天气。",
+     "focus": [
+      {
+       "text": "moving towards",
+       "meaning": "向...移动",
+       "note": "常用搭配：move towards（朝向移动）"
+      }
+     ]
+    },
+    {
+     "en": "Authorities have issued warnings for residents to stay indoors and avoid travel.",
+     "zh": "当局已发布警告，要求居民待在室内并避免出行。",
+     "focus": [
+      {
+       "text": "issued warnings",
+       "meaning": "发布警告",
+       "note": "常用搭配：issue a warning（发出警告）"
+      }
+     ]
+    },
+    {
+     "en": "Meteorologists predict the severe weather will continue for several more days.",
+     "zh": "气象专家预测严重天气将继续数天。",
+     "focus": [
+      {
+       "text": "predict the severe weather",
+       "meaning": "预测严重天气",
+       "note": "常用搭配：predict that...（预测...）"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What caused the deaths in the US northeast?",
+     "options": [
+      "Earthquakes",
+      "Severe storms",
+      "Fires",
+      "Heatwave"
+     ],
+     "answer": 1,
+     "explainZh": "标题和摘要明确指出是严重风暴造成的4人死亡。"
+    },
+    {
+     "q": "What are residents in affected areas experiencing?",
+     "options": [
+      "Power outages and flooded roads",
+      "Earthquakes and tsunamis",
+      "Snow and ice storms",
+      "Drought conditions"
+     ],
+     "answer": 0,
+     "explainZh": "摘要提到停电和洪水道路是当前的主要问题。"
+    }
+   ]
+  }
+ ]
+}
