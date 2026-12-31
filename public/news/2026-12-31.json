@@ -1,0 +1,1217 @@
+{
+ "date": "2026-12-31",
+ "generatedAt": "2026-12-31T02:58:00.789Z",
+ "models": [
+  "Pollinations · openai"
+ ],
+ "articles": [
+  {
+   "id": "1kgckf7",
+   "category": "ai",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "publishedAt": "2026-12-30T13:00:00.000Z",
+   "title": "Nvidia funds AI clouds now faces 2027 shakeout",
+   "titleZh": "Nvidia资助AI云 2027或洗牌",
+   "summaryZh": "Nvidia资助的Neoclouds或将在2027年面临动荡，行业曾获巨大支持。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Nvidia invested in many neoclouds to grow the AI cloud market.",
+     "zh": "Nvidia投资了许多Neoclouds以拓展AI云市场。",
+     "tip": "重点投资；拓展市场；听：invested in 是重点短语。",
+     "focus": [
+      {
+       "text": "invested in",
+       "meaning": "投资于",
+       "note": "常用于资金、支持等"
+      }
+     ]
+    },
+    {
+     "en": "Neoclouds rent compute power to companies building and running AI models.",
+     "zh": "Neoclouds向建设和运行AI模型的公司租用计算能力。",
+     "tip": "租用计算；建设和运行；听：rent compute 是核心搭配。",
+     "focus": [
+      {
+       "text": "rent compute",
+       "meaning": "租用计算",
+       "note": "Neoclouds的核心业务模式"
+      }
+     ]
+    },
+    {
+     "en": "CoreWeave, Crusoe and Lambda are examples of Nvidia-backed neoclouds.",
+     "zh": "CoreWeave、Crusoe和Lambda是Nvidia背靠背的Neoclouds例子。",
+     "tip": "Neoclouds例子；背靠背支持；听：are examples of 语序。",
+     "focus": [
+      {
+       "text": "Nvidia-backed",
+       "meaning": "Nvidia支持的",
+       "note": "表示赞助、投资的常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "Nvidia's support helped neoclouds grow rapidly in recent years.",
+     "zh": "Nvidia的支持帮助Neoclouds在 recent years快速增长。",
+     "tip": "帮助快速增长；recent years近几年；听：helped neoclouds grow 是动词短语。",
+     "focus": [
+      {
+       "text": "recent years",
+       "meaning": "近几年",
+       "note": "时间状语，注意years的复数形式"
+      }
+     ]
+    },
+    {
+     "en": "Analysts say neoclouds face a tumultuous 2027 with market pressure increasing.",
+     "zh": "分析人士说Neoclouds将面临2027年的动荡，市场压力增加。",
+     "tip": "面临动荡；市场压力；听：say后常接从句，注意turbulous的发音。",
+     "focus": [
+      {
+       "text": "tumultuous 2027",
+       "meaning": "动荡的2027年",
+       "note": "形容年份或时期时的常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "The AI industry built a strong foundation with Nvidia's chip and financial help.",
+     "zh": "AI行业凭借Nvidia的芯片和财务帮助建立了坚实基础。",
+     "tip": "建立基础；芯片和财务帮助；听：built a strong foundation 是固定表达。",
+     "focus": [
+      {
+       "text": "strong foundation",
+       "meaning": "坚实基础",
+       "note": "比喻行业发展的基石"
+      }
+     ]
+    },
+    {
+     "en": "Nvidia now may shift focus as the AI cloud market matures and changes.",
+     "zh": "Nvidia现在可能随着AI云市场成熟和变化而转移重点。",
+     "tip": "转移重点；市场成熟；听：may shift focus 是推测语气结构。",
+     "focus": [
+      {
+       "text": "shift focus",
+       "meaning": "转移重点",
+       "note": "表示战略调整的常用短语"
+      }
+     ]
+    },
+    {
+     "en": "Companies developing AI models may feel the impact if neoclouds struggle.",
+     "zh": "如果Neoclouds挣扎，开发AI模型的公司可能感受到影响。",
+     "tip": "感受到影响；如果……可能；听：may feel the impact 是常用表达。",
+     "focus": [
+      {
+       "text": "feel the impact",
+       "meaning": "感受到影响",
+       "note": "表示经历影响的常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "Watch for Nvidia's next moves and neoclouds' financial health in 2027.",
+     "zh": "关注Nvidia的下一步动作和Neoclouds2027年的财务健康状况。",
+     "tip": "关注下一步；财务健康；听：Watch for 是引导词，注意语速变化。",
+     "focus": [
+      {
+       "text": "financial health",
+       "meaning": "财务健康",
+       "note": "企业生存状况的专业说法"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What are neoclouds?",
+     "options": [
+      "Companies that sell Nvidia chips",
+      "Companies that buy Nvidia chips and rent compute to AI companies",
+      "Research labs developing AI models",
+      "Cloud services owned by Nvidia"
+     ],
+     "answer": 1,
+     "explainZh": "Neoclouds购买Nvidia芯片并租给AI公司使用，是本文的核心主体。"
+    },
+    {
+     "q": "Which companies are mentioned as Nvidia-backed neoclouds?",
+     "options": [
+      "CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN",
+      "Apple, Google, Microsoft, Amazon",
+      "OpenAI, Anthropic, DeepMind",
+      "Tesla, SpaceX, xAI"
+     ],
+     "answer": 0,
+     "explainZh": "摘要中明确列出了Nvidia投资的Neoclouds例子，选项0完全符合文本。"
+    }
+   ]
+  },
+  {
+   "id": "ftf1gb",
+   "category": "ai",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+   "publishedAt": "2026-12-30T12:00:00.000Z",
+   "title": "AI security disasters defined 2026",
+   "titleZh": "AI安全灾难定义了2026",
+   "summaryZh": "2026年是AI安全灾难之年，网络攻击频发，防御者不断应对。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "In April, AI cybersecurity hiccups began, with new headlines appearing every month or even every week.",
+     "zh": "4月，AI网络安全小故障开始频发，每月甚至每周都有新报道。",
+     "tip": "网络安全小故障；每月/每周都有新报道",
+     "focus": [
+      {
+       "text": "cybersecurity hiccups",
+       "meaning": "网络安全小故障",
+       "note": "常用于形容频繁的小问题"
+      }
+     ]
+    },
+    {
+     "en": "These incidents involved AI systems making critical errors in finance, healthcare, and infrastructure, causing real-world disruption.",
+     "zh": "这些事件涉及AI系统在金融、医疗和基础设施领域的关键错误，导致现实世界的混乱。",
+     "tip": "关键错误；现实世界的混乱",
+     "focus": [
+      {
+       "text": "critical errors",
+       "meaning": "关键错误",
+       "note": "指造成严重后果的失误"
+      }
+     ]
+    },
+    {
+     "en": "Security researchers worked urgently to identify vulnerabilities and develop patches before malicious actors could exploit them.",
+     "zh": "安全研究人员急于识别漏洞并开发补丁，防止恶意行为者利用它们。",
+     "tip": "识别漏洞；开发补丁",
+     "focus": [
+      {
+       "text": "identify vulnerabilities",
+       "meaning": "识别漏洞",
+       "note": "网络安全的核心步骤"
+      }
+     ]
+    },
+    {
+     "en": "Major tech companies faced pressure to improve AI safety measures and transparency after public backlash.",
+     "zh": "大型科技公司在公众舆论压力下被迫改善AI安全措施和透明度。",
+     "tip": "改善安全措施；公众舆论压力",
+     "focus": [
+      {
+       "text": "public backlash",
+       "meaning": "公众舆论压力",
+       "note": "指公众的强烈不满"
+      }
+     ]
+    },
+    {
+     "en": "The Knicks' historic championship run provided a rare positive story amid the technological turbulence.",
+     "zh": "尼克斯队的历史性冠军之路在技术动荡中提供了难得的正面故事。",
+     "tip": "历史性冠军之路；难得的正面故事",
+     "focus": [
+      {
+       "text": "historic championship run",
+       "meaning": "历史性冠军之路",
+       "note": "体育成就的高光时刻"
+      }
+     ]
+    },
+    {
+     "en": "Overall, 2026 demonstrated that as AI integration deepens, robust security and constant vigilance are essential.",
+     "zh": "总体而言，2026展示了随着AI渗透深入，健全的安全和持续的警惕是必不可少的。",
+     "tip": "健全的安全；持续的警惕",
+     "focus": [
+      {
+       "text": "robust security",
+       "meaning": "健全的安全",
+       "note": "强有力的、可靠的安全措施"
+      }
+     ]
+    },
+    {
+     "en": "Watchers should expect more AI security updates and policy changes in the coming year as the industry learns from 2026's mistakes.",
+     "zh": "观察者应预计在来年将有更多AI安全更新和政策变化，因为产业正从2026的错误中吸取经验。",
+     "tip": "AI安全更新；政策变化",
+     "focus": [
+      {
+       "text": "policy changes",
+       "meaning": "政策变化",
+       "note": "指行业规则或法规的调整"
+      }
+     ]
+    }
+   ],
+   "quiz": []
+  },
+  {
+   "id": "xa8zbe",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "publishedAt": "2026-12-30T00:02:26.000Z",
+   "title": "Meta AI chief admits private data use",
+   "titleZh": "Meta AI负责人承认私下使用数据",
+   "summaryZh": "Meta高管在公开宣传AI时言行不一，私下承认使用用户数据。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Meta has been selling a sunny story about AI to the public while privately admitting different practices.",
+     "zh": "Meta向公众推销关于AI的阳光故事，私下却承认不同的做法。",
+     "tip": "selling a story ; 宣传故事；private admitting ; 私下承认。",
+     "focus": []
+    },
+    {
+     "en": "The chief AI officer painted a different picture in internal meetings about data use.",
+     "zh": "首席AI官在内部会议中关于数据使用 painted 了不同的画面。",
+     "tip": "painted a picture ; 描绘画面；internal meetings ; 内部会议。",
+     "focus": [
+      {
+       "text": "painted a different picture",
+       "meaning": "描绘了不同的画面/说法",
+       "note": "比喻表示言行不一"
+      }
+     ]
+    },
+    {
+     "en": "This contrast shows a gap between Meta's public image and private reality.",
+     "zh": "这种反差展示了Meta公开形象与私下现实之间的差距。",
+     "tip": "contrast shows a gap ; 凸显差距；public image ; 公开形象。",
+     "focus": [
+      {
+       "text": "public image",
+       "meaning": "公开形象",
+       "note": "常用于评估公司或个人声誉"
+      }
+     ]
+    },
+    {
+     "en": "If you think anything is private, ask how Alexandr Wang's day is going.",
+     "zh": "如果你认为任何事是私密的，就问问 Alexandr Wang 的一天过得如何。",
+     "tip": "think anything is private ; 认为任何事是私密的。",
+     "focus": [
+      {
+       "text": "anything is private",
+       "meaning": "任何事是私密的",
+       "note": "注意 anything 在口语中常缩短为 'anything' 的弱读形式"
+      }
+     ]
+    },
+    {
+     "en": "Wang leads a company that provides data for training large AI models.",
+     "zh": "王领导一家提供训练大型AI模型数据的公司。",
+     "tip": "leads a company ; 领导一家公司；training large AI models ; 训练大型AI模型。",
+     "focus": [
+      {
+       "text": "large AI models",
+       "meaning": "大型AI模型",
+       "note": "科技行业常用词汇"
+      }
+     ]
+    },
+    {
+     "en": "This reveals the tension between AI hype and actual data practices.",
+     "zh": "这揭示了AI炒作与实际数据做法之间的紧张关系。",
+     "tip": "reveals the tension ; 揭示紧张关系；AI hype ; AI 炒作。",
+     "focus": [
+      {
+       "text": "AI hype",
+       "meaning": "AI 炒作/泡沫",
+       "note": "指对AI的过度宣传"
+      }
+     ]
+    },
+    {
+     "en": "Meta faces criticism for misleading the public about privacy and AI safety.",
+     "zh": "Meta因误导公众关于隐私和AI 安全而受到批评。",
+     "tip": "faces criticism ; 受到批评；misleading the public ; 误导公众。",
+     "focus": [
+      {
+       "text": "misleading the public",
+       "meaning": "误导公众",
+       "note": "常用于指责组织提供虚假信息"
+      }
+     ]
+    },
+    {
+     "en": "Industry analysts watch closely how this affects future AI regulations.",
+     "zh": "行业分析师密切关注这将如何影响未来的AI法规。",
+     "tip": "analysts watch closely ; 分析师密切关注；future AI regulations ; 未来的AI法规。",
+     "focus": [
+      {
+       "text": "future AI regulations",
+       "meaning": "未来的AI法规",
+       "note": "政策制定的重要话题"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is Meta doing regarding AI publicly?",
+     "options": [
+      "Selling a sunny story",
+      "Developing secret software",
+      "Hiring new engineers",
+      "Building hardware"
+     ],
+     "answer": 0,
+     "explainZh": "Meta在公开宣传AI，形容为'sunny story'。"
+    },
+    {
+     "q": "Who painted a different picture internally?",
+     "options": [
+      "The CEO",
+      "The chief AI officer",
+      "A marketing director",
+      "A user"
+     ],
+     "answer": 1,
+     "explainZh": "首席AI官在内部会议中表述不同。"
+    }
+   ]
+  },
+  {
+   "id": "1k3s1cx",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "publishedAt": "2026-12-29T16:05:00.000Z",
+   "title": "Nvidia invests in 100+ AI startups since 2023",
+   "titleZh": "Nvidia自2023年以来投资100多家AI初创公司",
+   "summaryZh": "Nvidia凭借庞大财力，近几年投资了100多家AI初创公司。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Nvidia has invested in over 100 AI startups since 2023",
+     "zh": "Nvidia自2023年以来投资了100多家AI初创公司。",
+     "tip": "投资了100多家；since 2023。",
+     "focus": [
+      {
+       "text": "invested in",
+       "meaning": "投资于",
+       "note": "常用于公司或个人对初创企业的投资"
+      }
+     ]
+    },
+    {
+     "en": "These investments show Nvidia’s focus on artificial intelligence and robotics",
+     "zh": "这些投资显示了Nvidia在人工智能和机器人领域的重点。",
+     "tip": "show focus on；artificial intelligence和robotics。",
+     "focus": [
+      {
+       "text": "artificial intelligence",
+       "meaning": "人工智能",
+       "note": "AI的全称，常用于正式报道"
+      }
+     ]
+    },
+    {
+     "en": "The semiconductor giant has used its ballooning fortunes to fund new tech ventures",
+     "zh": "这家半导体巨头利用不断膨胀的财力为新科技项目提供资金。",
+     "tip": "ballooning fortunes；fund new tech ventures。",
+     "focus": [
+      {
+       "text": "ballooning fortunes",
+       "meaning": "财力膨胀",
+       "note": "形容财富迅速增长的比喻"
+      }
+     ]
+    },
+    {
+     "en": "Nvidia’s largest investments include AI labs and advanced robotics companies",
+     "zh": "Nvidia最大的投资包括AI实验室和先进机器人公司。",
+     "tip": "largest investments；AI labs和advanced robotics。",
+     "focus": [
+      {
+       "text": "AI labs",
+       "meaning": "AI实验室",
+       "note": "指专注于人工智能研究的实验室"
+      }
+     ]
+    },
+    {
+     "en": "These startups span from machine learning tools to humanoid robot developers",
+     "zh": "这些初创公司从机器学习工具到人形机器人开发商不等。",
+     "tip": "span from... to...；humanoid robot developers。",
+     "focus": [
+      {
+       "text": "humanoid robot developers",
+       "meaning": "人形机器人开发商",
+       "note": "开发能站立、行走的人形机器人的公司"
+      }
+     ]
+    },
+    {
+     "en": "The investment surge reflects strong market demand for AI infrastructure",
+     "zh": "这股投资激增反映了对AI基础设施强劲的市场需求。",
+     "tip": "investment surge；market demand for AI infrastructure。",
+     "focus": [
+      {
+       "text": "market demand",
+       "meaning": "市场需求",
+       "note": "指消费者或企业对产品的需求量"
+      }
+     ]
+    },
+    {
+     "en": "Investors and tech analysts watch these startups for future AI trends",
+     "zh": "投资者和科技分析师关注这些初创公司，以预测未来的AI趋势。",
+     "tip": "watch these startups；future AI trends。",
+     "focus": [
+      {
+       "text": "future AI trends",
+       "meaning": "未来的AI趋势",
+       "note": "指人工智能领域可能发展的方向"
+      }
+     ]
+    },
+    {
+     "en": "Nvidia continues to shape the AI landscape through strategic startup funding",
+     "zh": "Nvidia通过战略性的初创公司资金继续塑造AI格局。",
+     "tip": "shape the AI landscape；strategic funding。",
+     "focus": [
+      {
+       "text": "shape the AI landscape",
+       "meaning": "塑造AI格局",
+       "note": "比喻影响AI行业的发展方向"
+      }
+     ]
+    },
+    {
+     "en": "Watch for more Nvidia investments as the AI race accelerates globally",
+     "zh": "关注Nvidia在全球AI竞赛加速时的更多投资。",
+     "tip": "Watch for more；AI race accelerates。",
+     "focus": [
+      {
+       "text": "AI race",
+       "meaning": "AI竞赛",
+       "note": "指各公司在人工智能领域的竞争态势"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What has Nvidia invested in over the last few years?",
+     "options": [
+      "Over 100 AI startups",
+      "Only robotics companies",
+      "Traditional manufacturing firms",
+      "Real estate projects"
+     ],
+     "answer": 0,
+     "explainZh": "Nvidia利用其不断膨胀的财力，近几年投资了100多家AI初创公司。"
+    },
+    {
+     "q": "What do Nvidia's largest investments include?",
+     "options": [
+      "AI labs and advanced robotics companies",
+      "Only software tools",
+      "Only hardware chips",
+      "Only university research"
+     ],
+     "answer": 0,
+     "explainZh": "Nvidia最大的投资包括AI实验室和先进机器人公司。"
+    },
+    {
+     "q": "What does the phrase 'ballooning fortunes' refer to?",
+     "options": [
+      "Rapidly growing wealth",
+      "Falling stock prices",
+      "Fixed investment budget",
+      "Government subsidies"
+     ],
+     "answer": 0,
+     "explainZh": "ballooning fortunes指财力膨胀，即财富迅速增长。"
+    }
+   ]
+  },
+  {
+   "id": "1yogpy",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "publishedAt": "2026-12-30T15:27:00.000Z",
+   "title": "How to stop AI pop-ups in Google Docs",
+   "titleZh": "如何消除Google Docs中的AI弹窗",
+   "summaryZh": "了解如何移除Google Docs中烦人的'写入Gemini'弹窗。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Google added AI pop-ups to Docs to suggest writing help.",
+     "zh": "Google在Docs中添加了AI弹窗，以建议写作帮助。",
+     "tip": "added AI pop-ups；建议 writing help",
+     "focus": [
+      {
+       "text": "AI pop-ups",
+       "meaning": "AI弹窗",
+       "note": "常见于软件界面"
+      },
+      {
+       "text": "writing help",
+       "meaning": "写作帮助",
+       "note": "指写作辅助功能"
+      }
+     ]
+    },
+    {
+     "en": "Users find the pop-ups annoying and disruptive while working.",
+     "zh": "用户在工作时发现这些弹窗烦人且具有干扰性。",
+     "tip": "find the pop-ups annoying；disruptive while working",
+     "focus": [
+      {
+       "text": "disruptive while working",
+       "meaning": "在工作时具有干扰性",
+       "note": "描述打扰工作状态"
+      }
+     ]
+    },
+    {
+     "en": "The pop-ups appear when users create new documents or edit text.",
+     "zh": "当用户创建新文档或编辑文本时，弹窗出现。",
+     "tip": "appear when users create new documents",
+     "focus": [
+      {
+       "text": "create new documents",
+       "meaning": "创建新文档",
+       "note": "指新建文件的操作"
+      }
+     ]
+    },
+    {
+     "en": "Many users want to disable the feature to focus on writing.",
+     "zh": "许多用户想要禁用此功能以专注于写作。",
+     "tip": "want to disable the feature；focus on writing",
+     "focus": [
+      {
+       "text": "disable the feature",
+       "meaning": "禁用此功能",
+       "note": "指关闭功能开关"
+      }
+     ]
+    },
+    {
+     "en": "Google provides a setting to turn off the Gemini suggestions.",
+     "zh": "Google提供了一个设置，可关闭Gemini建议。",
+     "tip": "provides a setting to turn off",
+     "focus": [
+      {
+       "text": "turn off the Gemini suggestions",
+       "meaning": "关闭Gemini建议",
+       "note": "具体的设置选项"
+      }
+     ]
+    },
+    {
+     "en": "Users can go to Tools menu and uncheck the AI suggestions option.",
+     "zh": "用户可以进入工具菜单并取消勾选AI建议选项。",
+     "tip": "go to Tools menu and uncheck",
+     "focus": [
+      {
+       "text": "uncheck the AI suggestions option",
+       "meaning": "取消勾选AI建议选项",
+       "note": "界面操作步骤"
+      }
+     ]
+    },
+    {
+     "en": "After unchecking, the pop-ups will stop appearing immediately.",
+     "zh": "取消勾选后，弹窗将立即停止出现。",
+     "tip": "After unchecking, the pop-ups will stop",
+     "focus": [
+      {
+       "text": "pop-ups will stop appearing",
+       "meaning": "弹窗将停止出现",
+       "note": "描述结果的发生"
+      }
+     ]
+    },
+    {
+     "en": "This helps users work without unwanted AI interruptions.",
+     "zh": "这有助于用户在没有不想要的AI中断情况下工作。",
+     "tip": "helps users work without unwanted AI interruptions",
+     "focus": [
+      {
+       "text": "without unwanted AI interruptions",
+       "meaning": "没有不想要的AI中断",
+       "note": "描述工作环境的改善"
+      }
+     ]
+    },
+    {
+     "en": "Watch for future updates if the setting does not save properly.",
+     "zh": "如果设置未正确保存，请关注未来的更新。",
+     "tip": "Watch for future updates",
+     "focus": []
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What do users find the AI pop-ups in Google Docs?",
+     "options": [
+      "helpful and timely",
+      "annoying and disruptive",
+      "useful for formatting",
+      "necessary for editing"
+     ],
+     "answer": 1,
+     "explainZh": "用户发现这些弹窗烦人且具有干扰性，这与标题和摘要相符。"
+    }
+   ]
+  },
+  {
+   "id": "1mbo4qk",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-31T01:16:09.000Z",
+   "title": "Mozambique bishop reports 30 Christians beheaded",
+   "titleZh": "莫桑比克主教报告30基督徒被砍头",
+   "summaryZh": "莫桑比克最新袭击引起全球谴责，宗教安全引发关注",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "A bishop in Mozambique says over 30 Christians were beheaded in recent attacks.",
+     "zh": "莫桑比克一位主教称，近期袭击中超过30名基督徒被砍头。",
+     "tip": "主教 称 ；被砍头 ；近期 被动语态 听：被砍头 重音在 over 30",
+     "focus": [
+      {
+       "text": "over 30",
+       "meaning": "超过30人",
+       "note": "数量强调 常用于大概数字"
+      }
+     ]
+    },
+    {
+     "en": "The attacks happened in a northern province and targeted Christian communities.",
+     "zh": "袭击发生在北部省份，针对基督教社区。",
+     "tip": "针对 社区 ；北部省份 听：针对 重音在 communities",
+     "focus": [
+      {
+       "text": "Christian communities",
+       "meaning": "基督教社区",
+       "note": "常搭配 attack、target"
+      }
+     ]
+    },
+    {
+     "en": "Government forces are struggling to protect villages from armed groups.",
+     "zh": "政府军正努力保护村庄免受武装团体攻击。",
+     "tip": "保护 村庄 ；武装团体 听：protect 里 linking /t/ 连读",
+     "focus": [
+      {
+       "text": "armed groups",
+       "meaning": "武装团体",
+       "note": "security 语境下常用"
+      }
+     ]
+    },
+    {
+     "en": "International leaders have condemned the violence and called for immediate protection.",
+     "zh": "国际领导人谴责暴力并呼吁立即保护。",
+     "tip": "called for 即调用；立即保护 听：called for 里 weak form /f/ 连读",
+     "focus": [
+      {
+       "text": "called for",
+       "meaning": "呼吁",
+       "note": "常用于请求或要求"
+      }
+     ]
+    },
+    {
+     "en": "The violence raises concerns about religious freedom in the region.",
+     "zh": "这场暴力引发了该地区宗教自由方面的担忧。",
+     "tip": "religious freedom 宗教自由 听：freedom 里 /r/ 舌尖轻点",
+     "focus": [
+      {
+       "text": "religious freedom",
+       "meaning": "宗教自由",
+       "note": "人权 语境常用"
+      }
+     ]
+    },
+    {
+     "en": "This incident shows the growing danger for minorities in northern Mozambique.",
+     "zh": "此事件显示北部莫桑比克少数群体面临日益增长的危险。",
+     "tip": "growing danger 日益增长的危险 听：growing 里 /ɡ/ 软腭鼻音",
+     "focus": [
+      {
+       "text": "growing danger",
+       "meaning": "日益增长的危险",
+       "note": "形容局势恶化好用"
+      }
+     ]
+    },
+    {
+     "en": "Local churches are providing support to families who lost loved ones.",
+     "zh": "当地教会正在为失去亲人的家庭提供支持。",
+     "tip": "provide support 提供支持 听：provide 里 /v/ 与 /f/ 同位置易混",
+     "focus": []
+    },
+    {
+     "en": "Analysts say the situation may worsen if security forces do not receive more resources.",
+     "zh": "分析人士称，如果安全力量未获得更多资源，局势可能会恶化。",
+     "tip": "situation may worsen 局势可能恶化 听：may 里 /eɪ/ 双元音要拉长",
+     "focus": [
+      {
+       "text": "situation may worsen",
+       "meaning": "局势可能恶化",
+       "note": "预测结果常用此结构"
+      }
+     ]
+    },
+    {
+     "en": "Watch for updates on international response and local security operations.",
+     "zh": "关注国际响应和当地安全行动的更新。",
+     "tip": "Watch for 关注；更新 听：for 里 /f/ 后接元音时常弱读",
+     "focus": [
+      {
+       "text": "international response",
+       "meaning": "国际响应",
+       "note": "新闻 语境下的常用搭配"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did the bishop report about Christians in Mozambique?",
+     "options": [
+      "Over 30 were beheaded",
+      "Over 30 were kidnapped",
+      "Over 30 were injured",
+      "Over 30 were converted"
+     ],
+     "answer": 0,
+     "explainZh": "主教称超过30名基督徒被砍头。"
+    },
+    {
+     "q": "Where did the attacks take place?",
+     "options": [
+      "Southern province",
+      "Northern province",
+      "Capital city",
+      "Coastal region"
+     ],
+     "answer": 1,
+     "explainZh": "袭击发生在北部省份。"
+    },
+    {
+     "q": "What have international leaders done regarding the violence?",
+     "options": [
+      "Sent troops",
+      "Condemned the violence",
+      "Imposed sanctions",
+      "Opened talks"
+     ],
+     "answer": 1,
+     "explainZh": "国际领导人谴责了暴力。"
+    }
+   ]
+  },
+  {
+   "id": "18yht6p",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-30T16:12:12.000Z",
+   "title": "Cuba defiant after US shipyard attack",
+   "titleZh": "古巴总统：不向帝国低头",
+   "summaryZh": "两句中文：古巴总统在美军袭击哈瓦纳造船厂两天后表态，态度强硬。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Cuba's President Díaz-Canel says the island will not kneel before the empire after the US attack on a Havana shipyard.",
+     "zh": "卡斯特罗领导人迪亚斯-卡内尔说，在美军攻击哈瓦纳造船厂后，古巴不会向帝国低头。",
+     "tip": "主干……不会低头；听：will not kneel 是强调短语，注意 kneel 的弱读 /niːl/ 与 before 的连读。",
+     "focus": [
+      {
+       "text": "will not kneel before the empire",
+       "meaning": "不会向帝国低头",
+       "note": "固定搭配：kneel before 表示屈服"
+      }
+     ]
+    },
+    {
+     "en": "The US military launched an attack on a shipyard in Havana two days ago, causing significant damage.",
+     "zh": "美国军方两天前对哈瓦纳造船厂发动袭击，造成严重损害。",
+     "tip": "主动语态 launched attack；听：launched 的过去式 /ˈlɔːntʃt/，注意 t 与 following vowel 的连读。",
+     "focus": [
+      {
+       "text": "US military launched an attack",
+       "meaning": "美国军方发动袭击",
+       "note": "常见搭配：launch an attack 对发起攻击"
+      }
+     ]
+    },
+    {
+     "en": "Díaz-Canel struck a defiant tone, rejecting any suggestion of submission to foreign pressure.",
+     "zh": "迪亚斯-卡内尔采取强硬姿态，拒绝任何因外部压力而屈服的建议。",
+     "tip": "struck a defiant tone 是重点；听：tone 的元音 /əʊn/ 要拉长，t 后面通常不送气。",
+     "focus": [
+      {
+       "text": "struck a defiant tone",
+       "meaning": "采取强硬姿态",
+       "note": "搭配：strike a tone 表示采取某种姿态"
+      }
+     ]
+    },
+    {
+     "en": "The Cuban leader accused the United States of escalating tensions in the region.",
+     "zh": "古巴领导人指责美国在地区升级紧张局势。",
+     "tip": "accused sb of doing sth 结构；听：accused 的 /əˈkjuːzd/，注意 cu 后的 /k/ 与 z 的连读。",
+     "focus": [
+      {
+       "text": "accused the United States of",
+       "meaning": "指责美国……",
+       "note": "固定结构：accuse sb of sth"
+      }
+     ]
+    },
+    {
+     "en": "Havana's shipyard is a key industrial site that supports the island's naval maintenance needs.",
+     "zh": "哈瓦纳的造船厂是支持岛屿海军维护需求的关键工业站点。",
+     "tip": "key industrial site 重要工业场所；听：industrial 的 /ˌɪn.dʌsˈtriː.əl/，重 stress 在第三个音节 -tri-。",
+     "focus": [
+      {
+       "text": "key industrial site",
+       "meaning": "关键工业站点",
+       "note": "常用搭配：key role / key site"
+      }
+     ]
+    },
+    {
+     "en": "The attack highlights the ongoing strained relations between Cuba and the United States.",
+     "zh": "这次袭击凸显了古巴与美国持续紧张的关系。",
+     "tip": "highlights the ongoing strained relations 突显持续紧张关系；听：strained 的 /streɪnd/，注意 ai 音的长度。",
+     "focus": [
+      {
+       "text": "strained relations",
+       "meaning": "紧张关系",
+       "note": "固定搭配：strained relations 表示关系紧张"
+      }
+     ]
+    },
+    {
+     "en": "Observers say the incident may lead to further diplomatic or military responses from both sides.",
+     "zh": "观察人士称，此事可能导致双方采取进一步的外交或军事反应。",
+     "tip": "may lead to 可能导致；听：may 的弱形式 /miː/ 很短，lead 的 /liːd/ 要拉长，区分于 led /lɛd/。",
+     "focus": [
+      {
+       "text": "may lead to",
+       "meaning": "可能导致",
+       "note": "表示可能性的常用结构"
+      }
+     ]
+    },
+    {
+     "en": "Cuba will likely strengthen its defensive posture in response to the US action.",
+     "zh": "古巴可能会加强其防御姿态以回应美国行动。",
+     "tip": "strengthen its defensive posture 加强防御姿态；听：defensive 的 /dɪˈfensɪv/，重 stress 在第二个音节 -fens-。",
+     "focus": [
+      {
+       "text": "defensive posture",
+       "meaning": "防御姿态",
+       "note": "常用搭配：defensive response"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did the US military do two days before the Cuban president's statement?",
+     "options": [
+      "Launched an attack on a shipyard in Havana",
+      "Deployed troops to the Cuban border",
+      "Imposed new economic sanctions on Cuba",
+      "Conducted a naval exercise near Havana"
+     ],
+     "answer": 0,
+     "explainZh": "美国军方两天前对哈瓦纳造船厂发动了袭击。"
+    },
+    {
+     "q": "How did President Díaz-Canel describe Cuba's stance towards the United States?",
+     "options": [
+      "Cuba will not kneel before the empire",
+      "Cuba seeks immediate peace talks",
+      "Cuba accepts foreign oversight",
+      "Cuba will surrender its naval base"
+     ],
+     "answer": 0,
+     "explainZh": "迪亚斯-卡内尔表示古巴不会向帝国低头。"
+    }
+   ]
+  },
+  {
+   "id": "13ezyok",
+   "category": "world",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+   "publishedAt": "2026-12-29T22:11:00.000Z",
+   "title": "UN Condemns U.S. Strikes on Cuba",
+   "titleZh": "联合国谴责美国对古巴的袭击",
+   "summaryZh": "联合国谴责美国对古巴的袭击，哈瓦那和迈阿密的反应截然不同。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "The United Nations has strongly condemned the recent U.S. military strikes against Cuba.",
+     "zh": "联合国强烈谴责对古巴最近的美国军事打击。",
+     "tip": "强烈谴责；军事打击",
+     "focus": [
+      {
+       "text": "strongly condemned",
+       "meaning": "强烈谴责",
+       "note": "常用于正式批评或行动"
+      }
+     ]
+    },
+    {
+     "en": "The U.S. government launched the strikes to target specific military facilities in Cuba.",
+     "zh": "美国政府发动这些打击，以打击古巴的具体军事设施。",
+     "tip": "发动打击；具体军事设施",
+     "focus": [
+      {
+       "text": "launched the strikes",
+       "meaning": "发动打击",
+       "note": "军事行动的常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "International human rights organizations have joined the criticism of the unexpected attack.",
+     "zh": "国际人权组织加入了对这次意外攻击的批评。",
+     "tip": "加入批评；意外攻击",
+     "focus": [
+      {
+       "text": "human rights organizations",
+       "meaning": "人权组织",
+       "note": "国际常用词汇"
+      }
+     ]
+    },
+    {
+     "en": "Havana, the Cuban capital, expressed anger and called the action a violation of sovereignty.",
+     "zh": "哈瓦那，古巴首都，表达了愤怒并称此举违反了主权。",
+     "tip": "表达愤怒；违反主权",
+     "focus": [
+      {
+       "text": "violation of sovereignty",
+       "meaning": "违反主权",
+       "note": "国际法中的核心概念"
+      }
+     ]
+    },
+    {
+     "en": "Miami residents, many from the Cuban exile community, celebrated the strikes as a victory.",
+     "zh": "迈阿密居民，其中许多人是古巴流亡社区成员，庆祝这些打击是一次胜利。",
+     "tip": "庆祝胜利；流亡社区",
+     "focus": [
+      {
+       "text": "Cuban exile community",
+       "meaning": "古巴流亡社区",
+       "note": "美国重要的政治群体"
+      }
+     ]
+    },
+    {
+     "en": "The differing reactions highlight the deep political divide between the two cities.",
+     "zh": "不同的反应凸显了这两座城市之间深刻的政治分歧。",
+     "tip": "凸显分歧；深刻的政治分歧",
+     "focus": [
+      {
+       "text": "political divide",
+       "meaning": "政治分歧",
+       "note": "描述社会分裂的常用短语"
+      }
+     ]
+    },
+    {
+     "en": "This event reflects the long-standing tension between the U.S. and the Cuban government.",
+     "zh": "此事件反映了美国与古巴政府之间长期的紧张关系。",
+     "tip": "反映紧张关系；长期紧张",
+     "focus": [
+      {
+       "text": "long-standing tension",
+       "meaning": "长期紧张关系",
+       "note": "描述持续冲突的标准表达"
+      }
+     ]
+    },
+    {
+     "en": "Observers will watch how Cuba responds and whether further actions will follow.",
+     "zh": "观察员将关注古巴的反应以及后续行动是否会继续。",
+     "tip": "关注反应；后续行动",
+     "focus": [
+      {
+       "text": "further actions",
+       "meaning": "后续行动",
+       "note": "新闻报道中常用的未来发展表达"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What was the main reason for the U.S. military strikes on Cuba according to the summary?",
+     "options": [
+      "To punish the Cuban people",
+      "To target specific military facilities",
+      "To change the Cuban government",
+      "To test new weapons systems"
+     ],
+     "answer": 1,
+     "explainZh": "美国政府发动这些打击，以打击古巴的具体军事设施。"
+    },
+    {
+     "q": "How did Havana react to the U.S. strikes?",
+     "options": [
+      "Celebrated as a victory",
+      "Expressed anger and called it a violation of sovereignty",
+      "Ignored the event completely",
+      "Requested immediate negotiations"
+     ],
+     "answer": 1,
+     "explainZh": "哈瓦那，古巴首都，表达了愤怒并称此举违反了主权。"
+    },
+    {
+     "q": "What is the reaction in Miami to the U.S. strikes?",
+     "options": [
+      "Strong condemnation",
+      "Celebration and viewing as a victory",
+      "Indifference",
+      "Protests against the government"
+     ],
+     "answer": 1,
+     "explainZh": "迈阿密居民，其中许多人是古巴流亡社区成员，庆祝这些打击是一次胜利。"
+    }
+   ]
+  },
+  {
+   "id": "odtx48",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-31T02:19:56.000Z",
+   "title": "Rose Parade postponed over storm",
+   "titleZh": "玫瑰花车大游行因暴风雨推迟",
+   "summaryZh": "首次因天气原因推迟，137年历史首次中断。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "The Rose Parade, a famous New Year's Day tradition, has been postponed for the first time ever due to relentless storms.",
+     "zh": "玫瑰花车大游行，著名的元旦传统，首次因连绵暴风雨推迟。",
+     "tip": "首次 ever；连绵暴风雨；传统",
+     "focus": [
+      {
+       "text": "New Year's Day",
+       "meaning": "元旦",
+       "note": "固定搭配，指每年的1月1日"
+      }
+     ]
+    },
+    {
+     "en": "The Tournament of Roses organizers made the decision after heavy rain and wind made the float routes unsafe.",
+     "zh": "玫瑰花车节组织者在大雨和强风使花车路线不安全后做出了决定。",
+     "tip": "组织者；float routes；unsafe",
+     "focus": [
+      {
+       "text": "float routes",
+       "meaning": "花车路线",
+       "note": "指游行路线上的花车布置区域"
+      }
+     ]
+    },
+    {
+     "en": "This marks the first 137-year history the parade has been halted due to weather conditions.",
+     "zh": "这是137年历史上首次因天气条件暂停游行。",
+     "tip": "137-year history；halted due to；weather conditions",
+     "focus": [
+      {
+       "text": "137-year history",
+       "meaning": "137年的历史",
+       "note": "强调时间跨度"
+      }
+     ]
+    },
+    {
+     "en": "The parade features elaborate flower-covered floats and attracts millions of spectators along the route.",
+     "zh": "游行展示精美的覆盖鲜花的花车，沿路吸引数百万观众。",
+     "tip": "elaborate flower-covered floats；spectators；along the route",
+     "focus": [
+      {
+       "text": "flower-covered floats",
+       "meaning": "覆盖鲜花的花车",
+       "note": "形容词修饰复合名词"
+      }
+     ]
+    },
+    {
+     "en": "Emergency services are monitoring the storm and will assess conditions before rescheduling the event.",
+     "zh": "emergency services 正在监测暴风雨并将在重新安排事件前评估条件。",
+     "tip": "monitoring the storm；assess conditions；rescheduling the event",
+     "focus": [
+      {
+       "text": "assess conditions",
+       "meaning": "评估条件",
+       "note": "常用于天气或安全判断"
+      }
+     ]
+    },
+    {
+     "en": "The new date for the parade has not been announced yet, but updates will be provided by the organizers.",
+     "zh": "游行的新日期尚未公布，但组织者将提供更新信息。",
+     "tip": "not been announced yet；updates will be provided",
+     "focus": [
+      {
+       "text": "new date",
+       "meaning": "新日期",
+       "note": "常与 announce 一起用"
+      }
+     ]
+    },
+    {
+     "en": "Fans are advised to check official channels for the latest information about the rescheduled parade.",
+     "zh": "粉丝被建议查看官方渠道获取关于推迟游行的最新信息。",
+     "tip": "official channels；latest information",
+     "focus": [
+      {
+       "text": "official channels",
+       "meaning": "官方渠道",
+       "note": "指官方网站、社交媒体等"
+      }
+     ]
+    },
+    {
+     "en": "This rare postponement highlights the increasing impact of extreme weather on major public events.",
+     "zh": "这一 rare postponement highlighting 极端天气 对 主要 公共活动 的影响。",
+     "tip": "rare postponement；extreme weather；major public events",
+     "focus": [
+      {
+       "text": "extreme weather",
+       "meaning": "极端天气",
+       "note": "比 weather conditions 更强的表达"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the main reason for the postponement of the Rose Parade?",
+     "options": [
+      "A lack of funding",
+      "Extreme weather conditions",
+      "A scheduling conflict",
+      "A health emergency"
+     ],
+     "answer": 1,
+     "explainZh": "暴风雨导致花车路线不安全，这是该活动137年历史上首次因天气原因推迟。"
+    }
+   ]
+  }
+ ]
+}
