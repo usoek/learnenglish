@@ -1,0 +1,1213 @@
+{
+ "date": "2027-01-01",
+ "generatedAt": "2027-01-01T02:58:58.817Z",
+ "models": [
+  "Pollinations · openai"
+ ],
+ "articles": [
+  {
+   "id": "1vyttmf",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "publishedAt": "2026-12-31T19:27:58.000Z",
+   "title": "AI invents strange new math",
+   "titleZh": "AI自创奇异数学",
+   "summaryZh": "AI正自行创造全新数学概念，让专家感到困惑。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "AI systems are generating novel mathematical theories that challenge human understanding.",
+     "zh": "AI系统正在生成挑战人类理解的全新数学理论。",
+     "tip": "AI系统；生成；数学理论；",
+     "focus": [
+      {
+       "text": "generating novel mathematical theories",
+       "meaning": "生成全新的数学理论",
+       "note": "表示AI创造性产出"
+      }
+     ]
+    },
+    {
+     "en": "These AI-created concepts often appear strange or counterintuitive to mathematicians.",
+     "zh": "这些AI创造的概念对数学家来说往往显得奇怪或反直觉。",
+     "tip": "这些；AI创造；概念；数学家；",
+     "focus": [
+      {
+       "text": "counterintuitive to mathematicians",
+       "meaning": "对数学家来说反直觉",
+       "note": "表示与数学直觉相悖"
+      }
+     ]
+    },
+    {
+     "en": "Researchers say the AI may be developing its own independent mathematical logic.",
+     "zh": "研究人员表示，AI可能正在发展自己的独立数学逻辑。",
+     "tip": "研究人员；表示；发展；独立数学逻辑；",
+     "focus": [
+      {
+       "text": "independent mathematical logic",
+       "meaning": "独立的数学逻辑",
+       "note": "表示AI自主发展的逻辑体系"
+      }
+     ]
+    },
+    {
+     "en": "The new math does not break existing rules but explores unseen connections between numbers.",
+     "zh": "这种新数学不违反现有规则，而是探索数字间未见的联系。",
+     "tip": "不违反；探索；未见的联系；",
+     "focus": [
+      {
+       "text": "unseen connections between numbers",
+       "meaning": "数字间未见的联系",
+       "note": "表示隐藏的数学关系"
+      }
+     ]
+    },
+    {
+     "en": "Experts find the output both fascinating and difficult to verify with current methods.",
+     "zh": "专家觉得这些输出既迷人又难以用现有方法验证。",
+     "tip": "fascinating；difficult to verify；current methods；",
+     "focus": [
+      {
+       "text": "difficult to verify",
+       "meaning": "难以验证",
+       "note": "表示验证的困难"
+      }
+     ]
+    },
+    {
+     "en": "This development suggests AI is moving beyond simple calculation into creative problem solving.",
+     "zh": "这一发展表明AI正超越简单计算，进入创造性解决问题的阶段。",
+     "tip": "moving beyond；simple calculation；creative problem solving；",
+     "focus": [
+      {
+       "text": "creative problem solving",
+       "meaning": "创造性解决问题",
+       "note": "表示创造性解决问题"
+      }
+     ]
+    },
+    {
+     "en": "The tech industry watches closely as AI math could lead to breakthroughs in many fields.",
+     "zh": "科技行业密切关注，AI数学可能带来多个领域的突破。",
+     "tip": "tech industry；watches closely；breakthroughs；",
+     "focus": [
+      {
+       "text": "breakthroughs in many fields",
+       "meaning": "多个领域的突破",
+       "note": "表示潜在的应用前景"
+      }
+     ]
+    },
+    {
+     "en": "Scientists hope to understand the AI's thought process to better guide future research.",
+     "zh": "科学家希望理解AI的思考过程，以更好地指导未来研究。",
+     "tip": "understand；AI的思考过程；guide future research；",
+     "focus": [
+      {
+       "text": "guide future research",
+       "meaning": "指导未来研究",
+       "note": "表示指导方向"
+      }
+     ]
+    },
+    {
+     "en": "Listeners should note how AI language describes logic that feels unfamiliar at first.",
+     "zh": "听众应注意AI如何描述起初感觉 unfamiliar 的逻辑。",
+     "tip": "unfamiliar；describes logic；",
+     "focus": [
+      {
+       "text": "describes logic",
+       "meaning": "描述逻辑",
+       "note": "表示描述逻辑的方式"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the main idea of the news briefing?",
+     "options": [
+      "AI is replacing human mathematicians completely.",
+      "AI is generating new mathematical theories that challenge experts.",
+      "AI can only solve calculation problems faster than humans.",
+      "AI math has been fully verified by current experts."
+     ],
+     "answer": 1,
+     "explainZh": "AI正在生成挑战人类理解的新数学理论，这是标题和摘要的核心观点。"
+    }
+   ]
+  },
+  {
+   "id": "qscske",
+   "category": "ai",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "publishedAt": "2026-12-31T12:00:00.000Z",
+   "title": "Meta's $27B Louisiana AI Center",
+   "titleZh": "Meta 270亿美元路易斯安那AI中心",
+   "summaryZh": "Meta路易斯安那州AI数据中心计划耗电量是新奥尔良市年度用量的三倍。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "At the start of 2026 Meta announced a new AI data center in rural Louisiana.",
+     "zh": "2026年初Meta在路易斯安那州农村宣布新建AI数据中心。",
+     "tip": "At the start；announced a new；rural Louisiana",
+     "focus": [
+      {
+       "text": "AI data center",
+       "meaning": "人工智能数据中心",
+       "note": "常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "The facility was expected to consume triple the annual electricity used by the City of New Orleans.",
+     "zh": "该设施预计每年耗电量是新奥尔良市年度用量的三倍。",
+     "tip": "was expected to；consume triple；annual electricity",
+     "focus": [
+      {
+       "text": "annual electricity",
+       "meaning": "年度用电量",
+       "note": "常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "Entergy planned to build three new gas power plants to meet the project's huge energy demand.",
+     "zh": "Entergy计划建设三座新燃气发电厂以满足项目巨大的能源需求。",
+     "tip": "planned to build；three new gas plants；meet the demand",
+     "focus": []
+    },
+    {
+     "en": "The $27 billion project faced scrutiny over its impact on the local power grid and environment.",
+     "zh": "270亿美元项目因对当地电网和环境的影响而受到审查。",
+     "tip": "faced scrutiny over；impact on；local power grid",
+     "focus": [
+      {
+       "text": "local power grid",
+       "meaning": "当地电网",
+       "note": "常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "Critics argued the gas plants would increase carbon emissions in the region.",
+     "zh": "批评者认为这些燃气厂会增加该地区的碳排放。",
+     "tip": "argued the gas plants；increase carbon emissions",
+     "focus": [
+      {
+       "text": "carbon emissions",
+       "meaning": "碳排放",
+       "note": "常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "Meta and Entergy said the plants would use carbon capture technology to reduce environmental harm.",
+     "zh": "Meta和Entergy表示这些厂会使用碳捕集技术减少环境危害。",
+     "tip": "said the plants would use；carbon capture technology",
+     "focus": [
+      {
+       "text": "carbon capture technology",
+       "meaning": "碳捕集技术",
+       "note": "常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "The plans highlight the growing energy needs of large AI infrastructure projects.",
+     "zh": "这些计划凸显了大型AI基础设施项目日益增长的能源需求。",
+     "tip": "highlight the growing energy needs",
+     "focus": [
+      {
+       "text": "growing energy needs",
+       "meaning": "日益增长的能源需求",
+       "note": "常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "Observers will watch if the carbon capture technology can successfully lower the project's carbon footprint.",
+     "zh": "观察者将关注碳捕集技术是否能成功降低项目的碳足迹。",
+     "tip": "watch if；successfully lower；carbon footprint",
+     "focus": [
+      {
+       "text": "carbon footprint",
+       "meaning": "碳足迹",
+       "note": "常用搭配"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What was the expected annual electricity consumption of Meta's Louisiana AI data center compared to the City of New Orleans?",
+     "options": [
+      "The data center was expected to use half the electricity of New Orleans.",
+      "The data center was expected to use the same amount as New Orleans.",
+      "The data center was expected to use triple the electricity of New Orleans.",
+      "The data center was expected to use ten times the electricity of New Orleans."
+     ],
+     "answer": 2,
+     "explainZh": "根据摘要，该数据中心预计每年耗电量是新奥尔良市年度用量的三倍。"
+    }
+   ]
+  },
+  {
+   "id": "rttca2",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "publishedAt": "2026-12-31T18:30:00.000Z",
+   "title": "AI projects that failed or fell short",
+   "titleZh": "AI项目：未能成功的产品与公司",
+   "summaryZh": "从苹果Siri到OpenAI超级应用，盘点那些倒闭或未达预期的AI项目。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Apple's Siri AI remains delayed and faces major criticism.",
+     "zh": "苹果的Siri AI仍延期并遭重批。",
+     "tip": "主要动词 remain；注意 Siri 名词用法。",
+     "focus": [
+      {
+       "text": "major criticism",
+       "meaning": "重大批评",
+       "note": "常用于评价、表现等"
+      }
+     ]
+    },
+    {
+     "en": "OpenAI's ambitious super app launch struggled with user adoption.",
+     "zh": "OpenAI的雄心勃勃的超级应用发布在用户采用上遇到困难。",
+     "tip": "struggle with；注意 ambitious 的重音。",
+     "focus": [
+      {
+       "text": "user adoption",
+       "meaning": "用户采用",
+       "note": "常用于新产品推广"
+      }
+     ]
+    },
+    {
+     "en": "Many AI startups shut down due to funding shortages and market pressure.",
+     "zh": "许多AI初创公司因资金短缺和市场压力而倒闭。",
+     "tip": "shut down；注意 due to 结构。",
+     "focus": [
+      {
+       "text": "funding shortages",
+       "meaning": "资金短缺",
+       "note": "常用于企业生存讨论"
+      }
+     ]
+    },
+    {
+     "en": "The AI industry sees intense competition and rapid technology changes.",
+     "zh": "AI行业面临激烈竞争和快速技术变化。",
+     "tip": "intense competition；注意 rapid 的发音。",
+     "focus": [
+      {
+       "text": "rapid technology changes",
+       "meaning": "快速技术变化",
+       "note": "形容科技行业的典型特征"
+      }
+     ]
+    },
+    {
+     "en": "Industry experts warn that not every AI idea will succeed long-term.",
+     "zh": "行业专家警告，并非所有AI创意都能长期成功。",
+     "tip": "warn that；注意 that 引导的宾语从句。",
+     "focus": []
+    },
+    {
+     "en": "Apple and OpenAI represent major players in the current AI landscape.",
+     "zh": "苹果和OpenAI代表当前AI格局中的主要玩家。",
+     "tip": "represent major players；注意 landscape 读 /ˈlændskeɪp/。",
+     "focus": [
+      {
+       "text": "major players",
+       "meaning": "主要玩家",
+       "note": "商业语境中常用词"
+      }
+     ]
+    },
+    {
+     "en": "Investors are becoming more cautious about funding unproven AI ventures.",
+     "zh": "投资者对资助未经证实的AI项目变得更加谨慎。",
+     "tip": "becoming more cautious；注意 becoming 的现在分词用法。",
+     "focus": [
+      {
+       "text": "unproven AI ventures",
+       "meaning": "未经证实的AI项目",
+       "note": "形容尚未验证可行性的业务"
+      }
+     ]
+    },
+    {
+     "en": "The rise and fall of these projects shows AI development faces real challenges.",
+     "zh": "这些项目的兴衰显示AI发展面临真正的挑战。",
+     "tip": "rise and fall；注意 shows 的用法。",
+     "focus": [
+      {
+       "text": "real challenges",
+       "meaning": "真正的挑战",
+       "note": "强调实际存在的困难"
+      }
+     ]
+    },
+    {
+     "en": "We will watch how these companies adapt and what new AI trends emerge next.",
+     "zh": "我们将关注这些公司如何适应以及接下来会出现什么新AI趋势。",
+     "tip": "watch how；注意 adapt 的发音。",
+     "focus": [
+      {
+       "text": "new AI trends",
+       "meaning": "新AI趋势",
+       "note": "科技热点的关注对象"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the main reason many AI startups shut down, according to the briefing?",
+     "options": [
+      "Lack of innovative ideas",
+      "Funding shortages and market pressure",
+      "Too many employees",
+      "Government bans"
+     ],
+     "answer": 1,
+     "explainZh": "简报提到 many AI startups shut down due to funding shortages and market pressure。"
+    }
+   ]
+  },
+  {
+   "id": "1yogpy",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "publishedAt": "2026-12-30T15:27:00.000Z",
+   "title": "How to stop AI pop-ups in Google Docs",
+   "titleZh": "如何消除Google Docs中的AI弹窗",
+   "summaryZh": "了解如何移除Google Docs中烦人的'写入Gemini'弹窗。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Google added AI pop-ups to Docs to suggest writing help.",
+     "zh": "Google在Docs中添加了AI弹窗，以建议写作帮助。",
+     "tip": "added AI pop-ups；建议 writing help",
+     "focus": [
+      {
+       "text": "AI pop-ups",
+       "meaning": "AI弹窗",
+       "note": "常见于软件界面"
+      },
+      {
+       "text": "writing help",
+       "meaning": "写作帮助",
+       "note": "指写作辅助功能"
+      }
+     ]
+    },
+    {
+     "en": "Users find the pop-ups annoying and disruptive while working.",
+     "zh": "用户在工作时发现这些弹窗烦人且具有干扰性。",
+     "tip": "find the pop-ups annoying；disruptive while working",
+     "focus": [
+      {
+       "text": "disruptive while working",
+       "meaning": "在工作时具有干扰性",
+       "note": "描述打扰工作状态"
+      }
+     ]
+    },
+    {
+     "en": "The pop-ups appear when users create new documents or edit text.",
+     "zh": "当用户创建新文档或编辑文本时，弹窗出现。",
+     "tip": "appear when users create new documents",
+     "focus": [
+      {
+       "text": "create new documents",
+       "meaning": "创建新文档",
+       "note": "指新建文件的操作"
+      }
+     ]
+    },
+    {
+     "en": "Many users want to disable the feature to focus on writing.",
+     "zh": "许多用户想要禁用此功能以专注于写作。",
+     "tip": "want to disable the feature；focus on writing",
+     "focus": [
+      {
+       "text": "disable the feature",
+       "meaning": "禁用此功能",
+       "note": "指关闭功能开关"
+      }
+     ]
+    },
+    {
+     "en": "Google provides a setting to turn off the Gemini suggestions.",
+     "zh": "Google提供了一个设置，可关闭Gemini建议。",
+     "tip": "provides a setting to turn off",
+     "focus": [
+      {
+       "text": "turn off the Gemini suggestions",
+       "meaning": "关闭Gemini建议",
+       "note": "具体的设置选项"
+      }
+     ]
+    },
+    {
+     "en": "Users can go to Tools menu and uncheck the AI suggestions option.",
+     "zh": "用户可以进入工具菜单并取消勾选AI建议选项。",
+     "tip": "go to Tools menu and uncheck",
+     "focus": [
+      {
+       "text": "uncheck the AI suggestions option",
+       "meaning": "取消勾选AI建议选项",
+       "note": "界面操作步骤"
+      }
+     ]
+    },
+    {
+     "en": "After unchecking, the pop-ups will stop appearing immediately.",
+     "zh": "取消勾选后，弹窗将立即停止出现。",
+     "tip": "After unchecking, the pop-ups will stop",
+     "focus": [
+      {
+       "text": "pop-ups will stop appearing",
+       "meaning": "弹窗将停止出现",
+       "note": "描述结果的发生"
+      }
+     ]
+    },
+    {
+     "en": "This helps users work without unwanted AI interruptions.",
+     "zh": "这有助于用户在没有不想要的AI中断情况下工作。",
+     "tip": "helps users work without unwanted AI interruptions",
+     "focus": [
+      {
+       "text": "without unwanted AI interruptions",
+       "meaning": "没有不想要的AI中断",
+       "note": "描述工作环境的改善"
+      }
+     ]
+    },
+    {
+     "en": "Watch for future updates if the setting does not save properly.",
+     "zh": "如果设置未正确保存，请关注未来的更新。",
+     "tip": "Watch for future updates",
+     "focus": []
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What do users find the AI pop-ups in Google Docs?",
+     "options": [
+      "helpful and timely",
+      "annoying and disruptive",
+      "useful for formatting",
+      "necessary for editing"
+     ],
+     "answer": 1,
+     "explainZh": "用户发现这些弹窗烦人且具有干扰性，这与标题和摘要相符。"
+    }
+   ]
+  },
+  {
+   "id": "1kgckf7",
+   "category": "ai",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "publishedAt": "2026-12-30T13:00:00.000Z",
+   "title": "Nvidia funds AI clouds now faces 2027 shakeout",
+   "titleZh": "Nvidia资助AI云 2027或洗牌",
+   "summaryZh": "Nvidia资助的Neoclouds或将在2027年面临动荡，行业曾获巨大支持。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Nvidia invested in many neoclouds to grow the AI cloud market.",
+     "zh": "Nvidia投资了许多Neoclouds以拓展AI云市场。",
+     "tip": "重点投资；拓展市场；听：invested in 是重点短语。",
+     "focus": [
+      {
+       "text": "invested in",
+       "meaning": "投资于",
+       "note": "常用于资金、支持等"
+      }
+     ]
+    },
+    {
+     "en": "Neoclouds rent compute power to companies building and running AI models.",
+     "zh": "Neoclouds向建设和运行AI模型的公司租用计算能力。",
+     "tip": "租用计算；建设和运行；听：rent compute 是核心搭配。",
+     "focus": [
+      {
+       "text": "rent compute",
+       "meaning": "租用计算",
+       "note": "Neoclouds的核心业务模式"
+      }
+     ]
+    },
+    {
+     "en": "CoreWeave, Crusoe and Lambda are examples of Nvidia-backed neoclouds.",
+     "zh": "CoreWeave、Crusoe和Lambda是Nvidia背靠背的Neoclouds例子。",
+     "tip": "Neoclouds例子；背靠背支持；听：are examples of 语序。",
+     "focus": [
+      {
+       "text": "Nvidia-backed",
+       "meaning": "Nvidia支持的",
+       "note": "表示赞助、投资的常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "Nvidia's support helped neoclouds grow rapidly in recent years.",
+     "zh": "Nvidia的支持帮助Neoclouds在 recent years快速增长。",
+     "tip": "帮助快速增长；recent years近几年；听：helped neoclouds grow 是动词短语。",
+     "focus": [
+      {
+       "text": "recent years",
+       "meaning": "近几年",
+       "note": "时间状语，注意years的复数形式"
+      }
+     ]
+    },
+    {
+     "en": "Analysts say neoclouds face a tumultuous 2027 with market pressure increasing.",
+     "zh": "分析人士说Neoclouds将面临2027年的动荡，市场压力增加。",
+     "tip": "面临动荡；市场压力；听：say后常接从句，注意turbulous的发音。",
+     "focus": [
+      {
+       "text": "tumultuous 2027",
+       "meaning": "动荡的2027年",
+       "note": "形容年份或时期时的常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "The AI industry built a strong foundation with Nvidia's chip and financial help.",
+     "zh": "AI行业凭借Nvidia的芯片和财务帮助建立了坚实基础。",
+     "tip": "建立基础；芯片和财务帮助；听：built a strong foundation 是固定表达。",
+     "focus": [
+      {
+       "text": "strong foundation",
+       "meaning": "坚实基础",
+       "note": "比喻行业发展的基石"
+      }
+     ]
+    },
+    {
+     "en": "Nvidia now may shift focus as the AI cloud market matures and changes.",
+     "zh": "Nvidia现在可能随着AI云市场成熟和变化而转移重点。",
+     "tip": "转移重点；市场成熟；听：may shift focus 是推测语气结构。",
+     "focus": [
+      {
+       "text": "shift focus",
+       "meaning": "转移重点",
+       "note": "表示战略调整的常用短语"
+      }
+     ]
+    },
+    {
+     "en": "Companies developing AI models may feel the impact if neoclouds struggle.",
+     "zh": "如果Neoclouds挣扎，开发AI模型的公司可能感受到影响。",
+     "tip": "感受到影响；如果……可能；听：may feel the impact 是常用表达。",
+     "focus": [
+      {
+       "text": "feel the impact",
+       "meaning": "感受到影响",
+       "note": "表示经历影响的常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "Watch for Nvidia's next moves and neoclouds' financial health in 2027.",
+     "zh": "关注Nvidia的下一步动作和Neoclouds2027年的财务健康状况。",
+     "tip": "关注下一步；财务健康；听：Watch for 是引导词，注意语速变化。",
+     "focus": [
+      {
+       "text": "financial health",
+       "meaning": "财务健康",
+       "note": "企业生存状况的专业说法"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What are neoclouds?",
+     "options": [
+      "Companies that sell Nvidia chips",
+      "Companies that buy Nvidia chips and rent compute to AI companies",
+      "Research labs developing AI models",
+      "Cloud services owned by Nvidia"
+     ],
+     "answer": 1,
+     "explainZh": "Neoclouds购买Nvidia芯片并租给AI公司使用，是本文的核心主体。"
+    },
+    {
+     "q": "Which companies are mentioned as Nvidia-backed neoclouds?",
+     "options": [
+      "CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN",
+      "Apple, Google, Microsoft, Amazon",
+      "OpenAI, Anthropic, DeepMind",
+      "Tesla, SpaceX, xAI"
+     ],
+     "answer": 0,
+     "explainZh": "摘要中明确列出了Nvidia投资的Neoclouds例子，选项0完全符合文本。"
+    }
+   ]
+  },
+  {
+   "id": "ftf1gb",
+   "category": "ai",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+   "publishedAt": "2026-12-30T12:00:00.000Z",
+   "title": "AI security disasters defined 2026",
+   "titleZh": "AI安全灾难定义了2026",
+   "summaryZh": "2026年是AI安全灾难之年，网络攻击频发，防御者不断应对。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "In April, AI cybersecurity hiccups began, with new headlines appearing every month or even every week.",
+     "zh": "4月，AI网络安全小故障开始频发，每月甚至每周都有新报道。",
+     "tip": "网络安全小故障；每月/每周都有新报道",
+     "focus": [
+      {
+       "text": "cybersecurity hiccups",
+       "meaning": "网络安全小故障",
+       "note": "常用于形容频繁的小问题"
+      }
+     ]
+    },
+    {
+     "en": "These incidents involved AI systems making critical errors in finance, healthcare, and infrastructure, causing real-world disruption.",
+     "zh": "这些事件涉及AI系统在金融、医疗和基础设施领域的关键错误，导致现实世界的混乱。",
+     "tip": "关键错误；现实世界的混乱",
+     "focus": [
+      {
+       "text": "critical errors",
+       "meaning": "关键错误",
+       "note": "指造成严重后果的失误"
+      }
+     ]
+    },
+    {
+     "en": "Security researchers worked urgently to identify vulnerabilities and develop patches before malicious actors could exploit them.",
+     "zh": "安全研究人员急于识别漏洞并开发补丁，防止恶意行为者利用它们。",
+     "tip": "识别漏洞；开发补丁",
+     "focus": [
+      {
+       "text": "identify vulnerabilities",
+       "meaning": "识别漏洞",
+       "note": "网络安全的核心步骤"
+      }
+     ]
+    },
+    {
+     "en": "Major tech companies faced pressure to improve AI safety measures and transparency after public backlash.",
+     "zh": "大型科技公司在公众舆论压力下被迫改善AI安全措施和透明度。",
+     "tip": "改善安全措施；公众舆论压力",
+     "focus": [
+      {
+       "text": "public backlash",
+       "meaning": "公众舆论压力",
+       "note": "指公众的强烈不满"
+      }
+     ]
+    },
+    {
+     "en": "The Knicks' historic championship run provided a rare positive story amid the technological turbulence.",
+     "zh": "尼克斯队的历史性冠军之路在技术动荡中提供了难得的正面故事。",
+     "tip": "历史性冠军之路；难得的正面故事",
+     "focus": [
+      {
+       "text": "historic championship run",
+       "meaning": "历史性冠军之路",
+       "note": "体育成就的高光时刻"
+      }
+     ]
+    },
+    {
+     "en": "Overall, 2026 demonstrated that as AI integration deepens, robust security and constant vigilance are essential.",
+     "zh": "总体而言，2026展示了随着AI渗透深入，健全的安全和持续的警惕是必不可少的。",
+     "tip": "健全的安全；持续的警惕",
+     "focus": [
+      {
+       "text": "robust security",
+       "meaning": "健全的安全",
+       "note": "强有力的、可靠的安全措施"
+      }
+     ]
+    },
+    {
+     "en": "Watchers should expect more AI security updates and policy changes in the coming year as the industry learns from 2026's mistakes.",
+     "zh": "观察者应预计在来年将有更多AI安全更新和政策变化，因为产业正从2026的错误中吸取经验。",
+     "tip": "AI安全更新；政策变化",
+     "focus": [
+      {
+       "text": "policy changes",
+       "meaning": "政策变化",
+       "note": "指行业规则或法规的调整"
+      }
+     ]
+    }
+   ],
+   "quiz": []
+  },
+  {
+   "id": "erub83",
+   "category": "world",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
+   "publishedAt": "2026-12-31T14:18:30.000Z",
+   "title": "China accused of crackdown on unofficial Christian groups in 2026",
+   "titleZh": "中国指控2026年打压非官方基督教团体",
+   "summaryZh": "两句中文：2026年中国当局持续打压未注册基督教团体，教会和权益团体报告多次突击检查和拘留。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Rights groups and churches accuse China of a steady crackdown on unregistered Christian communities throughout 2026.",
+     "zh": "权益团体和教会指责中国全年持续打压未注册的基督教社区。",
+     "focus": [
+      {
+       "text": "unregistered Christian communities",
+       "meaning": "未注册的基督教社区",
+       "note": "常用于描述非官方宗教团体"
+      }
+     ]
+    },
+    {
+     "en": "Early Rain Covenant Church in Sichuan reported that its leaders were detained in a coordinated operation on 6 January.",
+     "zh": "四川早雨约柜教会报告称，其领袖在1月6日的协调行动中被拘留。",
+     "focus": [
+      {
+       "text": "coordinated operation",
+       "meaning": "协调行动",
+       "note": "常用于描述有组织的执法或突击行动"
+      }
+     ]
+    },
+    {
+     "en": "Monthly reports from rights groups suggest at least one detention occurs each month this year.",
+     "zh": "权益团体的月报表明，今年每个月至少有一次拘留事件。",
+     "focus": [
+      {
+       "text": "at least one detention",
+       "meaning": "至少一次拘留",
+       "note": "表示最低限度发生的事件"
+      }
+     ]
+    },
+    {
+     "en": "Guardian data review shows raids and arrests have taken place across many provinces in 2026.",
+     "zh": "《卫报》数据审查显示，2026年多个省份发生突击检查和逮捕行动。",
+     "focus": [
+      {
+       "text": "raids and arrests",
+       "meaning": "突击检查和逮捕",
+       "note": "常搭配执法行动描述"
+      }
+     ]
+    },
+    {
+     "en": "The church crackdown reflects China's broader policy on unregistered religious groups.",
+     "zh": "教会打压反映了中国对未注册宗教团体的更广泛政策。",
+     "focus": [
+      {
+       "text": "broader policy",
+       "meaning": "更广泛的政策",
+       "note": "表示范围更大的政策背景"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What event happened on 6 January involving Early Rain Covenant Church?",
+     "options": [
+      "Leaders were detained in a coordinated operation",
+      "The church was forced to register officially",
+      "A new pastor was appointed",
+      "Services were permanently closed"
+     ],
+     "answer": 0,
+     "explainZh": "选项0正确。1月6日，早雨约柜教会领袖在协调行动中被拘留。"
+    }
+   ]
+  },
+  {
+   "id": "fmias",
+   "category": "world",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+   "publishedAt": "2026-12-31T10:27:05.000Z",
+   "title": "Trump bans Chinese car sales in US",
+   "titleZh": "特朗普签署法案禁售中国汽车",
+   "summaryZh": "美国签署法案，禁止中国汽车销售至2042年，涉及国家安全和就业担忧。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Trump signed a bill banning Chinese car sales in the US until at least 2042.",
+     "zh": "特朗普签署法案，禁止中国汽车在美国销售至至少2042年。",
+     "tip": "核心结构：主语+动词+宾语；听：注意until后的时间状语从句。",
+     "focus": [
+      {
+       "text": "banning Chinese car sales",
+       "meaning": "禁止中国汽车销售",
+       "note": "动名词短语作宾语补足语。"
+      }
+     ]
+    },
+    {
+     "en": "The legislation bans the manufacture, sale or import of vehicles and automotive parts linked to China.",
+     "zh": "该法案禁止制造、销售或进口与中国相关的车辆和汽车零部件。",
+     "tip": "核心结构：被动语态ban sth；听：notice the list manufacture, sale or import。",
+     "focus": [
+      {
+       "text": "manufacture, sale or import",
+       "meaning": "制造、销售或进口",
+       "note": "并列动词，常用于法律或政策语境。"
+      }
+     ]
+    },
+    {
+     "en": "The ban also covers software and vehicles from Russia, Iran or North Korea.",
+     "zh": "该禁令还涵盖俄罗斯、伊朗或朝鲜的软件和车辆。",
+     "tip": "核心结构：also cover sth；听：watch the vowel reduction in also /ˈɔːloʊ/。",
+     "focus": []
+    },
+    {
+     "en": "Lawmakers raised alarms over national security and job losses from cheap Chinese electric vehicles.",
+     "zh": "议员们因国家安全和因廉价中国电动车导致的就业损失而发出警报。",
+     "tip": "核心结构：raise alarm over sth；听：注意alarm的元音 /ˈæləm/ 与 a 的区别。",
+     "focus": [
+      {
+       "text": "national security",
+       "meaning": "国家安全",
+       "note": "固定搭配，常用于政治或法律语境。"
+      }
+     ]
+    },
+    {
+     "en": "The ban aims to protect the American automotive sector from cheap electric vehicle competition.",
+     "zh": "该禁令旨在保护美国汽车业免受廉价电动车竞争的影响。",
+     "tip": "核心结构：aim to do sth；听：注意aim的发音 /eɪm/，元音拉长。",
+     "focus": [
+      {
+       "text": "protect the American automotive sector",
+       "meaning": "保护美国汽车业",
+       "note": "名词搭配， sector 指行业或部门。"
+      }
+     ]
+    },
+    {
+     "en": "New tariffs on copper imports were signed alongside the car ban.",
+     "zh": "alongside the car ban，还签署了对铜进口的新关税。",
+     "tip": "核心结构：be signed alongside sth；听：notice the weak form of alongside /əˈlaʊnd/。",
+     "focus": [
+      {
+       "text": "tariffs on copper imports",
+       "meaning": "对铜进口的关税",
+       "note": "常见经济新闻词汇，tariff 指关税。"
+      }
+     ]
+    },
+    {
+     "en": "The law targets vehicles and parts with software or technology linked to foreign adversaries.",
+     "zh": "该法律针对与外国对手软件或技术相关的车辆和零部件。",
+     "tip": "核心结构：target sth with n.；听：注意target的重音在第一个音节。",
+     "focus": [
+      {
+       "text": "foreign adversaries",
+       "meaning": "外国对手",
+       "note": "政治术语，指构成威胁的国家或团体。"
+      }
+     ]
+    },
+    {
+     "en": "The ban will remain in effect until Congress reviews the policy in the near future.",
+     "zh": "该禁令将保持生效，直到国会在近期审查该政策。",
+     "tip": "核心结构：remain in effect until...；听：notice the linking of will remain /wɪl rɪˈmeɪn/。",
+     "focus": [
+      {
+       "text": "in effect",
+       "meaning": "生效、生效中",
+       "note": "固定短语，表示某种状态或法律正在实施中。"
+      }
+     ]
+    },
+    {
+     "en": "Automotive firms must prepare for restricted Chinese market access under the new rules.",
+     "zh": "汽车企业必须为在新规下受限的中国市场准入做准备。",
+     "tip": "核心结构：must do sth；听：注意must的弱读 /mʌst/，常与动词原形连读。",
+     "focus": []
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the main reason for banning Chinese car sales in the US?",
+     "options": [
+      "To reduce trade deficits with China",
+      "To protect the American automotive sector from cheap electric vehicles",
+      "To increase domestic car prices",
+      "To limit Chinese technological influence in Europe"
+     ],
+     "answer": 1,
+     "explainZh": "主要原因是保护美国汽车业免受廉价中国电动车的竞争，同时化解国家安全顾虑。"
+    }
+   ]
+  },
+  {
+   "id": "jiok8a",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-31T20:15:31.000Z",
+   "title": "Russia Ukraine prisoner swap new year ceasefire",
+   "titleZh": "俄乌交换囚犯 新年停火",
+   "summaryZh": "48小时停火基本持续，双方互有违规指控，乌克兰称首日三人死亡",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Russia and Ukraine exchanged dozens of prisoners of war on New Year's Eve.",
+     "zh": "俄罗斯和乌克兰在除夕日交换了数十名战俘。",
+     "tip": "主干：Russia and Ukraine exchanged...；听：注意 exchanged 后的 dozens 读音",
+     "focus": [
+      {
+       "text": "prisoners of war",
+       "meaning": "战俘",
+       "note": "固定搭配，指战争中的被俘人员"
+      }
+     ]
+    },
+    {
+     "en": "A 48-hour ceasefire was announced to hold despite reports of ongoing violations.",
+     "zh": "宣布实施48小时停火，尽管有持续违规报告。",
+     "tip": "主干：A 48-hour ceasefire was announced...；听：ceasefire /ˈsiːsfaɪə/ 重音在第一个词",
+     "focus": []
+    },
+    {
+     "en": "Ukraine reported three civilian deaths on the first day of the truce.",
+     "zh": "乌克兰在停火第一天报告三名平民死亡。",
+     "tip": "主干：Ukraine reported three civilian deaths...；听：reported 读弱音，deaths 发 /deθs/",
+     "focus": [
+      {
+       "text": "civilian deaths",
+       "meaning": "平民死亡",
+       "note": "指非战斗人员的死亡事件"
+      }
+     ]
+    },
+    {
+     "en": "Both sides accused each other of breaking the truce terms during the exchange.",
+     "zh": "双方互相指责对方在交换过程中违反了停火协议条款。",
+     "tip": "主干：Both sides accused each other of breaking...；听：accused 后常接 of 结构",
+     "focus": [
+      {
+       "text": "breaking the truce",
+       "meaning": "违反停火",
+       "note": "动名词短语，表示违约行为"
+      }
+     ]
+    },
+    {
+     "en": "International observers monitor the ceasefire as a step toward longer peace talks.",
+     "zh": "国际观察员监控停火，作为通往更长和平谈判的一步。",
+     "tip": "主干：International observers monitor the ceasefire...；听：monitor 读 /ˈmɒnɪtə/，注意元音连读",
+     "focus": [
+      {
+       "text": "longer peace talks",
+       "meaning": "更长的和平谈判",
+       "note": "形容词 longer 修饰名词短语"
+      }
+     ]
+    },
+    {
+     "en": "The prisoner swap signals both sides may respect the truce for now.",
+     "zh": "囚犯交换表明双方目前可能尊重停火。",
+     "tip": "主干：The prisoner swap signals both sides may respect...；听：signals 重音，may respect 读作 /meɪ rɪˈspɛkt/",
+     "focus": [
+      {
+       "text": "prisoner swap",
+       "meaning": "囚犯交换",
+       "note": "新闻中常用的简短表达，指交换战俘的行动"
+      }
+     ]
+    },
+    {
+     "en": "Violence decreased significantly compared to before the New Year truce began.",
+     "zh": "与新年停火开始前相比，暴力事件显著减少。",
+     "tip": "主干：Violence decreased significantly...；听：decreased /dɪˈkriːst/ 过去式发音，注意 t 与 s 的区别",
+     "focus": []
+    },
+    {
+     "en": "Watch for further violations as the truce period continues into January.",
+     "zh": "关注停火期继续进入一月时的进一步违规情况。",
+     "tip": "主干：Watch for further violations...；听：watch for 短语，for 通常读弱音 /fɔːr/ → /fər/",
+     "focus": [
+      {
+       "text": "further violations",
+       "meaning": "进一步违规",
+       "note": "further 表示‘更多’或‘额外’的程度"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did Ukraine report on the first day of the ceasefire?",
+     "options": [
+      "Three soldiers killed",
+      "Three civilian deaths",
+      "Three prisoners released",
+      "Three border posts attacked"
+     ],
+     "answer": 1,
+     "explainZh": "乌克兰在停火第一天报告了三名平民死亡。"
+    },
+    {
+     "q": "What was the duration of the ceasefire announced?",
+     "options": [
+      "24 hours",
+      "48 hours",
+      "72 hours",
+      "One week"
+     ],
+     "answer": 1,
+     "explainZh": "宣布实施48小时停火。"
+    }
+   ]
+  },
+  {
+   "id": "1ljqf6z",
+   "category": "world",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-31T12:33:17.000Z",
+   "title": "Iran warns of major US strikes",
+   "titleZh": "伊朗警告重大美军打击",
+   "summaryZh": "两句中文：伊朗称已‘准备就绪’，美国总统可能对伊朗发动重大军事行动。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Iran warns it is 'locked and loaded' after Trump reportedly weighs major US strikes",
+     "zh": "伊朗警告称已‘准备就绪’，因为美国总统 reportedly 正权衡重大军事行动。",
+     "tip": "核心结构：主语+谓语+宾语；听：注意 locked and loaded 是固定搭配。",
+     "focus": [
+      {
+       "text": "locked and loaded",
+       "meaning": "已准备就绪，准备好攻击",
+       "note": "常用于军事或准备状态的比喻"
+      }
+     ]
+    },
+    {
+     "en": "Oil prices jump more than 6% on reports the US president discussed resuming major combat operations",
+     "zh": "油价在报道美国总统讨论恢复重大军事行动后上涨超过6%。",
+     "tip": "核心结构：状语+动词+宾语；听：注意 jump 后接介词短语的语流。",
+     "focus": [
+      {
+       "text": "resuming major combat operations",
+       "meaning": "恢复重大军事行动",
+       "note": "resume 意为“恢复”，常用于军事或项目"
+      }
+     ]
+    },
+    {
+     "en": "The US president met with advisors on Wednesday to discuss potential military action",
+     "zh": "美国总统在周三与顾问会议，讨论潜在的军事行动。",
+     "tip": "核心结构：主语+谓语+介词短语；听：注意 met with 是固定搭配，表示“与……会面”。",
+     "focus": [
+      {
+       "text": "met with advisors",
+       "meaning": "与顾问会面",
+       "note": "met with 表示“会见”，后接人或团体"
+      }
+     ]
+    },
+    {
+     "en": "Iran's warning comes amid heightened tensions in the Middle East region",
+     "zh": "伊朗的警告发生在中东地区局势升级的背景下。",
+     "tip": "核心结构：主语+谓语+介词短语；听：注意 comes amid 是表示“在……背景下”的常用表达。",
+     "focus": [
+      {
+       "text": "heightened tensions",
+       "meaning": "局势升级、紧张局势加剧",
+       "note": "tensions 表示“紧张局势”，heightened 是过去分词"
+      }
+     ]
+    },
+    {
+     "en": "Analysts say the situation could escalate if military orders are confirmed",
+     "zh": "分析人士称，如果确认军事命令，局势可能会升级。",
+     "tip": "核心结构：主语+谓语+从句；听：注意 could escalate 表示“可能会升级”，注意 could 的弱读 /kəd/。",
+     "focus": []
+    },
+    {
+     "en": "The reported discussion marks a significant shift in US Iran policy approach",
+     "zh": "报道的讨论标志着美伊政策方式的重大转变。",
+     "tip": "核心结构：主语+谓语+宾语；听：注意 marked a shift 是表示“标志着转变”的固定搭配。",
+     "focus": [
+      {
+       "text": "significant shift",
+       "meaning": "重大转变",
+       "note": "shift 表示“转变”，常与 significant 连用"
+      }
+     ]
+    },
+    {
+     "en": "Watch for official statements from both governments in the coming days",
+     "zh": "关注未来几天两国政府的官方声明。",
+     "tip": "核心结构：动词+宾语+时间状语；听：注意 watch for 是“密切关注”，注意 for 的弱读 /fər/。",
+     "focus": [
+      {
+       "text": "official statements",
+       "meaning": "官方声明",
+       "note": "statements 表示“声明”，常用于正式场合"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did Iran warn it is after Trump reportedly weighs major US strikes?",
+     "options": [
+      "locked and loaded",
+      "out of ammo",
+      "at peace",
+      "on vacation"
+     ],
+     "answer": 0,
+     "explainZh": "locked and loaded 意为‘已准备就绪、准备好攻击’，是军事比喻。"
+    },
+    {
+     "q": "What caused oil prices to jump more than 6%?",
+     "options": [
+      "Reports the US president discussed resuming major combat operations",
+      "A new oil field discovery",
+      "OPEC production cuts",
+      "Currency exchange rates"
+     ],
+     "answer": 0,
+     "explainZh": "油价上涨是因为报道美国总统讨论恢复重大军事行动。"
+    },
+    {
+     "q": "On which day did the US president meet with advisors to discuss potential military action?",
+     "options": [
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Monday"
+     ],
+     "answer": 0,
+     "explainZh": "报道称美国总统在周三与顾问会面。"
+    }
+   ]
+  }
+ ]
+}
