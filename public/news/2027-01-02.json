@@ -1,0 +1,1254 @@
+{
+ "date": "2027-01-02",
+ "generatedAt": "2027-01-02T02:57:47.530Z",
+ "models": [
+  "Pollinations · openai"
+ ],
+ "articles": [
+  {
+   "id": "1vyttmf",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "publishedAt": "2026-12-31T19:27:58.000Z",
+   "title": "AI invents strange new math",
+   "titleZh": "AI自创奇异数学",
+   "summaryZh": "AI正自行创造全新数学概念，让专家感到困惑。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "AI systems are generating novel mathematical theories that challenge human understanding.",
+     "zh": "AI系统正在生成挑战人类理解的全新数学理论。",
+     "tip": "AI系统；生成；数学理论；",
+     "focus": [
+      {
+       "text": "generating novel mathematical theories",
+       "meaning": "生成全新的数学理论",
+       "note": "表示AI创造性产出"
+      }
+     ]
+    },
+    {
+     "en": "These AI-created concepts often appear strange or counterintuitive to mathematicians.",
+     "zh": "这些AI创造的概念对数学家来说往往显得奇怪或反直觉。",
+     "tip": "这些；AI创造；概念；数学家；",
+     "focus": [
+      {
+       "text": "counterintuitive to mathematicians",
+       "meaning": "对数学家来说反直觉",
+       "note": "表示与数学直觉相悖"
+      }
+     ]
+    },
+    {
+     "en": "Researchers say the AI may be developing its own independent mathematical logic.",
+     "zh": "研究人员表示，AI可能正在发展自己的独立数学逻辑。",
+     "tip": "研究人员；表示；发展；独立数学逻辑；",
+     "focus": [
+      {
+       "text": "independent mathematical logic",
+       "meaning": "独立的数学逻辑",
+       "note": "表示AI自主发展的逻辑体系"
+      }
+     ]
+    },
+    {
+     "en": "The new math does not break existing rules but explores unseen connections between numbers.",
+     "zh": "这种新数学不违反现有规则，而是探索数字间未见的联系。",
+     "tip": "不违反；探索；未见的联系；",
+     "focus": [
+      {
+       "text": "unseen connections between numbers",
+       "meaning": "数字间未见的联系",
+       "note": "表示隐藏的数学关系"
+      }
+     ]
+    },
+    {
+     "en": "Experts find the output both fascinating and difficult to verify with current methods.",
+     "zh": "专家觉得这些输出既迷人又难以用现有方法验证。",
+     "tip": "fascinating；difficult to verify；current methods；",
+     "focus": [
+      {
+       "text": "difficult to verify",
+       "meaning": "难以验证",
+       "note": "表示验证的困难"
+      }
+     ]
+    },
+    {
+     "en": "This development suggests AI is moving beyond simple calculation into creative problem solving.",
+     "zh": "这一发展表明AI正超越简单计算，进入创造性解决问题的阶段。",
+     "tip": "moving beyond；simple calculation；creative problem solving；",
+     "focus": [
+      {
+       "text": "creative problem solving",
+       "meaning": "创造性解决问题",
+       "note": "表示创造性解决问题"
+      }
+     ]
+    },
+    {
+     "en": "The tech industry watches closely as AI math could lead to breakthroughs in many fields.",
+     "zh": "科技行业密切关注，AI数学可能带来多个领域的突破。",
+     "tip": "tech industry；watches closely；breakthroughs；",
+     "focus": [
+      {
+       "text": "breakthroughs in many fields",
+       "meaning": "多个领域的突破",
+       "note": "表示潜在的应用前景"
+      }
+     ]
+    },
+    {
+     "en": "Scientists hope to understand the AI's thought process to better guide future research.",
+     "zh": "科学家希望理解AI的思考过程，以更好地指导未来研究。",
+     "tip": "understand；AI的思考过程；guide future research；",
+     "focus": [
+      {
+       "text": "guide future research",
+       "meaning": "指导未来研究",
+       "note": "表示指导方向"
+      }
+     ]
+    },
+    {
+     "en": "Listeners should note how AI language describes logic that feels unfamiliar at first.",
+     "zh": "听众应注意AI如何描述起初感觉 unfamiliar 的逻辑。",
+     "tip": "unfamiliar；describes logic；",
+     "focus": [
+      {
+       "text": "describes logic",
+       "meaning": "描述逻辑",
+       "note": "表示描述逻辑的方式"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the main idea of the news briefing?",
+     "options": [
+      "AI is replacing human mathematicians completely.",
+      "AI is generating new mathematical theories that challenge experts.",
+      "AI can only solve calculation problems faster than humans.",
+      "AI math has been fully verified by current experts."
+     ],
+     "answer": 1,
+     "explainZh": "AI正在生成挑战人类理解的新数学理论，这是标题和摘要的核心观点。"
+    }
+   ]
+  },
+  {
+   "id": "vwo1pz",
+   "category": "ai",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+   "publishedAt": "2027-01-01T12:00:59.000Z",
+   "title": "Physical AI's Big Year with Warning Signs",
+   "titleZh": "物理AI大年伴随放缓信号",
+   "summaryZh": "物理AI重塑工作、战争和供应链，但显示出放缓迹象。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Physical AI trends are remaking work, war, and robotics supply chains.",
+     "zh": "物理AI趋势正在重塑工作、战争和机器人供应链。",
+     "tip": "核心是重塑；注意：remaking work, war和supply chains搭配。",
+     "focus": [
+      {
+       "text": "remaking work",
+       "meaning": "重塑工作",
+       "note": "搭配表示改变工作方式"
+      },
+      {
+       "text": "robotics supply chains",
+       "meaning": "机器人供应链",
+       "note": "机器人产业链的核心词"
+      }
+     ]
+    },
+    {
+     "en": "Experts warn of possible slowdown in Physical AI development.",
+     "zh": "专家警告Physical AI发展可能放缓。",
+     "tip": "核心是warn of；注意：possible slowdown是常用搭配。",
+     "focus": [
+      {
+       "text": "possible slowdown",
+       "meaning": "可能的放缓",
+       "note": "表示潜在减速的常用表达"
+      }
+     ]
+    },
+    {
+     "en": "The rapid growth of Physical AI has raised concerns about sustainability.",
+     "zh": "Physical AI的快速增长引起了对可持续性的担忧。",
+     "tip": "核心是raised concerns about；注意：sustainability可持续性一词。",
+     "focus": [
+      {
+       "text": "raised concerns",
+       "meaning": "引起了担忧",
+       "note": "表示引发关注的常用短语"
+      }
+     ]
+    },
+    {
+     "en": "Supply chain disruptions are affecting robotics production worldwide.",
+     "zh": "供应链中断正在影响全球机器人生产。",
+     "tip": "核心是affecting；注意：production worldwide表示全球生产。",
+     "focus": [
+      {
+       "text": "supply chain disruptions",
+       "meaning": "供应链中断",
+       "note": "物流中断的标准表达"
+      }
+     ]
+    },
+    {
+     "en": "Investment in Physical AI startups has slowed recently.",
+     "zh": "Physical AI初创公司的投资最近放缓了。",
+     "tip": "核心是has slowed；注意：recently表示最近。",
+     "focus": [
+      {
+       "text": "investment in",
+       "meaning": "对……的投资",
+       "note": "表示投资的常用结构"
+      }
+     ]
+    },
+    {
+     "en": "Analysts predict challenges for companies scaling Physical AI systems.",
+     "zh": "分析师预测公司扩大Physical AI系统将面临挑战。",
+     "tip": "核心是predict challenges；注意：scaling扩大是关键词。",
+     "focus": [
+      {
+       "text": "scaling Physical AI",
+       "meaning": "扩大Physical AI",
+       "note": "表示系统规模扩大的过程"
+      }
+     ]
+    },
+    {
+     "en": "Workers in affected industries need to adapt to new AI-driven roles.",
+     "zh": "受影响行业的工人需要适应新的AI驱动角色。",
+     "tip": "核心是need to adapt；注意：AI-driven是常用搭配。",
+     "focus": [
+      {
+       "text": "AI-driven roles",
+       "meaning": "AI驱动的角色",
+       "note": "表示由AI驱动的职位"
+      }
+     ]
+    },
+    {
+     "en": "Governments are monitoring Physical AI developments for security risks.",
+     "zh": "政府正在监控Physical AI发展以评估安全风险。",
+     "tip": "核心是monitoring for；注意：security risks安全风险是固定搭配。",
+     "focus": [
+      {
+       "text": "security risks",
+       "meaning": "安全风险",
+       "note": "国家安全关注的重点"
+      }
+     ]
+    },
+    {
+     "en": "Watch for new regulations on Physical AI safety and ethics.",
+     "zh": "关注Physical AI安全和伦理的新 regulations。",
+     "tip": "核心是Watch for；注意：new regulations新法规是常见话题。",
+     "focus": [
+      {
+       "text": "new regulations",
+       "meaning": "新法规",
+       "note": "政策变动的关键词"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What are Physical AI trends remaking according to the briefing?",
+     "options": [
+      "Work, war, and robotics supply chains",
+      "Only robotics supply chains",
+      "Only work and war",
+      "Only technology stocks"
+     ],
+     "answer": 0,
+     "explainZh": "物理AI趋势正在重塑工作、战争和机器人供应链。"
+    },
+    {
+     "q": "What warning do experts give about Physical AI development?",
+     "options": [
+      "It will stop completely",
+      "There may be a possible slowdown",
+      "It will accelerate rapidly",
+      "It will only affect war"
+     ],
+     "answer": 1,
+     "explainZh": "专家警告Physical AI发展可能放缓。"
+    },
+    {
+     "q": "What has raised concerns about sustainability in Physical AI?",
+     "options": [
+      "The rapid growth",
+      "The slowdown",
+      "The new regulations",
+      "The government monitoring"
+     ],
+     "answer": 0,
+     "explainZh": "Physical AI的快速增长引起了对可持续性的担忧。"
+    }
+   ]
+  },
+  {
+   "id": "qscske",
+   "category": "ai",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "publishedAt": "2026-12-31T12:00:00.000Z",
+   "title": "Meta's $27B Louisiana AI Center",
+   "titleZh": "Meta 270亿美元路易斯安那AI中心",
+   "summaryZh": "Meta路易斯安那州AI数据中心计划耗电量是新奥尔良市年度用量的三倍。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "At the start of 2026 Meta announced a new AI data center in rural Louisiana.",
+     "zh": "2026年初Meta在路易斯安那州农村宣布新建AI数据中心。",
+     "tip": "At the start；announced a new；rural Louisiana",
+     "focus": [
+      {
+       "text": "AI data center",
+       "meaning": "人工智能数据中心",
+       "note": "常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "The facility was expected to consume triple the annual electricity used by the City of New Orleans.",
+     "zh": "该设施预计每年耗电量是新奥尔良市年度用量的三倍。",
+     "tip": "was expected to；consume triple；annual electricity",
+     "focus": [
+      {
+       "text": "annual electricity",
+       "meaning": "年度用电量",
+       "note": "常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "Entergy planned to build three new gas power plants to meet the project's huge energy demand.",
+     "zh": "Entergy计划建设三座新燃气发电厂以满足项目巨大的能源需求。",
+     "tip": "planned to build；three new gas plants；meet the demand",
+     "focus": []
+    },
+    {
+     "en": "The $27 billion project faced scrutiny over its impact on the local power grid and environment.",
+     "zh": "270亿美元项目因对当地电网和环境的影响而受到审查。",
+     "tip": "faced scrutiny over；impact on；local power grid",
+     "focus": [
+      {
+       "text": "local power grid",
+       "meaning": "当地电网",
+       "note": "常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "Critics argued the gas plants would increase carbon emissions in the region.",
+     "zh": "批评者认为这些燃气厂会增加该地区的碳排放。",
+     "tip": "argued the gas plants；increase carbon emissions",
+     "focus": [
+      {
+       "text": "carbon emissions",
+       "meaning": "碳排放",
+       "note": "常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "Meta and Entergy said the plants would use carbon capture technology to reduce environmental harm.",
+     "zh": "Meta和Entergy表示这些厂会使用碳捕集技术减少环境危害。",
+     "tip": "said the plants would use；carbon capture technology",
+     "focus": [
+      {
+       "text": "carbon capture technology",
+       "meaning": "碳捕集技术",
+       "note": "常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "The plans highlight the growing energy needs of large AI infrastructure projects.",
+     "zh": "这些计划凸显了大型AI基础设施项目日益增长的能源需求。",
+     "tip": "highlight the growing energy needs",
+     "focus": [
+      {
+       "text": "growing energy needs",
+       "meaning": "日益增长的能源需求",
+       "note": "常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "Observers will watch if the carbon capture technology can successfully lower the project's carbon footprint.",
+     "zh": "观察者将关注碳捕集技术是否能成功降低项目的碳足迹。",
+     "tip": "watch if；successfully lower；carbon footprint",
+     "focus": [
+      {
+       "text": "carbon footprint",
+       "meaning": "碳足迹",
+       "note": "常用搭配"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What was the expected annual electricity consumption of Meta's Louisiana AI data center compared to the City of New Orleans?",
+     "options": [
+      "The data center was expected to use half the electricity of New Orleans.",
+      "The data center was expected to use the same amount as New Orleans.",
+      "The data center was expected to use triple the electricity of New Orleans.",
+      "The data center was expected to use ten times the electricity of New Orleans."
+     ],
+     "answer": 2,
+     "explainZh": "根据摘要，该数据中心预计每年耗电量是新奥尔良市年度用量的三倍。"
+    }
+   ]
+  },
+  {
+   "id": "b35061",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "publishedAt": "2027-01-01T18:00:00.000Z",
+   "title": "Regain control of social media feed",
+   "titleZh": "如何在不退出社交媒体的情况下重获控制权",
+   "summaryZh": "两句中文：社交媒体很难戒掉。如果不想退出，可采取步骤重获控制权。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Many users feel overwhelmed by endless scrolling and irrelevant content on their feeds.",
+     "zh": "许多用户因无尽滚动和无关内容而感到不知所措。",
+     "focus": [
+      {
+       "text": "endless scrolling",
+       "meaning": "无尽滚动",
+       "note": "常用搭配，指刷 feed 的持续动作"
+      }
+     ]
+    },
+    {
+     "en": "Tech companies design algorithms to maximize engagement, often prioritizing sensational or polarizing posts.",
+     "zh": "科技公司设计算法以最大化互动，往往优先考虑耸人听闻或两极分化的帖子。",
+     "focus": [
+      {
+       "text": "maximize engagement",
+       "meaning": "最大化互动",
+       "note": "算法的核心目标，决定了你看到什么内容"
+      }
+     ]
+    },
+    {
+     "en": "Users can adjust settings to prioritize posts from close friends and favorite accounts.",
+     "zh": "用户可以调整设置，优先查看亲密好友和喜欢的账号的动态。",
+     "focus": []
+    },
+    {
+     "en": "Muting or unfollowing accounts that post unwanted content reduces clutter in the feed.",
+     "zh": "静音或取关发布不想要内容的账号，可以减少 feed 的杂乱。",
+     "focus": [
+      {
+       "text": "reduces clutter",
+       "meaning": "减少杂乱",
+       "note": "clutter 指不必要的、混乱的信息堆积"
+      }
+     ]
+    },
+    {
+     "en": "Taking regular breaks from the platform helps reset the algorithm's understanding of your interests.",
+     "zh": "定期休息平台有助于重置算法对你兴趣的理解。",
+     "focus": [
+      {
+       "text": "reset the algorithm",
+       "meaning": "重置算法",
+       "note": "休息后算法会重新学习你的偏好"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What do tech companies design algorithms to maximize?",
+     "options": [
+      "user satisfaction",
+      "engagement",
+      "content quality",
+      "account security"
+     ],
+     "answer": 1,
+     "explainZh": "句中 maximize engagement 表示‘最大化互动’，这是算法的主要目标， often prioritizing sensational posts。"
+    }
+   ]
+  },
+  {
+   "id": "rttca2",
+   "category": "ai",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "publishedAt": "2026-12-31T18:30:00.000Z",
+   "title": "AI projects that failed or fell short",
+   "titleZh": "AI项目：未能成功的产品与公司",
+   "summaryZh": "从苹果Siri到OpenAI超级应用，盘点那些倒闭或未达预期的AI项目。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Apple's Siri AI remains delayed and faces major criticism.",
+     "zh": "苹果的Siri AI仍延期并遭重批。",
+     "tip": "主要动词 remain；注意 Siri 名词用法。",
+     "focus": [
+      {
+       "text": "major criticism",
+       "meaning": "重大批评",
+       "note": "常用于评价、表现等"
+      }
+     ]
+    },
+    {
+     "en": "OpenAI's ambitious super app launch struggled with user adoption.",
+     "zh": "OpenAI的雄心勃勃的超级应用发布在用户采用上遇到困难。",
+     "tip": "struggle with；注意 ambitious 的重音。",
+     "focus": [
+      {
+       "text": "user adoption",
+       "meaning": "用户采用",
+       "note": "常用于新产品推广"
+      }
+     ]
+    },
+    {
+     "en": "Many AI startups shut down due to funding shortages and market pressure.",
+     "zh": "许多AI初创公司因资金短缺和市场压力而倒闭。",
+     "tip": "shut down；注意 due to 结构。",
+     "focus": [
+      {
+       "text": "funding shortages",
+       "meaning": "资金短缺",
+       "note": "常用于企业生存讨论"
+      }
+     ]
+    },
+    {
+     "en": "The AI industry sees intense competition and rapid technology changes.",
+     "zh": "AI行业面临激烈竞争和快速技术变化。",
+     "tip": "intense competition；注意 rapid 的发音。",
+     "focus": [
+      {
+       "text": "rapid technology changes",
+       "meaning": "快速技术变化",
+       "note": "形容科技行业的典型特征"
+      }
+     ]
+    },
+    {
+     "en": "Industry experts warn that not every AI idea will succeed long-term.",
+     "zh": "行业专家警告，并非所有AI创意都能长期成功。",
+     "tip": "warn that；注意 that 引导的宾语从句。",
+     "focus": []
+    },
+    {
+     "en": "Apple and OpenAI represent major players in the current AI landscape.",
+     "zh": "苹果和OpenAI代表当前AI格局中的主要玩家。",
+     "tip": "represent major players；注意 landscape 读 /ˈlændskeɪp/。",
+     "focus": [
+      {
+       "text": "major players",
+       "meaning": "主要玩家",
+       "note": "商业语境中常用词"
+      }
+     ]
+    },
+    {
+     "en": "Investors are becoming more cautious about funding unproven AI ventures.",
+     "zh": "投资者对资助未经证实的AI项目变得更加谨慎。",
+     "tip": "becoming more cautious；注意 becoming 的现在分词用法。",
+     "focus": [
+      {
+       "text": "unproven AI ventures",
+       "meaning": "未经证实的AI项目",
+       "note": "形容尚未验证可行性的业务"
+      }
+     ]
+    },
+    {
+     "en": "The rise and fall of these projects shows AI development faces real challenges.",
+     "zh": "这些项目的兴衰显示AI发展面临真正的挑战。",
+     "tip": "rise and fall；注意 shows 的用法。",
+     "focus": [
+      {
+       "text": "real challenges",
+       "meaning": "真正的挑战",
+       "note": "强调实际存在的困难"
+      }
+     ]
+    },
+    {
+     "en": "We will watch how these companies adapt and what new AI trends emerge next.",
+     "zh": "我们将关注这些公司如何适应以及接下来会出现什么新AI趋势。",
+     "tip": "watch how；注意 adapt 的发音。",
+     "focus": [
+      {
+       "text": "new AI trends",
+       "meaning": "新AI趋势",
+       "note": "科技热点的关注对象"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the main reason many AI startups shut down, according to the briefing?",
+     "options": [
+      "Lack of innovative ideas",
+      "Funding shortages and market pressure",
+      "Too many employees",
+      "Government bans"
+     ],
+     "answer": 1,
+     "explainZh": "简报提到 many AI startups shut down due to funding shortages and market pressure。"
+    }
+   ]
+  },
+  {
+   "id": "o2i88z",
+   "category": "ai",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "publishedAt": "2027-01-01T21:08:31.000Z",
+   "title": "Plaud data breach may expose private recordings",
+   "titleZh": "Plaud数据泄露或暴露私人录音",
+   "summaryZh": "Plaud用户可能被黑客访问录音和对话。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Plaud announced a data breach on January first, two thousand twenty-seven.",
+     "zh": "Plaud在二零二七年一月一日宣布数据泄露。",
+     "tip": "宣布泄露；日期二零二七年一月一日",
+     "focus": [
+      {
+       "text": "data breach",
+       "meaning": "数据泄露",
+       "note": "常用搭配，指未授权的数据访问"
+      }
+     ]
+    },
+    {
+     "en": "A hacker may have accessed private recordings and conversations.",
+     "zh": "黑客可能已访问私人录音和对话。",
+     "tip": "黑客可能访问；私人录音和对话",
+     "focus": [
+      {
+       "text": "private recordings",
+       "meaning": "私人录音",
+       "note": "指个人语音记录"
+      }
+     ]
+    },
+    {
+     "en": "The breach may include transcriptions and AI summaries of your speech.",
+     "zh": "泄露可能包括您言语的转录和AI摘要。",
+     "tip": "可能包括转录和AI摘要",
+     "focus": []
+    },
+    {
+     "en": "Plaud is a popular brand of standalone AI voice recorders.",
+     "zh": "Plaud是流行的独立AI语音录音机品牌。",
+     "tip": "流行品牌；独立AI语音录音机",
+     "focus": []
+    },
+    {
+     "en": "Users should check if their recordings were affected by this breach.",
+     "zh": "用户应检查录音是否受此泄露影响。",
+     "tip": "检查录音是否受影响",
+     "focus": []
+    },
+    {
+     "en": "Plaud may offer security updates to protect user data.",
+     "zh": "Plaud可能提供安全更新以保护用户数据。",
+     "tip": "提供安全更新保护数据",
+     "focus": []
+    },
+    {
+     "en": "You should change passwords and enable two-factor authentication soon.",
+     "zh": "您应尽快更改密码并启用双因素认证。",
+     "tip": "更改密码并启用双因素认证",
+     "focus": []
+    },
+    {
+     "en": "Monitor your accounts for any unusual activity or access.",
+     "zh": "监控账户以查看是否有异常活动或访问。",
+     "tip": "监控账户查看异常活动",
+     "focus": []
+    },
+    {
+     "en": "Stay informed about Plaud's response and recommended actions.",
+     "zh": "了解Plaud的回应和推荐的行动。",
+     "tip": "了解回应和推荐行动",
+     "focus": []
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did Plaud announce on January first, two thousand twenty-seven?",
+     "options": [
+      "A new product launch",
+      "A data breach",
+      "A software update",
+      "A price increase"
+     ],
+     "answer": 1,
+     "explainZh": "Plaud在一月一日宣布了数据泄露事件。"
+    },
+    {
+     "q": "What might a hacker have accessed according to the announcement?",
+     "options": [
+      "Your private recordings and conversations",
+      "Your bank account details",
+      "Your social media posts",
+      "Your email contacts"
+     ],
+     "answer": 0,
+     "explainZh": "黑客可能访问了私人录音和对话。"
+    }
+   ]
+  },
+  {
+   "id": "12850l4",
+   "category": "world",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+   "publishedAt": "2027-01-01T01:02:27.000Z",
+   "title": "Trump invokes 1950s law to target Cuba supporters",
+   "titleZh": "特朗普动用1950年代法案针对古巴支持者",
+   "summaryZh": "特朗普指示政府依据1950年代反共法律起诉支持古巴政府的人。专家称违宪且不具法律效力。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Trump directed his administration to identify supporters of the Cuban government.",
+     "zh": "特朗普指示政府识别古巴政府支持者。",
+     "tip": "核心结构：指示+政府+识别；听：注意 identify 的弱读 /aɪˈdentɪfaɪ/。",
+     "focus": [
+      {
+       "text": "directed his administration",
+       "meaning": "指示他的政府",
+       "note": "常用搭配：direct sb to do sth."
+      }
+     ]
+    },
+    {
+     "en": "The 1954 Communist Control Act targets groups affiliated with the Communist party.",
+     "zh": "1954年共产党控制法案针对与共产党有关联的团体。",
+     "tip": "核心结构：法案+针对；听：注意 Act 的元音 /æ/ 与 vowel team 的区别。",
+     "focus": [
+      {
+       "text": "Communist Control Act",
+       "meaning": "共产党控制法案",
+       "note": "正式法案名称，常用于政治语境。"
+      }
+     ]
+    },
+    {
+     "en": "Critics say applying this law to pro-Cuba groups is unconstitutional on its face.",
+     "zh": "批评家称将此法律应用于亲古巴团体在形式上违宪。",
+     "tip": "核心结构：say+应用于；听：注意 say 的过去式 /seɪ/ 与词性变化。",
+     "focus": [
+      {
+       "text": "unconstitutional on its face",
+       "meaning": "在形式上违宪",
+       "note": "固定搭配，形容法律明显违宪。"
+      }
+     ]
+    },
+    {
+     "en": "Legal experts say the law is unlikely to withstand judicial scrutiny.",
+     "zh": "法律专家称该法律不太可能经得起司法审查。",
+     "tip": "核心结构：say+ unlikely to do sth.；听：注意 unlikely 的弱读 /ʌnˈlaɪkli/。",
+     "focus": [
+      {
+       "text": "withstand judicial scrutiny",
+       "meaning": "经得起司法审查",
+       "note": "固定搭配，表示经受考验。"
+      }
+     ]
+    },
+    {
+     "en": "The law opens the door to federal prosecution of anyone affiliated with the Communist party.",
+     "zh": "该法案打开联邦起诉与共产党有关联者的大门。",
+     "tip": "核心结构：opens the door to；听：注意 opens 的元音 /ˈəʊpənz/ 与介词 to 的连读。",
+     "focus": [
+      {
+       "text": "federal prosecution",
+       "meaning": "联邦起诉",
+       "note": "法律术语，指联邦层面的法律诉讼。"
+      }
+     ]
+    },
+    {
+     "en": "Trump invoked the 1954 law on Thursday to pursue political opponents.",
+     "zh": "特朗普周四动用1954年法律以追求政治对手。",
+     "tip": "核心结构：invoked+法案；听：注意 invoked 的重音在第二音节 /ɪnˈvəʊkt/。",
+     "focus": [
+      {
+       "text": "invoked the 1954 law",
+       "meaning": "动用1954年法律",
+       "note": "常用于法律或政策语境。"
+      }
+     ]
+    },
+    {
+     "en": "Free speech experts warn this move violates the First Amendment rights.",
+     "zh": "言论自由专家警告此举违反了第一修正案权利。",
+     "tip": "核心结构：warn+违反；听：notice warn 的元音 /wɔːn/ 与音标变化。",
+     "focus": [
+      {
+       "text": "violates the First Amendment",
+       "meaning": "违反第一修正案",
+       "note": "美国宪法核心条款，常用于言论权利讨论。"
+      }
+     ]
+    },
+    {
+     "en": "Observers expect intense legal battles over this controversial policy.",
+     "zh": "观察人士预计将就这项有争议的政策展开激烈的法律斗争。",
+     "tip": "核心结构：expect+展开；听：注意 expect 的 /ɪkˈspekt/ 与词性变化。",
+     "focus": [
+      {
+       "text": "legal battles",
+       "meaning": "法律斗争",
+       "note": "常用搭配，表示持久的法律冲突。"
+      }
+     ]
+    },
+    {
+     "en": "Watch for court challenges that may block the enforcement of this law.",
+     "zh": "关注可能阻止该法律执行的法院挑战。",
+     "tip": "核心结构：watch for+可能阻止；听：注意 watch for 的连读 /wɒtʃfɔː/。",
+     "focus": [
+      {
+       "text": "court challenges",
+       "meaning": "法院挑战",
+       "note": "法律程序中的常用短语。"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What law did Trump direct his administration to use against supporters of the Cuban government?",
+     "options": [
+      "the 1954 Communist Control Act",
+      "the 1965 Voting Rights Act",
+      "the 1970 Clean Air Act",
+      "the 1980 Immigration Reform Act"
+     ],
+     "answer": 0,
+     "explainZh": "正确答案是：1954年共产党控制法案。特朗普指示政府依据此法律起诉支持古巴政府的人。"
+    }
+   ]
+  },
+  {
+   "id": "fmias",
+   "category": "world",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+   "publishedAt": "2026-12-31T10:27:05.000Z",
+   "title": "Trump bans Chinese car sales in US",
+   "titleZh": "特朗普签署法案禁售中国汽车",
+   "summaryZh": "美国签署法案，禁止中国汽车销售至2042年，涉及国家安全和就业担忧。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Trump signed a bill banning Chinese car sales in the US until at least 2042.",
+     "zh": "特朗普签署法案，禁止中国汽车在美国销售至至少2042年。",
+     "tip": "核心结构：主语+动词+宾语；听：注意until后的时间状语从句。",
+     "focus": [
+      {
+       "text": "banning Chinese car sales",
+       "meaning": "禁止中国汽车销售",
+       "note": "动名词短语作宾语补足语。"
+      }
+     ]
+    },
+    {
+     "en": "The legislation bans the manufacture, sale or import of vehicles and automotive parts linked to China.",
+     "zh": "该法案禁止制造、销售或进口与中国相关的车辆和汽车零部件。",
+     "tip": "核心结构：被动语态ban sth；听：notice the list manufacture, sale or import。",
+     "focus": [
+      {
+       "text": "manufacture, sale or import",
+       "meaning": "制造、销售或进口",
+       "note": "并列动词，常用于法律或政策语境。"
+      }
+     ]
+    },
+    {
+     "en": "The ban also covers software and vehicles from Russia, Iran or North Korea.",
+     "zh": "该禁令还涵盖俄罗斯、伊朗或朝鲜的软件和车辆。",
+     "tip": "核心结构：also cover sth；听：watch the vowel reduction in also /ˈɔːloʊ/。",
+     "focus": []
+    },
+    {
+     "en": "Lawmakers raised alarms over national security and job losses from cheap Chinese electric vehicles.",
+     "zh": "议员们因国家安全和因廉价中国电动车导致的就业损失而发出警报。",
+     "tip": "核心结构：raise alarm over sth；听：注意alarm的元音 /ˈæləm/ 与 a 的区别。",
+     "focus": [
+      {
+       "text": "national security",
+       "meaning": "国家安全",
+       "note": "固定搭配，常用于政治或法律语境。"
+      }
+     ]
+    },
+    {
+     "en": "The ban aims to protect the American automotive sector from cheap electric vehicle competition.",
+     "zh": "该禁令旨在保护美国汽车业免受廉价电动车竞争的影响。",
+     "tip": "核心结构：aim to do sth；听：注意aim的发音 /eɪm/，元音拉长。",
+     "focus": [
+      {
+       "text": "protect the American automotive sector",
+       "meaning": "保护美国汽车业",
+       "note": "名词搭配， sector 指行业或部门。"
+      }
+     ]
+    },
+    {
+     "en": "New tariffs on copper imports were signed alongside the car ban.",
+     "zh": "alongside the car ban，还签署了对铜进口的新关税。",
+     "tip": "核心结构：be signed alongside sth；听：notice the weak form of alongside /əˈlaʊnd/。",
+     "focus": [
+      {
+       "text": "tariffs on copper imports",
+       "meaning": "对铜进口的关税",
+       "note": "常见经济新闻词汇，tariff 指关税。"
+      }
+     ]
+    },
+    {
+     "en": "The law targets vehicles and parts with software or technology linked to foreign adversaries.",
+     "zh": "该法律针对与外国对手软件或技术相关的车辆和零部件。",
+     "tip": "核心结构：target sth with n.；听：注意target的重音在第一个音节。",
+     "focus": [
+      {
+       "text": "foreign adversaries",
+       "meaning": "外国对手",
+       "note": "政治术语，指构成威胁的国家或团体。"
+      }
+     ]
+    },
+    {
+     "en": "The ban will remain in effect until Congress reviews the policy in the near future.",
+     "zh": "该禁令将保持生效，直到国会在近期审查该政策。",
+     "tip": "核心结构：remain in effect until...；听：notice the linking of will remain /wɪl rɪˈmeɪn/。",
+     "focus": [
+      {
+       "text": "in effect",
+       "meaning": "生效、生效中",
+       "note": "固定短语，表示某种状态或法律正在实施中。"
+      }
+     ]
+    },
+    {
+     "en": "Automotive firms must prepare for restricted Chinese market access under the new rules.",
+     "zh": "汽车企业必须为在新规下受限的中国市场准入做准备。",
+     "tip": "核心结构：must do sth；听：注意must的弱读 /mʌst/，常与动词原形连读。",
+     "focus": []
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the main reason for banning Chinese car sales in the US?",
+     "options": [
+      "To reduce trade deficits with China",
+      "To protect the American automotive sector from cheap electric vehicles",
+      "To increase domestic car prices",
+      "To limit Chinese technological influence in Europe"
+     ],
+     "answer": 1,
+     "explainZh": "主要原因是保护美国汽车业免受廉价中国电动车的竞争，同时化解国家安全顾虑。"
+    }
+   ]
+  },
+  {
+   "id": "1e920pf",
+   "category": "world",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+   "publishedAt": "2026-12-31T09:56:52.000Z",
+   "title": "Russia, Ukraine agree 2-day New Year ceasefire",
+   "titleZh": "俄乌同意2天新年停火",
+   "summaryZh": "两句中文：俄乌同意2天新年停火，计划交换更多俘虏。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "Russia and Ukraine agreed a 2-day ceasefire starting New Year's Eve Moscow time.",
+     "zh": "俄乌在莫斯科时间新年前夜同意2天停火。",
+     "tip": "主干：俄乌同意2天停火；听：注意new year's eve的连读。",
+     "focus": [
+      {
+       "text": "2-day ceasefire",
+       "meaning": "两天停火",
+       "note": "常用于战争或冲突背景"
+      }
+     ]
+    },
+    {
+     "en": "The truce began at midnight and is set to end on January 2nd.",
+     "zh": "停火于午夜开始，计划在1月2日结束。",
+     "tip": "时间状语：at midnight；听：midnight的元音常弱化为/mɪ/。",
+     "focus": [
+      {
+       "text": "at midnight",
+       "meaning": "在午夜",
+       "note": "表示具体时间点的常用短语"
+      }
+     ]
+    },
+    {
+     "en": "Both sides plan to swap dozens of prisoners of war during the pause in fighting.",
+     "zh": "双方计划在停火期间交换数十名战俘。",
+     "tip": "核心结构：plan to do sth.；听：swap后常有弱形式/swɑp/。",
+     "focus": []
+    },
+    {
+     "en": "A third holiday ceasefire is planned from January 6th to 8th for Orthodox Christmas.",
+     "zh": "计划从1月6日至8日举行第三次假期停火，以庆祝东正教圣诞节。",
+     "tip": "从句：from Jan. 6 to Jan. 8 for Orthodox Christmas；听：for引导的目的从句语速稍慢。",
+     "focus": [
+      {
+       "text": "Orthodox Christmas",
+       "meaning": "东正教圣诞节",
+       "note": "东正教教会使用儒略历庆祝圣诞"
+      }
+     ]
+    },
+    {
+     "en": "The exchanges aim to build trust ahead of potential longer peace talks.",
+     "zh": "这些交换旨在在潜在的更长和平谈判前建立信任。",
+     "tip": "动词短语：aim to do sth.；听：aim的元音/æ/要清晰发音。",
+     "focus": [
+      {
+       "text": "build trust",
+       "meaning": "建立信任",
+       "note": "常用于人际关系或外交语境"
+      }
+     ]
+    },
+    {
+     "en": "Observers say the repeated ceasefires show both sides are willing to pause conflict during holidays.",
+     "zh": "观察家称重复的停火显示双方愿意在节日期间暂停冲突。",
+     "tip": "动词say后常接that从句，实际口语中that常省略；听：observers的重音在第一个音节。",
+     "focus": [
+      {
+       "text": "willing to pause",
+       "meaning": "愿意暂停",
+       "note": "willing to do sth.的结构"
+      }
+     ]
+    },
+    {
+     "en": "Russia and Ukraine have fought a major war since February 2022.",
+     "zh": "俄罗斯和乌克兰自2022年2月以来进行 major war。",
+     "tip": "时间状语：since February 2022；听：since后常接现在完成时，注意t的发音。",
+     "focus": [
+      {
+       "text": "since February",
+       "meaning": "自2月以来",
+       "note": "表示起始时间的常用连词"
+      }
+     ]
+    },
+    {
+     "en": "The world watches closely for any sign of lasting peace progress.",
+     "zh": "世界密切关注任何持久和平进展的迹象。",
+     "tip": "动词watch closely后接for或that从句；听：closely的位置在动词后，注意sentence stress。",
+     "focus": [
+      {
+       "text": "lasting peace",
+       "meaning": "持久和平",
+       "note": "lasting的重音在第一个音节"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the duration of the latest ceasefire between Russia and Ukraine?",
+     "options": [
+      "24 hours",
+      "48 hours",
+      "2 days",
+      "1 week"
+     ],
+     "answer": 2,
+     "explainZh": "最新停火期为2天，从新年前夜开始。"
+    },
+    {
+     "q": "When is the third ceasefire scheduled to take place?",
+     "options": [
+      "January 1-3",
+      "January 5-7",
+      "January 6-8",
+      "January 10-12"
+     ],
+     "answer": 2,
+     "explainZh": "第三次停火计划在1月6日至1月8日，以庆祝东正教圣诞节。"
+    }
+   ]
+  },
+  {
+   "id": "2epwjx",
+   "category": "world",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+   "publishedAt": "2027-01-01T15:49:49.000Z",
+   "title": "DR Congo rebel ceasefire to fight Ebola",
+   "titleZh": "民主共和国同意与叛军停火一个月以对抗埃博拉",
+   "summaryZh": "民主共和国政府与叛军同意在东部停火一个月，以对抗那里冲突导致的埃博拉疫情。",
+   "level": "B2",
+   "sentences": [
+    {
+     "en": "The Democratic Republic of Congo government and rebel groups have agreed to a one-month ceasefire in the country's east.",
+     "zh": "民主共和国政府与叛军同意在该国东部停火一个月。",
+     "tip": "agree to；one-month ceasefire；政府与叛军；注意 agree to 后接动词原形",
+     "focus": [
+      {
+       "text": "one-month ceasefire",
+       "meaning": "一个月的停火",
+       "note": "表示具体时间段的停火协议"
+      }
+     ]
+    },
+    {
+     "en": "The ceasefire covers areas of North Kivu and South Kivu provinces where conflict has made it harder to contain the Ebola outbreak.",
+     "zh": "停火涵盖北基伍和南基伍省，这些地区的冲突使得遏制埃博拉疫情更加困难。",
+     "tip": "cover areas of；North Kivu and South Kivu；contain the outbreak；注意 cover areas of 后接地名复数",
+     "focus": [
+      {
+       "text": "North Kivu and South Kivu provinces",
+       "meaning": "北基伍和南基伍省",
+       "note": "该国东部两个受冲突影响严重的省份"
+      }
+     ]
+    },
+    {
+     "en": "The pause, described as a humanitarian ceasefire, came into force late on Thursday.",
+     "zh": "这次停火被称为“人道主义停火”，于周四晚生效。",
+     "tip": "described as；humanitarian ceasefire；came into force；注意 came into force 是固定搭配，意为“生效”",
+     "focus": [
+      {
+       "text": "humanitarian ceasefire",
+       "meaning": "人道主义停火",
+       "note": "强调停火的善意和人道目的"
+      }
+     ]
+    },
+    {
+     "en": "The Front for the Refoundation of the Nation, a rebel alliance, is one of the groups involved in the agreement.",
+     "zh": "民族复兴阵线，一个叛军联盟，是协议涉及的团体之一。",
+     "tip": "Front for the Refoundation of the Nation；rebel alliance；注意 FRN 是该联盟的缩写",
+     "focus": [
+      {
+       "text": "rebel alliance",
+       "meaning": "叛军联盟",
+       "note": "指多个叛军组织联合起来的团体"
+      }
+     ]
+    },
+    {
+     "en": "Health workers hope the pause will allow them to reach remote areas safely and stop the spread of Ebola.",
+     "zh": "卫生工作者希望这次暂停能让他们安全地到达偏远地区并阻止埃博拉的传播。",
+     "tip": "hope the pause will allow；reach remote areas；stop the spread；注意 hope 后接从句用 should 或原形动词",
+     "focus": [
+      {
+       "text": "reach remote areas",
+       "meaning": "到达偏远地区",
+       "note": "表示到达偏远、偏僻地带的常用搭配"
+      }
+     ]
+    },
+    {
+     "en": "The agreement is a significant step towards improving security for medical teams in a volatile region.",
+     "zh": "该协议是改善该地区医疗队安全的重要一步。",
+     "tip": "significant step towards；volatile region；注意 step towards 表示“朝着……迈出的重要一步”",
+     "focus": [
+      {
+       "text": "volatile region",
+       "meaning": "动荡地区",
+       "note": "形容政治动荡、局势不稳定的地区"
+      }
+     ]
+    },
+    {
+     "en": "Rebel groups have previously blocked aid routes, making it difficult to deliver medical supplies.",
+     "zh": "叛军此前曾阻断了援助路线，使得投递医疗物资变得困难。",
+     "tip": "block aid routes；deliver medical supplies；注意 block 的意思是“阻挡、阻止”",
+     "focus": []
+    },
+    {
+     "en": "Observers will watch closely to see if the ceasefire holds and Ebola cases decrease.",
+     "zh": "观察员将密切关注停火是否持续以及埃博拉病例是否减少。",
+     "tip": "watch closely；ceasefire holds；Ebola cases；注意 ceasefire holds 是表示“停火持续下去”的常用表达",
+     "focus": [
+      {
+       "text": "ceasefire holds",
+       "meaning": "停火持续下去",
+       "note": "表示停火协议被遵守并维持下去"
+      }
+     ]
+    },
+    {
+     "en": "The coming weeks will test whether the humanitarian pause can lead to lasting peace and health improvements.",
+     "zh": "接下来的几周将检验这次人道主义暂停是否能带来持久的和平和健康改善。",
+     "tip": "test whether；lead to；lasting peace；注意 test whether 引导的从句表示检验某种情况是否成立",
+     "focus": [
+      {
+       "text": "lasting peace",
+       "meaning": "持久的和平",
+       "note": "强调长期和平而非短期停火"
+      }
+     ]
+    },
+    {
+     "en": "If successful, this model could be used in other conflict zones facing health crises.",
+     "zh": "如果成功，这一模式可用于其他面临健康危机的冲突地区。",
+     "tip": "successful model；used in；other conflict zones；注意 if successful 表示“如果成功的话”",
+     "focus": []
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the main purpose of the ceasefire agreed by DR Congo and rebel groups?",
+     "options": [
+      "To end the civil war permanently",
+      "To allow health workers to contain the Ebola outbreak",
+      "To elect new government officials",
+      "To export minerals from the east"
+     ],
+     "answer": 1,
+     "explainZh": "停火的主要目的是让卫生工人能够遏制埃博拉疫情。"
+    },
+    {
+     "q": "Which provinces are covered by the ceasefire?",
+     "options": [
+      "It covers the capital Kinshasa and coastal areas.",
+      "It covers North Kivu and South Kivu provinces in the east.",
+      "It covers the entire country including the west.",
+      "It covers only the border areas with Rwanda."
+     ],
+     "answer": 1,
+     "explainZh": "停火涵盖北基伍和南基伍省，位于该国东部。"
+    }
+   ]
+  }
+ ]
+}
